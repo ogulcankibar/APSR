@@ -5,7 +5,8 @@ Code, result tables, run logs, figures and the per-parameter reference for the p
 > **Automated Parameter Sensitivity Ranking in Audio Synthesis**
 > Oğulcan Kibar, Barış Özcan — Bahçeşehir University
 
-The exported audio clips are archived on Zenodo: **[Zenodo DOI — to be added]**.
+The exported audio clips are archived on Zenodo:
+<https://doi.org/10.5281/zenodo.24907096>.
 
 ## What this is
 
@@ -98,7 +99,8 @@ native crash.
 
 The clips exported by the Variance Test (16-bit WAV, about 10 GB,
 `Code/results_v2/<backend>/audio_cache_K128/`), the Sweep Test exports and
-the FluidSynth check clips are archived at **[Zenodo DOI — to be added]**.
+the FluidSynth check clips are archived at
+<https://doi.org/10.5281/zenodo.24907096>.
 The archive uses the same `results_v2/` layout: extract it into `Code/` to
 run the scripts that read the audio (`06_gain_like_flags.py`,
 `13_window_reanalysis.py`, `04_sweep_spectrograms.py --from-cache`).
