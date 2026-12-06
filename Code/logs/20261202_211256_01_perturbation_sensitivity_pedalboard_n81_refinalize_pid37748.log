@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_211256_01_perturbation_sensitivity_pedalboard_n81_refinalize_pid37748.log
+  started  : 2026-12-02T21:12:56
+  script   : 01_perturbation_sensitivity  (tag: pedalboard_n81_refinalize)
+  argv     : 01_perturbation_sensitivity.py --refinalize --synth pedalboard --note 81
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_211256_01_perturbation_sensitivity_pedalboard_n81_refinalize_pid37748.log
+
+  Excluded (not analysed, see conditioning.py): lfo2.flt_depth
+
+======================================================================
+  Pedalboard — top-15 by S_i (magnitude)
+======================================================================
+    #  parameter                        S_i  S_shape     nm_rms  nm_log_stft  nm_log_mel    nm_mfcc  nm_centroid
+    1  flt.mode                      1.0000   0.4663     1.0000     1.0000     1.0000     1.0000     1.0000
+    2  del.time                      0.4106   0.3163     0.4925     0.4107     0.5779     0.5115     0.0607
+    3  flt.cutoff                    0.4105   0.3852     0.4127     0.1819     0.5345     0.5453     0.3782
+    4  amp.release                   0.3598   0.4394     0.8368     0.2130     0.3611     0.3469     0.0413
+    5  master.tune                   0.3278   0.4950     0.1990     0.2561     0.5877     0.5321     0.0640
+    6  del.mix                       0.3224   0.2079     0.4424     0.2882     0.4418     0.4276     0.0120
+    7  cho.rate                      0.3146   0.3517     0.0347     0.3868     0.6062     0.5266     0.0188
+    8  amp.sustain                   0.3044   0.2556     0.7604     0.1866     0.2872     0.2800     0.0079
+    9  cho.depth                     0.2837   0.3871     0.0206     0.3717     0.5471     0.4598     0.0193
+   10  cho.centre_delay              0.2608   0.3161     0.0167     0.3615     0.4937     0.4116     0.0203
+   11  osc1.detune_c                 0.2298   0.5300     0.0736     0.1771     0.4374     0.4016     0.0594
+   12  mix.noise                     0.1934   0.2941     0.1043     0.1908     0.2666     0.2466     0.1587
+   13  del.feedback                  0.1865   0.4861     0.2828     0.1762     0.2387     0.2124     0.0226
+   14  osc1.detune_f                 0.1822   0.4303     0.0684     0.1634     0.3276     0.2808     0.0709
+   15  osc2.detune_c                 0.1798   0.4093     0.0678     0.1627     0.3209     0.2800     0.0679
+
+  Refinalized 55 parameters (no rendering).
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\perturbation_sensitivity_n81.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_perturbation_top15_n81.png
+
+  RUN END  2026-12-02T21:12:57  (duration 0m00s)

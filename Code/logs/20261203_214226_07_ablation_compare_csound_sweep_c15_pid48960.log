@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_214226_07_ablation_compare_csound_sweep_c15_pid48960.log
+  started  : 2026-12-03T21:42:26
+  script   : 07_ablation_compare  (tag: csound_sweep_c15)
+  argv     : 07_ablation_compare.py --synth csound --kind sweep --suffix _c15
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_214226_07_ablation_compare_csound_sweep_c15_pid48960.log
+
+========================================================================
+  Csound — sweep ablation '_c15' vs base 'canonical'  (n = 48)
+========================================================================
+  Spearman rho = +0.9229    Kendall tau = +0.8161
+
+   #  base top-5                         ablation top-5                    
+   1  filter type                     1  filter type                     1
+   2  master tune                0.3658  master tune                0.3465
+   3  filter cutoff               0.365  filter cutoff              0.3346
+   4  osc-1 detune (coarse)      0.2727  osc-1 detune (coarse)      0.2518
+   5  delay mix                  0.2606  delay mix                  0.2264
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  mod env sustain                  24.0    42.0   -18.0        0.10645       0.013795
+  amp env sustain                  26.0    41.0   -15.0       0.095559       0.015109
+  LFO-2 rate                       15.0    30.0   -15.0        0.17043       0.073339
+  filter LFO-2 depth               25.0    37.0   -12.0        0.10589       0.039209
+  chorus depth                     32.0    25.0    +7.0       0.086744       0.082559
+  LFO-1 amp depth                  41.0    35.0    +6.0       0.058265       0.048716
+  amp env attack                    8.0    14.0    -6.0        0.22414        0.15046
+  mixer osc1                       28.5    22.5    +6.0       0.090804       0.088639
+  reverb time                      23.0    29.0    -6.0        0.10762       0.076803
+  osc-2 waveform                   42.0    36.0    +6.0       0.050453       0.046428
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\ablation_compare_sweep_c15.csv
+
+  RUN END  2026-12-03T21:42:26  (duration 0m00s)

@@ -1,0 +1,20 @@
+﻿======================================================================
+  RUN LOG  20261203_001028_10_export_sweep_audio_fluidsynth_pid28344.log
+  started  : 2026-12-03T00:10:28
+  script   : 10_export_sweep_audio  (tag: fluidsynth)
+  argv     : 10_export_sweep_audio.py --synth fluidsynth --reference --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_001028_10_export_sweep_audio_fluidsynth_pid28344.log
+
+  Initialising FluidSynth ...
+  FluidSynth   : offline rendering (no audio driver); generators applied as offsets; pitch bend centred at the anchor; SF2 bank 0, program 0 'Piano 1' (sf_GMbank.sf2)
+======================================================================
+  Reference clip — FluidSynth
+  Every analysed parameter at 0.5, trigger properties pinned
+  Conditioning : EBU R128 (-23 LUFS)
+======================================================================
+  Reference -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\audio_cache_sweep\reference_v0.5000.wav
+
+  RUN END  2026-12-03T00:10:29  (duration 0m01s)

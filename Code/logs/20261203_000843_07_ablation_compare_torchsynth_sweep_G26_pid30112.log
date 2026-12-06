@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000843_07_ablation_compare_torchsynth_sweep_G26_pid30112.log
+  started  : 2026-12-03T00:08:43
+  script   : 07_ablation_compare  (tag: torchsynth_sweep_G26)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sweep --suffix _G26
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000843_07_ablation_compare_torchsynth_sweep_G26_pid30112.log
+
+========================================================================
+  TorchSynth — sweep ablation '_G26' vs base 'canonical'  (n = 76)
+========================================================================
+  Spearman rho = +0.9984    Kendall tau = +0.9819
+
+   #  base top-5                         ablation top-5                    
+   1  osc-2 tuning               0.8764  osc-2 tuning               0.8827
+   2  osc-2 mod depth            0.7939  osc-2 mod depth            0.7996
+   3  env-1 release              0.6351  env-1 release              0.6462
+   4  env-2 release              0.6351  env-2 release              0.6462
+   5  LFO-1 level env release     0.501  LFO-1 level env release    0.5115
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  env-1 attack                     18.5    14.5    +4.0         0.1246        0.12651
+  env-2 attack                     18.5    14.5    +4.0         0.1246        0.12651
+  env-1 sustain                    43.5    41.5    +2.0        0.03212       0.034931
+  env-1 curve                      23.5    21.5    +2.0       0.074747       0.077538
+  env-2 curve                      23.5    21.5    +2.0       0.074747       0.077538
+  env-2 sustain                    43.5    41.5    +2.0        0.03212       0.034931
+  LFO-1 mod depth                  35.5    37.5    -2.0       0.041471         0.0404
+  LFO-1 square mix                 51.5    53.5    -2.0       0.018306       0.018734
+  LFO-1 rate env decay             53.5    51.5    +2.0       0.018216       0.018756
+  LFO-1 level env attack           21.5    23.5    -2.0       0.075783       0.077406
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sweep_G26.csv
+
+  RUN END  2026-12-03T00:08:43  (duration 0m00s)

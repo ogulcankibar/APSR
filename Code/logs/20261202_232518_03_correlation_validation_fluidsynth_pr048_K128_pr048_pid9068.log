@@ -1,0 +1,51 @@
+﻿======================================================================
+  RUN LOG  20261202_232518_03_correlation_validation_fluidsynth_pr048_K128_pr048_pid9068.log
+  started  : 2026-12-02T23:25:18
+  script   : 03_correlation_validation  (tag: fluidsynth_pr048_K128_pr048)
+  argv     : 03_correlation_validation.py --synth fluidsynth --s-suffix _pr048 --v-suffix _K128_pr048
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_232518_03_correlation_validation_fluidsynth_pr048_K128_pr048_pid9068.log
+  S source: perturbation_sensitivity_pr048.csv
+  V source: sobol_variance_K128_pr048.csv
+
+  [figure audit] fluidsynth_rank_agreement_pr048_K128_pr048.png: 82.0 x 100.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_rank_agreement_pr048_K128_pr048.png
+
+==================================================================
+  FluidSynth  (n = 48 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.9872   p = 2.668e-38
+  Spearman rho(S, V_agg)      = +0.9930   p = 2.864e-44   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  gen.attenuation              0.8982    1.0   3.0   -2.0
+    2  gen.coarse_tune              0.8860    2.0   2.0   +0.0
+    3  gen.mod_env_pit              0.8705    3.0   1.0   +2.0
+    4  gen.mod_lfo_vol              0.6656    4.0   6.0   -2.0
+    5  gen.mod_env_flt              0.6212    5.0   4.0   +1.0
+    6  cc.expression                0.5259    6.0   5.0   +1.0
+    7  gen.vol_release              0.4828    7.0  14.0   -7.0
+    8  gen.mod_lfo_pit              0.3776    8.0   8.0   +0.0
+    9  gen.vib_lfo_pit              0.3764    9.0   7.0   +2.0
+   10  gen.vol_sustain              0.2802   10.0  13.0   -3.0
+
+  Strongest disagreements (|rank gap|):
+    gen.vol_release            S_rk=7  V_rk=14  (S high / V low)
+    cc.balance                 S_rk=20  V_rk=15  (V high / S low)
+    gen.vib_lfo_dly            S_rk=27  V_rk=22  (V high / S low)
+    gen.reverb_send            S_rk=16  V_rk=21  (S high / V low)
+    gen.sample_start           S_rk=24  V_rk=20  (V high / S low)
+  Pairs CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\validation_pairs_pr048_K128_pr048.csv
+  Figure    -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_rank_agreement_pr048_K128_pr048.png
+
+==================================================================
+  Cross-backend validation summary  (headline | five-map aggregate)
+==================================================================
+  FluidSynth   rho = +0.9872  rho_agg = +0.9930  (p = 2.67e-38, n = 48)  [STRONG]
+
+  Summary -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\validation_summary_pr048_K128_pr048.csv
+
+  RUN END  2026-12-02T23:25:18  (duration 0m00s)

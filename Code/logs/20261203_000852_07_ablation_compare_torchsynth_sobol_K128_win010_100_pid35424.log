@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000852_07_ablation_compare_torchsynth_sobol_K128_win010_100_pid35424.log
+  started  : 2026-12-03T00:08:52
+  script   : 07_ablation_compare  (tag: torchsynth_sobol_K128_win010_100)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sobol --suffix _K128_win010_100 --base _K128_cachefull
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000852_07_ablation_compare_torchsynth_sobol_K128_win010_100_pid35424.log
+
+========================================================================
+  TorchSynth — sobol ablation '_K128_win010_100' vs base '_K128_cachefull'  (n = 76)
+========================================================================
+  Spearman rho = +0.8327    Kendall tau = +0.7798
+
+   #  base top-5                         ablation top-5                    
+   1  osc-2 tuning             6.816e+05  osc-2 tuning             2.794e+05
+   2  osc-2 mod depth          5.623e+05  osc-2 mod depth          2.378e+05
+   3  mixer noise level        2.082e+05  mixer noise level        8.404e+04
+   4  env-1 release            2.069e+05  mixer osc-2 level        2.779e+04
+   5  env-2 release            2.069e+05  osc-2 shape              1.385e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  env-1 release                     4.5    55.5   -51.0     2.0686e+05         1353.4
+  env-2 release                     4.5    55.5   -51.0     2.0686e+05         1353.4
+  LFO-1 level env release           6.5    57.5   -51.0     1.5339e+05         1345.9
+  LFO-2 level env release           6.5    57.5   -51.0     1.5339e+05         1345.9
+  LFO-2 saw mix                    50.0    40.0   +10.0         6556.8         2012.1
+  LFO-1 saw mix                    49.0    39.0   +10.0         6556.9         2012.2
+  LFO-1 rate env decay             54.0    45.0    +9.0         5710.7         1617.1
+  LFO-2 rev-saw mix                46.0    37.0    +9.0         6629.4         2027.5
+  LFO-2 rate env curve             34.0    25.0    +9.0           8349         3031.8
+  LFO-1 rate env release           55.0    63.5    -8.5         5666.4         1132.3
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sobol_K128_win010_100.csv
+
+  RUN END  2026-12-03T00:08:52  (duration 0m00s)

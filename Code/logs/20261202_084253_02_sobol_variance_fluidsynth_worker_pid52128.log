@@ -1,0 +1,118 @@
+﻿======================================================================
+  RUN LOG  20261202_084253_02_sobol_variance_fluidsynth_worker_pid52128.log
+  started  : 2026-12-02T08:42:53
+  script   : 02_sobol_variance  (tag: fluidsynth_worker)
+  argv     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\02_sobol_variance.py --worker --synth fluidsynth --n-sobol 64 --device cpu --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2 --no-export --floor-pairs 1 --fs-offline --fs-generators --out-suffix _K64_offline_gen
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_084253_02_sobol_variance_fluidsynth_worker_pid52128.log
+
+  FluidSynth   : audio driver NOT started (offline rendering); SF2 generators APPLIED as offsets
+  C-library log: silenced
+======================================================================
+  Test 2 — Sobol Output-Variance Validation (V_i)
+  Synth        : FluidSynth  (48 analysed / 50 total parameters)
+  Sobol K      : 64 deterministic quasi-uniform values (same set for every parameter)
+  Conditioning : EBU R128 (-23 LUFS)
+  V_i maps     : log_stft, log_mel, mfcc, rms_env, centroid  (headline: log_stft)
+  Audio cache  : DISABLED (--no-export)
+  Ablation     : outputs suffixed '_K64_offline_gen'
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the variance floor)...
+  Var floor    : log_stft=0, log_mel=0, mfcc=0, rms_env=0, centroid=0
+  NOTE: FluidSynth renders sequentially — 3072 renders ahead.
+
+  [  1/48]  note.pitch_bend                   V=       44365    2.6s  ETA 2m01s
+  [  2/48]  cc.modulation                     V=       36828    2.5s  ETA 1m57s
+  [  3/48]  cc.breath                         V=  3.1387e-24    2.4s  ETA 1m53s
+  [  4/48]  cc.expression                     V=  7.3003e+05    2.6s  ETA 1m51s
+  [  5/48]  cc.balance                        V=       50384    2.5s  ETA 1m49s
+  [  6/48]  cc.pan                            V=       52860    2.7s  ETA 1m47s
+  [  7/48]  cc.brightness                     V=  3.1387e-24    2.7s  ETA 1m45s
+  [  8/48]  cc.resonance                      V=  3.1387e-24    2.6s  ETA 1m43s
+  [  9/48]  cc.attack_time                    V=  3.1387e-24    2.5s  ETA 1m40s
+  [ 10/48]  cc.release_time                   V=  3.1387e-24    2.6s  ETA 1m37s
+  [ 11/48]  cc.vib_rate                       V=  3.1387e-24    2.7s  ETA 1m35s
+  [ 12/48]  cc.vib_depth                      V=  3.1387e-24    2.5s  ETA 1m32s
+  [ 13/48]  cc.vib_delay                      V=  3.1387e-24    2.7s  ETA 1m30s
+  [ 14/48]  cc.portamento                     V=  3.1387e-24    2.6s  ETA 1m27s
+  [ 15/48]  cc.reverb                         V=       28432    2.4s  ETA 1m24s
+  [ 16/48]  cc.chorus                         V=       22421    2.6s  ETA 1m22s
+  [ 17/48]  cc.tremolo                        V=  3.1387e-24    2.6s  ETA 1m19s
+  [ 18/48]  cc.phaser                         V=  3.1387e-24    2.7s  ETA 1m17s
+  [ 19/48]  cc.detune                         V=  3.1387e-24    2.5s  ETA 1m14s
+  [ 20/48]  gen.vol_attack                    V=       11309    2.5s  ETA 1m12s
+  [ 21/48]  gen.vol_hold                      V=       17942    2.6s  ETA 1m09s
+  [ 22/48]  gen.vol_decay                     V=  3.1387e-24    2.7s  ETA 1m07s
+  [ 23/48]  gen.vol_sustain                   V=  3.1387e-24    2.5s  ETA 1m04s
+  [ 24/48]  gen.vol_release                   V=       34313    2.4s  ETA 1m01s
+  [ 25/48]  gen.attenuation                   V=  8.0387e+05    2.6s  ETA 0m59s
+  [ 26/48]  gen.mod_attack                    V=       10213    2.5s  ETA 0m56s
+  [ 27/48]  gen.mod_hold                      V=       16051    2.6s  ETA 0m54s
+  [ 28/48]  gen.mod_decay                     V=       28454    2.6s  ETA 0m51s
+  [ 29/48]  gen.mod_sustain                   V=  3.1387e-24    2.5s  ETA 0m48s
+  [ 30/48]  gen.mod_release                   V=      8249.7    2.7s  ETA 0m46s
+  [ 31/48]  gen.filter_fc                     V=       65574    2.4s  ETA 0m43s
+  [ 32/48]  gen.filter_q                      V=  4.0615e+05    2.5s  ETA 0m41s
+  [ 33/48]  gen.mod_env_flt                   V=  9.9688e+05    2.5s  ETA 0m38s
+  [ 34/48]  gen.mod_lfo_flt                   V=       43473    2.5s  ETA 0m35s
+  [ 35/48]  gen.mod_lfo_freq                  V=  3.1387e-24    2.6s  ETA 0m33s
+  [ 36/48]  gen.mod_lfo_dly                   V=  3.1387e-24    2.7s  ETA 0m30s
+  [ 37/48]  gen.vib_lfo_freq                  V=       37482    2.8s  ETA 0m28s
+  [ 38/48]  gen.vib_lfo_dly                   V=       22610    2.6s  ETA 0m25s
+  [ 39/48]  gen.mod_lfo_pit                   V=   5.135e+05    2.4s  ETA 0m23s
+  [ 40/48]  gen.vib_lfo_pit                   V=  5.1349e+05    2.6s  ETA 0m20s
+  [ 41/48]  gen.mod_env_pit                   V=   1.068e+06    2.5s  ETA 0m17s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 42/48]  gen.coarse_tune                   V=  1.0832e+06    2.3s  ETA 0m15s
+  [ 43/48]  gen.fine_tune                     V=       54444    2.5s  ETA 0m12s
+  [ 44/48]  gen.scale_tuning                  V=  3.1387e-24    2.5s  ETA 0m10s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 45/48]  gen.mod_lfo_vol                   V=  6.9753e+05    2.4s  ETA 0m07s
+  [ 46/48]  gen.reverb_send                   V=       34661    2.5s  ETA 0m05s
+  [ 47/48]  gen.chorus_send                   V=       30361    2.5s  ETA 0m02s
+  [ 48/48]  gen.sample_start                  V=  5.5959e+05    2.5s  ETA 0m00s
+
+======================================================================
+  FluidSynth — top-15 by V_i (log_stft map)
+======================================================================
+    #  parameter                      V_log_stft     V_log_mel        V_mfcc     V_rms_env    V_centroid
+    1  gen.coarse_tune                1.0832e+06    3.3519e+05    3.1444e+05        1.1194    7.1655e+09
+    2  gen.mod_env_pit                 1.068e+06    3.3419e+05    3.1343e+05        1.0211    7.2147e+09
+    3  gen.mod_env_flt                9.9688e+05     3.012e+05    2.8944e+05       0.26806    3.9886e+09
+    4  gen.attenuation                8.0387e+05    2.4134e+05     2.298e+05       0.29566    7.0384e+09
+    5  cc.expression                  7.3003e+05    2.0887e+05    1.9972e+05       0.22503    3.0821e+09
+    6  gen.mod_lfo_vol                6.9753e+05    1.2227e+05    1.1398e+05        0.5513    7.0813e+09
+    7  gen.sample_start               5.5959e+05     1.416e+05    1.3519e+05       0.14929    4.7116e+08
+    8  gen.mod_lfo_pit                 5.135e+05    1.3877e+05    1.3116e+05       0.23129    6.1508e+08
+    9  gen.vib_lfo_pit                5.1349e+05    1.3877e+05    1.3115e+05       0.23129    6.1507e+08
+   10  gen.filter_q                   4.0615e+05    1.0235e+05         97666       0.11721    3.4758e+08
+   11  gen.filter_fc                       65574         15522         12559        0.0137     5.416e+08
+   12  gen.fine_tune                       54444         18588         13100      0.011279    7.2138e+07
+   13  cc.pan                              52860        8345.6        6841.3      0.016257    1.6056e+08
+   14  cc.balance                          50384        8851.3        7485.4      0.030611     1.989e+08
+   15  note.pitch_bend                     44365         17360         12889     0.0098193    4.6676e+07
+
+  Completed in 2m03s  (48 parameters x 64 renders)
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\sobol_variance_K64_offline_gen.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_sobol_variance_top15_K64_offline_gen.png
+
+  RUN END  2026-12-02T08:44:56  (duration 2m03s)

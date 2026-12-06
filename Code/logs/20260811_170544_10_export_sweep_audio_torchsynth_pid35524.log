@@ -1,0 +1,29 @@
+﻿======================================================================
+  RUN LOG  20260811_170544_10_export_sweep_audio_torchsynth_pid35524.log
+  started  : 2026-08-11T17:05:44
+  script   : 10_export_sweep_audio  (tag: torchsynth)
+  argv     : 10_export_sweep_audio.py --synth torchsynth --device cuda --all --steps 5
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260811_170544_10_export_sweep_audio_torchsynth_pid35524.log
+
+Traceback (most recent call last):
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\10_export_sweep_audio.py", line 235, in <module>
+    main()
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\10_export_sweep_audio.py", line 157, in main
+    import torch
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\torch\__init__.py", line 2088, in <module>
+    _C._initExtension(_manager_path())
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\torch\cuda\__init__.py", line 29, in <module>
+    from ._utils import _get_device_index
+  File "<frozen importlib._bootstrap>", line 1007, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 982, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 925, in _find_spec
+  File "<frozen importlib._bootstrap_external>", line 1423, in find_spec
+  File "<frozen importlib._bootstrap_external>", line 1395, in _get_spec
+  File "<frozen importlib._bootstrap_external>", line 1522, in find_spec
+  File "<frozen importlib._bootstrap_external>", line 142, in _path_stat
+KeyboardInterrupt
+
+  RUN END  2026-08-11T17:05:53  (duration 0m09s)

@@ -1,0 +1,20 @@
+﻿======================================================================
+  RUN LOG  20261202_004218_14_fluidsynth_repeat_check__repeat3_nodriver_proc2_try1_pid50616.log
+  started  : 2026-12-02T00:42:18
+  script   : 14_fluidsynth_repeat_check  (tag: _repeat3_nodriver_proc2_try1)
+  argv     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\14_fluidsynth_repeat_check.py --worker --process-id 2 --attempt 1 --suffix _repeat3_nodriver --floor-pairs 3 --baseline-repeats 20 --save-max 10 --params gen.mod_hold gen.mod_decay gen.mod_sustain --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2 --no-driver
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_004218_14_fluidsynth_repeat_check__repeat3_nodriver_proc2_try1_pid50616.log
+  Normalisation: EBU R128 (-23 LUFS)
+  Audio driver : NOT started (offline get_samples only)
+  Process 2 (attempt 1); C-library log silenced
+  Controls     : gen.mod_hold, gen.mod_decay, gen.mod_sustain
+  Floor pairs (log-STFT): 0, 0, 0;  baseline renders distinct: 1 of 27
+  gen.mod_hold       raw log-STFT mean          0   distinct renders   1   abnormal   0   reference abnormal: no     4.6s
+  gen.mod_decay      raw log-STFT mean          0   distinct renders   1   abnormal   0   reference abnormal: no     4.4s
+  gen.mod_sustain    raw log-STFT mean          0   distinct renders   1   abnormal   0   reference abnormal: no     4.3s
+  Process 2 done: 330 renders in 14s -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\repeat_check_renders_repeat3_nodriver_proc2.csv
+
+  RUN END  2026-12-02T00:42:34  (duration 0m15s)

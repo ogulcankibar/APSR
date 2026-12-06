@@ -1,0 +1,39 @@
+﻿======================================================================
+  RUN LOG  20261202_090326_04_sweep_spectrograms_fluidsynth_s_pid34644.log
+  started  : 2026-12-02T09:03:26
+  script   : 04_sweep_spectrograms  (tag: fluidsynth_s)
+  argv     : 04_sweep_spectrograms.py --synth fluidsynth --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_090326_04_sweep_spectrograms_fluidsynth_s_pid34644.log
+============================================================
+  Sweep Spectrogram Grids
+  Audio source : rendered now
+  Rank-1 by    : S_i
+  Sweep values : [0.0, 0.25, 0.5, 0.75, 1.0]
+  Synthesizers : ['fluidsynth']
+============================================================
+
+============================================================
+  FluidSynth  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): gen.coarse_tune   S_i=0.9167
+  Initialising FluidSynth ...
+  FluidSynth(n_parameters=50, sr=48000, midi_note=69, duration=1.00s)
+  Rendering 5 audio clips (param_idx=43) ...
+    p=0.00  RMS=0.00002
+    p=0.25  RMS=0.09988
+    p=0.50  RMS=0.04678
+    p=0.75  RMS=0.00003
+    p=1.00  RMS=0.00002
+  [figure audit] fluidsynth_sweep_spectrograms.png: 170.0 x 44.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_sweep_spectrograms.png
+
+============================================================
+  Done.
+============================================================
+
+
+  RUN END  2026-12-02T09:03:28  (duration 0m01s)

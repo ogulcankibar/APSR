@@ -1,0 +1,102 @@
+﻿======================================================================
+  RUN LOG  20260811_170717_10_export_sweep_audio_torchsynth_pid24268.log
+  started  : 2026-08-11T17:07:17
+  script   : 10_export_sweep_audio  (tag: torchsynth)
+  argv     : 10_export_sweep_audio.py --synth torchsynth --device cuda --all --steps 5
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260811_170717_10_export_sweep_audio_torchsynth_pid24268.log
+
+  Initialising TorchSynth ...
+  (first torch/CUDA import may take up to a minute)
+======================================================================
+  Sweep audio export — TorchSynth
+  Parameters   : 76  (adsr1.attack, adsr1.decay, adsr1.sustain, adsr1.release, adsr1.alpha, adsr2.attack ...)
+  Values       : 5 per parameter, 0.0 to 1.0  (includes 0.5)
+  Renders      : 380
+  Conditioning : EBU R128 (-23 LUFS)
+  Output       : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\audio_cache_sweep
+  Seeds        : 42 (torch seeded)
+======================================================================
+  [  1/76]  adsr1.attack                 5 clips    0.1s  ETA 0m06s
+  [  2/76]  adsr1.decay                  5 clips    0.1s  ETA 0m07s
+  [  3/76]  adsr1.sustain                5 clips    0.1s  ETA 0m06s
+  [  4/76]  adsr1.release                5 clips    0.1s  ETA 0m06s
+  [  5/76]  adsr1.alpha                  5 clips    0.1s  ETA 0m06s
+  [  6/76]  adsr2.attack                 5 clips    0.1s  ETA 0m06s
+  [  7/76]  adsr2.decay                  5 clips    0.1s  ETA 0m06s
+  [  8/76]  adsr2.sustain                5 clips    0.1s  ETA 0m06s
+  [  9/76]  adsr2.release                5 clips    0.1s  ETA 0m05s
+  [ 10/76]  adsr2.alpha                  5 clips    0.1s  ETA 0m05s
+  [ 11/76]  lfo1.frequency               5 clips    0.1s  ETA 0m05s
+  [ 12/76]  lfo1.mod_depth               5 clips    0.1s  ETA 0m05s
+  [ 13/76]  lfo1.initial_phase           5 clips    0.1s  ETA 0m05s
+  [ 14/76]  lfo1.sin                     5 clips    0.1s  ETA 0m05s
+  [ 15/76]  lfo1.tri                     5 clips    0.1s  ETA 0m05s
+  [ 16/76]  lfo1.saw                     5 clips    0.1s  ETA 0m05s
+  [ 17/76]  lfo1.rsaw                    5 clips    0.1s  ETA 0m05s
+  [ 18/76]  lfo1.sqr                     5 clips    0.1s  ETA 0m05s
+  [ 19/76]  lfo1_amp.attack              5 clips    0.1s  ETA 0m05s
+  [ 20/76]  lfo1_amp.decay               5 clips    0.1s  ETA 0m04s
+  [ 21/76]  lfo1_amp.sustain             5 clips    0.1s  ETA 0m04s
+  [ 22/76]  lfo1_amp.release             5 clips    0.1s  ETA 0m04s
+  [ 23/76]  lfo1_amp.alpha               5 clips    0.1s  ETA 0m04s
+  [ 24/76]  lfo1_rate.attack             5 clips    0.1s  ETA 0m04s
+  [ 25/76]  lfo1_rate.decay              5 clips    0.1s  ETA 0m04s
+  [ 26/76]  lfo1_rate.sustain            5 clips    0.1s  ETA 0m04s
+  [ 27/76]  lfo1_rate.release            5 clips    0.1s  ETA 0m04s
+  [ 28/76]  lfo1_rate.alpha              5 clips    0.1s  ETA 0m04s
+  [ 29/76]  lfo2.frequency               5 clips    0.1s  ETA 0m04s
+  [ 30/76]  lfo2.mod_depth               5 clips    0.1s  ETA 0m04s
+  [ 31/76]  lfo2.initial_phase           5 clips    0.1s  ETA 0m03s
+  [ 32/76]  lfo2.sin                     5 clips    0.1s  ETA 0m03s
+  [ 33/76]  lfo2.tri                     5 clips    0.1s  ETA 0m03s
+  [ 34/76]  lfo2.saw                     5 clips    0.1s  ETA 0m03s
+  [ 35/76]  lfo2.rsaw                    5 clips    0.1s  ETA 0m03s
+  [ 36/76]  lfo2.sqr                     5 clips    0.1s  ETA 0m03s
+  [ 37/76]  lfo2_amp.attack              5 clips    0.1s  ETA 0m03s
+  [ 38/76]  lfo2_amp.decay               5 clips    0.1s  ETA 0m03s
+  [ 39/76]  lfo2_amp.sustain             5 clips    0.1s  ETA 0m03s
+  [ 40/76]  lfo2_amp.release             5 clips    0.1s  ETA 0m03s
+  [ 41/76]  lfo2_amp.alpha               5 clips    0.1s  ETA 0m03s
+  [ 42/76]  lfo2_rate.attack             5 clips    0.1s  ETA 0m03s
+  [ 43/76]  lfo2_rate.decay              5 clips    0.1s  ETA 0m02s
+  [ 44/76]  lfo2_rate.sustain            5 clips    0.1s  ETA 0m02s
+  [ 45/76]  lfo2_rate.release            5 clips    0.1s  ETA 0m02s
+  [ 46/76]  lfo2_rate.alpha              5 clips    0.1s  ETA 0m02s
+  [ 47/76]  mixer.vco1                   5 clips    0.1s  ETA 0m02s
+  [ 48/76]  mixer.vco2                   5 clips    0.1s  ETA 0m02s
+  [ 49/76]  mixer.noise                  5 clips    0.1s  ETA 0m02s
+  [ 50/76]  mm.adsr1_vco1p               5 clips    0.1s  ETA 0m02s
+  [ 51/76]  mm.adsr1_vco1a               5 clips    0.1s  ETA 0m02s
+  [ 52/76]  mm.adsr1_vco2p               5 clips    0.1s  ETA 0m02s
+  [ 53/76]  mm.adsr1_vco2a               5 clips    0.1s  ETA 0m02s
+  [ 54/76]  mm.adsr1_noisea              5 clips    0.1s  ETA 0m01s
+  [ 55/76]  mm.adsr2_vco1p               5 clips    0.1s  ETA 0m01s
+  [ 56/76]  mm.adsr2_vco1a               5 clips    0.1s  ETA 0m01s
+  [ 57/76]  mm.adsr2_vco2p               5 clips    0.1s  ETA 0m01s
+  [ 58/76]  mm.adsr2_vco2a               5 clips    0.1s  ETA 0m01s
+  [ 59/76]  mm.adsr2_noisea              5 clips    0.1s  ETA 0m01s
+  [ 60/76]  mm.lfo1_vco1p                5 clips    0.1s  ETA 0m01s
+  [ 61/76]  mm.lfo1_vco1a                5 clips    0.1s  ETA 0m01s
+  [ 62/76]  mm.lfo1_vco2p                5 clips    0.1s  ETA 0m01s
+  [ 63/76]  mm.lfo1_vco2a                5 clips    0.1s  ETA 0m01s
+  [ 64/76]  mm.lfo1_noisea               5 clips    0.1s  ETA 0m01s
+  [ 65/76]  mm.lfo2_vco1p                5 clips    0.1s  ETA 0m00s
+  [ 66/76]  mm.lfo2_vco1a                5 clips    0.1s  ETA 0m00s
+  [ 67/76]  mm.lfo2_vco2p                5 clips    0.1s  ETA 0m00s
+  [ 68/76]  mm.lfo2_vco2a                5 clips    0.1s  ETA 0m00s
+  [ 69/76]  mm.lfo2_noisea               5 clips    0.1s  ETA 0m00s
+  [ 70/76]  vco1.tuning                  5 clips    0.1s  ETA 0m00s
+  [ 71/76]  vco1.mod_depth               5 clips    0.1s  ETA 0m00s
+  [ 72/76]  vco1.initial_phase           5 clips    0.1s  ETA 0m00s
+  [ 73/76]  vco2.tuning                  5 clips    0.1s  ETA 0m00s
+  [ 74/76]  vco2.mod_depth               5 clips    0.1s  ETA 0m00s
+  [ 75/76]  vco2.initial_phase           5 clips    0.1s  ETA 0m00s
+  [ 76/76]  vco2.shape                   5 clips    0.1s  ETA 0m00s
+
+  Done in 0m07s — 380 clips
+  WAVs -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\audio_cache_sweep
+
+  RUN END  2026-08-11T17:07:27  (duration 0m10s)

@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20260713_111536_02_sobol_variance_pedalboard_refinalize_pid40376.log
+  started  : 2026-07-13T11:15:36
+  script   : 02_sobol_variance  (tag: pedalboard_refinalize)
+  argv     : 02_sobol_variance.py --refinalize --synth pedalboard
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_111536_02_sobol_variance_pedalboard_refinalize_pid40376.log
+
+  Refinalized 56 parameters (no rendering). Top-5 by V:
+    1. flt.mode                     V=8.7776e+05
+    2. del.time                     V=95440
+    3. del.mix                      V=82875
+    4. cho.rate                     V=77007
+    5. cho.depth                    V=71939
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\sobol_variance.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_sobol_variance_top15.png
+
+  RUN END  2026-07-13T11:15:37  (duration 0m00s)

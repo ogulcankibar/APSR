@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_101850_07_ablation_compare_torchsynth_sweep_n45_pid14660.log
+  started  : 2026-12-02T10:18:50
+  script   : 07_ablation_compare  (tag: torchsynth_sweep_n45)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sweep --suffix _n45
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_101850_07_ablation_compare_torchsynth_sweep_n45_pid14660.log
+
+========================================================================
+  TorchSynth — sweep ablation '_n45' vs base 'canonical'  (n = 76)
+========================================================================
+  Spearman rho = +0.9817    Kendall tau = +0.9129
+
+   #  base top-5                         ablation top-5                    
+   1  env-1 release              0.9226  env-1 release                   1
+   2  env-2 release              0.9226  env-2 release                   1
+   3  LFO-1 level env release    0.7155  LFO-1 level env release    0.7822
+   4  LFO-2 level env release    0.7155  LFO-2 level env release    0.7822
+   5  osc-2 tuning               0.6785  osc-2 mod depth            0.5004
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  LFO-1 level env attack           39.5    25.5   +14.0       0.033386       0.036297
+  LFO-2 level env attack           39.5    25.5   +14.0       0.033386       0.036297
+  LFO-1 initial phase              25.5    33.5    -8.0       0.046042       0.022361
+  LFO-1 frequency                  23.5    31.5    -8.0       0.049874       0.023415
+  LFO-2 initial phase              25.5    33.5    -8.0       0.046042       0.022361
+  LFO-2 mod depth                  27.5    35.5    -8.0        0.04318       0.019307
+  LFO-1 level env curve            31.5    23.5    +8.0       0.041321       0.048284
+  LFO-1 mod depth                  27.5    35.5    -8.0        0.04318       0.019307
+  LFO-2 level env curve            31.5    23.5    +8.0       0.041321       0.048284
+  mod: LFO-1 → osc-1 amp           35.5    27.5    +8.0        0.04008       0.036115
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sweep_n45.csv
+
+  RUN END  2026-12-02T10:18:50  (duration 0m00s)

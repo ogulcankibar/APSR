@@ -1,0 +1,81 @@
+﻿======================================================================
+  RUN LOG  20260812_042125_10_export_sweep_audio_pedalboard_pid33036.log
+  started  : 2026-08-12T04:21:25
+  script   : 10_export_sweep_audio  (tag: pedalboard)
+  argv     : 10_export_sweep_audio.py --synth pedalboard --all
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260812_042125_10_export_sweep_audio_pedalboard_pid33036.log
+
+  Initialising Pedalboard ...
+======================================================================
+  Sweep audio export — Pedalboard
+  Parameters   : 56  (osc1.wave, osc1.amplitude, osc1.detune_c, osc1.detune_f, osc1.octave, osc2.wave ...)
+  Values       : 101 per parameter, 0.0 to 1.0  (includes 0.5)
+  Renders      : 5656
+  Conditioning : EBU R128 (-23 LUFS)
+  Output       : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\audio_cache_sweep
+  Seeds        : 42 (torch seeded)
+======================================================================
+  [  1/56]  osc1.wave                    101 clips    4.5s  ETA 4m10s
+  [  2/56]  osc1.amplitude               101 clips    4.6s  ETA 4m06s
+  [  3/56]  osc1.detune_c                101 clips    4.6s  ETA 4m02s
+  [  4/56]  osc1.detune_f                101 clips    4.5s  ETA 3m57s
+  [  5/56]  osc1.octave                  101 clips    4.6s  ETA 3m53s
+  [  6/56]  osc2.wave                    101 clips    4.6s  ETA 3m48s
+  [  7/56]  osc2.amplitude               101 clips    4.5s  ETA 3m43s
+  [  8/56]  osc2.detune_c                101 clips    4.5s  ETA 3m38s
+  [  9/56]  osc2.detune_f                101 clips    4.5s  ETA 3m33s
+  [ 10/56]  osc2.octave                  101 clips    4.5s  ETA 3m29s
+  [ 11/56]  mix.osc1                     101 clips    4.5s  ETA 3m24s
+  [ 12/56]  mix.osc2                     101 clips    4.7s  ETA 3m20s
+  [ 13/56]  mix.noise                    101 clips    4.6s  ETA 3m15s
+  [ 14/56]  amp.attack                   101 clips    4.7s  ETA 3m11s
+  [ 15/56]  amp.decay                    101 clips    4.7s  ETA 3m07s
+  [ 16/56]  amp.sustain                  101 clips    4.7s  ETA 3m03s
+  [ 17/56]  amp.release                  101 clips    5.3s  ETA 3m00s
+  [ 18/56]  amp.alpha                    101 clips    4.6s  ETA 2m55s
+  [ 19/56]  mod.attack                   101 clips    4.6s  ETA 2m51s
+  [ 20/56]  mod.decay                    101 clips    4.8s  ETA 2m46s
+  [ 21/56]  mod.sustain                  101 clips    4.6s  ETA 2m42s
+  [ 22/56]  mod.release                  101 clips    4.8s  ETA 2m37s
+  [ 23/56]  mod.depth                    101 clips    4.6s  ETA 2m33s
+  [ 24/56]  flt.cutoff                   101 clips    4.5s  ETA 2m28s
+  [ 25/56]  flt.resonance                101 clips    4.5s  ETA 2m23s
+  [ 26/56]  flt.mode                     101 clips    4.6s  ETA 2m18s
+  [ 27/56]  flt.env_depth                101 clips    4.5s  ETA 2m14s
+  [ 28/56]  flt.lfo2_depth               101 clips    4.6s  ETA 2m09s
+  [ 29/56]  flt.key_follow               101 clips    4.6s  ETA 2m04s
+  [ 30/56]  lfo1.rate                    101 clips    4.6s  ETA 2m00s
+  [ 31/56]  lfo1.pitch_depth             101 clips    4.6s  ETA 1m55s
+  [ 32/56]  lfo1.amp_depth               101 clips    4.6s  ETA 1m50s
+  [ 33/56]  lfo1.wave                    101 clips    4.5s  ETA 1m46s
+  [ 34/56]  lfo1.delay                   101 clips    4.6s  ETA 1m41s
+  [ 35/56]  lfo2.rate                    101 clips    4.6s  ETA 1m36s
+  [ 36/56]  lfo2.flt_depth               101 clips    4.6s  ETA 1m32s
+  [ 37/56]  lfo2.wave                    101 clips    4.6s  ETA 1m27s
+  [ 38/56]  lfo2.delay                   101 clips    4.7s  ETA 1m23s
+  [ 39/56]  rev.room_size                101 clips    4.7s  ETA 1m18s
+  [ 40/56]  rev.wet                      101 clips    4.7s  ETA 1m13s
+  [ 41/56]  rev.damp                     101 clips    4.7s  ETA 1m09s
+  [ 42/56]  rev.width                    101 clips    4.6s  ETA 1m04s
+  [ 43/56]  cho.rate                     101 clips    4.7s  ETA 1m00s
+  [ 44/56]  cho.depth                    101 clips    4.7s  ETA 0m55s
+  [ 45/56]  cho.mix                      101 clips    4.5s  ETA 0m50s
+  [ 46/56]  cho.centre_delay             101 clips    4.7s  ETA 0m46s
+  [ 47/56]  del.time                     101 clips    4.6s  ETA 0m41s
+  [ 48/56]  del.feedback                 101 clips    4.7s  ETA 0m37s
+  [ 49/56]  del.mix                      101 clips    4.5s  ETA 0m32s
+  [ 50/56]  del.filter_hz                101 clips    4.6s  ETA 0m27s
+  [ 51/56]  dist.drive_db                101 clips    4.7s  ETA 0m23s
+  [ 52/56]  dist.tone                    101 clips    4.7s  ETA 0m18s
+  [ 53/56]  dist.mix                     101 clips    4.6s  ETA 0m13s
+  [ 54/56]  master.volume                101 clips    4.6s  ETA 0m09s
+  [ 55/56]  master.tune                  101 clips    4.7s  ETA 0m04s
+  [ 56/56]  master.phaser_mix            101 clips    4.6s  ETA 0m00s
+
+  Done in 4m19s — 5656 clips
+  WAVs -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\audio_cache_sweep
+
+  RUN END  2026-08-12T04:25:46  (duration 4m20s)

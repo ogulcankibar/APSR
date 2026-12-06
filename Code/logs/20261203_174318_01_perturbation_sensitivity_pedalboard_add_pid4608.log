@@ -1,0 +1,83 @@
+﻿======================================================================
+  RUN LOG  20261203_174318_01_perturbation_sensitivity_pedalboard_add_pid4608.log
+  started  : 2026-12-03T17:43:18
+  script   : 01_perturbation_sensitivity  (tag: pedalboard_add)
+  argv     : 01_perturbation_sensitivity.py --synth pedalboard_add
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_174318_01_perturbation_sensitivity_pedalboard_add_pid4608.log
+
+======================================================================
+  Perturbation Sensitivity Sweep  (S_i, new_beginning.md §2.1)
+  Synth        : Pedalboard additive  (35 analysed / 35 total parameters)
+  Trigger      : note 69 (440 Hz), 1.0s, velocity 64  |  clip 3.0s @ 48000 Hz  |  A_note_440Hz.mid
+  Sweep G      : 101  (step = 0.0100)
+  Reference    : in-sweep clip at p_i = 0.5 (background anchor 0.5)
+  Conditioning : EBU R128 (-23 LUFS)
+  Metrics      : rms, log_stft, log_mel, mfcc, centroid  (noise gate: 3.0x render-to-render floor, 1 pair(s))
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the noise floor)...
+  Noise floor  : rms=0, log_stft=0, log_mel=0, mfcc=0, centroid=0
+  [  1/35]  amp.attack                        rawSTFT=    35.51   10.4s  ETA 5m53s
+  [  2/35]  amp.decay                         rawSTFT=        0    9.7s  ETA 5m30s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [  3/35]  amp.sustain                       rawSTFT=    101.9    9.8s  ETA 5m18s
+  [  4/35]  amp.release                       rawSTFT=    201.9    9.9s  ETA 5m07s
+  [  5/35]  amp.alpha                         rawSTFT=    101.3   10.0s  ETA 4m58s
+  [  6/35]  lfo1.rate                         rawSTFT=    183.5    9.6s  ETA 4m47s
+  [  7/35]  lfo1.pitch_depth                  rawSTFT=    119.8    9.7s  ETA 4m36s
+  [  8/35]  lfo1.amp_depth                    rawSTFT=    64.28    9.9s  ETA 4m26s
+  [  9/35]  lfo1.wave                         rawSTFT=    121.3    9.5s  ETA 4m15s
+  [ 10/35]  lfo1.delay                        rawSTFT=    188.8    9.5s  ETA 4m05s
+  [ 11/35]  rev.room_size                     rawSTFT=    62.04    9.7s  ETA 3m54s
+  [ 12/35]  rev.wet                           rawSTFT=    113.2    9.6s  ETA 3m44s
+  [ 13/35]  rev.damp                          rawSTFT=    43.37    9.5s  ETA 3m34s
+  [ 14/35]  rev.width                         rawSTFT=    28.87   10.1s  ETA 3m25s
+  [ 15/35]  cho.rate                          rawSTFT=    389.5   10.8s  ETA 3m16s
+  [ 16/35]  cho.depth                         rawSTFT=    347.2   10.1s  ETA 3m07s
+  [ 17/35]  cho.mix                           rawSTFT=    195.9   10.4s  ETA 2m58s
+  [ 18/35]  cho.centre_delay                  rawSTFT=    219.1   10.9s  ETA 2m49s
+  [ 19/35]  del.time                          rawSTFT=    391.6   10.4s  ETA 2m39s
+  [ 20/35]  del.feedback                      rawSTFT=    236.4   10.9s  ETA 2m30s
+  [ 21/35]  del.mix                           rawSTFT=    212.1   10.3s  ETA 2m20s
+  [ 22/35]  del.filter_hz                     rawSTFT=    127.4    9.9s  ETA 2m10s
+  [ 23/35]  dist.drive_db                     rawSTFT=    139.9    9.8s  ETA 2m00s
+  [ 24/35]  dist.tone                         rawSTFT=    101.1   10.0s  ETA 1m50s
+  [ 25/35]  dist.mix                          rawSTFT=    46.79   11.2s  ETA 1m40s
+  [ 26/35]  master.volume                     rawSTFT=    39.06   11.0s  ETA 1m30s
+  [ 27/35]  master.tune                       rawSTFT=    602.2   10.6s  ETA 1m20s
+  [ 28/35]  master.phaser_mix                 rawSTFT=    85.72   10.1s  ETA 1m10s
+  [ 29/35]  add.partials                      rawSTFT=    427.1   10.7s  ETA 1m00s
+  [ 30/35]  add.tilt                          rawSTFT=    290.2   11.3s  ETA 0m50s
+  [ 31/35]  add.even                          rawSTFT=    106.5   11.4s  ETA 0m40s
+  [ 32/35]  add.inharm                        rawSTFT=    300.8   11.3s  ETA 0m30s
+  [ 33/35]  add.decay                         rawSTFT=    197.7   10.5s  ETA 0m20s
+  [ 34/35]  add.decay_tilt                    rawSTFT=    335.7   11.2s  ETA 0m10s
+  [ 35/35]  add.detune                        rawSTFT=    241.7   10.7s  ETA 0m00s
+
+======================================================================
+  Pedalboard additive — top-15 by S_i (magnitude)
+======================================================================
+    #  parameter                        S_i  S_shape     nm_rms  nm_log_stft  nm_log_mel    nm_mfcc  nm_centroid
+    1  master.tune                   0.9341   0.4705     0.7502     1.0000     1.0000     1.0000     0.9204
+    2  del.time                      0.6319   0.3086     1.0000     0.6503     0.6153     0.6413     0.2526
+    3  add.tilt                      0.5451   0.4076     0.3868     0.4819     0.4058     0.4508     1.0000
+    4  add.decay_tilt                0.4666   0.4559     0.0687     0.5575     0.4657     0.5048     0.7364
+    5  del.feedback                  0.4660   0.5789     0.8402     0.3925     0.4106     0.4431     0.2438
+    6  add.detune                    0.4043   0.5221     0.6500     0.4013     0.3531     0.3329     0.2842
+    7  cho.rate                      0.3927   0.2881     0.1161     0.6467     0.5827     0.5500     0.0681
+    8  add.partials                  0.3764   0.2530     0.0174     0.7093     0.4183     0.4502     0.2870
+    9  cho.depth                     0.3636   0.3530     0.1965     0.5766     0.5019     0.4536     0.0896
+   10  del.mix                       0.3625   0.2871     0.5492     0.3521     0.3646     0.3916     0.1551
+   11  add.decay                     0.3327   0.2727     0.4230     0.3283     0.3038     0.3236     0.2848
+   12  lfo1.pitch_depth              0.3190   0.6176     0.8395     0.1989     0.2113     0.1942     0.1512
+   13  amp.release                   0.2773   0.4566     0.4092     0.3353     0.2688     0.2624     0.1109
+   14  add.inharm                    0.2710   0.4881     0.1992     0.4995     0.3336     0.2668     0.0558
+   15  amp.sustain                   0.2601   0.4016     0.6066     0.1692     0.1594     0.1533     0.2118
+
+  Completed in 6m05s  (35 parameters x 101 renders)
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard_add\perturbation_sensitivity.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_add_perturbation_top15.png
+
+  RUN END  2026-12-03T17:49:24  (duration 6m05s)

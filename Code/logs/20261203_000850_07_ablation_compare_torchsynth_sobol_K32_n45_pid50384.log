@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000850_07_ablation_compare_torchsynth_sobol_K32_n45_pid50384.log
+  started  : 2026-12-03T00:08:50
+  script   : 07_ablation_compare  (tag: torchsynth_sobol_K32_n45)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sobol --suffix _K32_n45 --base _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000850_07_ablation_compare_torchsynth_sobol_K32_n45_pid50384.log
+
+========================================================================
+  TorchSynth — sobol ablation '_K32_n45' vs base '_K32'  (n = 76)
+========================================================================
+  Spearman rho = +0.9360    Kendall tau = +0.8118
+
+   #  base top-5                         ablation top-5                    
+   1  osc-2 tuning             7.146e+05  osc-2 mod depth          5.27e+05
+   2  osc-2 mod depth          6.121e+05  env-1 release            3.595e+05
+   3  env-1 release            2.022e+05  env-2 release            3.595e+05
+   4  env-2 release            2.022e+05  LFO-1 level env release  2.62e+05
+   5  mixer noise level        1.82e+05  LFO-2 level env release  2.62e+05
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  mod: LFO-1 → osc-1 amp           53.5    29.5   +24.0         1052.2         1215.3
+  mod: LFO-2 → osc-1 amp           53.5    29.5   +24.0         1052.2         1215.3
+  mod: env-1 → osc-1 amp           35.5    21.5   +14.0         3365.8         4007.9
+  env-1 sustain                    41.5    27.5   +14.0         1898.4         2255.4
+  mod: env-2 → osc-1 amp           35.5    21.5   +14.0         3365.8         4007.9
+  env-2 sustain                    41.5    27.5   +14.0         1898.4         2255.4
+  osc-1 tuning                     13.0    26.0   -13.0          21643         2815.7
+  LFO-2 rate env curve             29.0    41.5   -12.5         3579.3         585.28
+  LFO-1 frequency                  23.5    36.0   -12.5         5928.8         915.48
+  LFO-1 square mix                 45.5    57.5   -12.0         1487.7          144.4
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sobol_K32_n45.csv
+
+  RUN END  2026-12-03T00:08:50  (duration 0m00s)

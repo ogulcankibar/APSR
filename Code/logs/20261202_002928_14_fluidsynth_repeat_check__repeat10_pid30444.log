@@ -1,0 +1,250 @@
+﻿======================================================================
+  RUN LOG  20261202_002928_14_fluidsynth_repeat_check__repeat10_pid30444.log
+  started  : 2026-12-02T00:29:28
+  script   : 14_fluidsynth_repeat_check  (tag: _repeat10)
+  argv     : 14_fluidsynth_repeat_check.py --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2 --processes 10
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_002928_14_fluidsynth_repeat_check__repeat10_pid30444.log
+  Normalisation: EBU R128 (-23 LUFS)
+  Processes    : 10 x 330 renders (warm-up, 3 floor pairs, 20 baseline repeats, 3 sweeps of 101)
+  Controls     : gen.mod_hold, gen.mod_decay, gen.mod_sustain
+
+  ── process 1/10, attempt 1 ──
+
+  ── process 2/10, attempt 1 ──
+
+  ── process 3/10, attempt 1 ──
+
+  ── process 4/10, attempt 1 ──
+
+  ── process 5/10, attempt 1 ──
+
+  ── process 6/10, attempt 1 ──
+
+  ── process 7/10, attempt 1 ──
+
+  ── process 8/10, attempt 1 ──
+
+  ── process 9/10, attempt 1 ──
+
+  ── process 10/10, attempt 1 ──
+
+==============================================================================
+  E5 summary: 10 of 10 processes completed
+==============================================================================
+
+  Process 1 (attempts 1): floor log-STFT single 0, pooled 191.8; baseline 8 distinct of 27
+    gen.mod_hold       raw log-STFT     121.1  max     574.5  distinct  15  abnormal  53  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00473, LUFS -60.3, onset 0.0 ms, end 524 ms, dist. to modal 292.4
+        step   2 (p=0.02): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   4 (p=0.04): peak 0.00476, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 226.5
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+    gen.mod_decay      raw log-STFT     166.3  max     809.1  distinct  17  abnormal  47  ref abnormal yes  survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   4 (p=0.04): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   5 (p=0.05): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_sustain    raw log-STFT     90.91  max     315.7  distinct  18  abnormal  43  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 233
+        step   1 (p=0.01): peak 0.00476, LUFS -59.6, onset 0.0 ms, end 590 ms, dist. to modal 302.5
+        step   2 (p=0.02): peak 0.00476, LUFS -61.2, onset 0.0 ms, end 554 ms, dist. to modal 305.2
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   7 (p=0.07): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+
+  Process 2 (attempts 1): floor log-STFT single 191.8, pooled 219.2; baseline 7 distinct of 27
+    gen.mod_hold       raw log-STFT     67.39  max      1902  distinct  16  abnormal  24  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   2 (p=0.02): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 180
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 202.7
+        step   4 (p=0.04): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   5 (p=0.05): peak 0.00476, LUFS -59.7, onset 0.0 ms, end 570 ms, dist. to modal 303.8
+    gen.mod_decay      raw log-STFT     64.06  max     307.9  distinct  12  abnormal  30  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 249.7
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   2 (p=0.02): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   4 (p=0.04): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_sustain    raw log-STFT     64.63  max     330.7  distinct  16  abnormal  29  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   2 (p=0.02): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   7 (p=0.07): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+
+  Process 3 (attempts 1): floor log-STFT single 190.4, pooled 281.2; baseline 8 distinct of 27
+    gen.mod_hold       raw log-STFT     52.56  max     303.5  distinct  12  abnormal  26  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 194.9
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   4 (p=0.04): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_decay      raw log-STFT       186  max     320.6  distinct  17  abnormal  27  ref abnormal yes  survives gate: YES
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   2 (p=0.02): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   5 (p=0.05): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   7 (p=0.07): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_sustain    raw log-STFT     194.6  max     293.7  distinct  13  abnormal  21  ref abnormal yes  survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   7 (p=0.07): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 1096 ms, dist. to modal 277.2
+        step   9 (p=0.09): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 180
+        step  11 (p=0.11): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+
+  Process 4 (attempts 1): floor log-STFT single 0, pooled 219.2; baseline 5 distinct of 27
+    gen.mod_hold       raw log-STFT     64.42  max     327.3  distinct  14  abnormal  31  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   2 (p=0.02): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   4 (p=0.04): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 193.3
+    gen.mod_decay      raw log-STFT     55.65  max     294.5  distinct  12  abnormal  26  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   2 (p=0.02): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   4 (p=0.04): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+    gen.mod_sustain    raw log-STFT     24.48  max     302.9  distinct  12  abnormal  11  ref abnormal no   survives gate: YES
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   7 (p=0.07): peak 0.00473, LUFS -60.3, onset 0.0 ms, end 588 ms, dist. to modal 302.9
+        step  18 (p=0.18): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 197.7
+        step  35 (p=0.35): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 188.8
+        step  52 (p=0.52): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 189.4
+
+  Process 5 (attempts 1): floor log-STFT single 0, pooled 191.8; baseline 7 distinct of 27
+    gen.mod_hold       raw log-STFT     33.01  max     300.6  distinct  11  abnormal  16  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 195.4
+        step   4 (p=0.04): peak 0.00473, LUFS -60.4, onset 0.0 ms, end 603 ms, dist. to modal 296.7
+        step   5 (p=0.05): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   8 (p=0.08): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 195.7
+    gen.mod_decay      raw log-STFT       291  max     300.7  distinct  10  abnormal  14  ref abnormal yes  survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  22 (p=0.22): peak 0.00473, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 207.3
+        step  34 (p=0.34): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 181
+        step  40 (p=0.40): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 4.364
+    gen.mod_sustain    raw log-STFT     15.84  max     219.2  distinct   5  abnormal   8  ref abnormal no   survives gate: YES
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   7 (p=0.07): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  20 (p=0.20): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 188.3
+        step  34 (p=0.34): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 190.7
+
+  Process 6 (attempts 1): floor log-STFT single 190.4, pooled 190.4; baseline 7 distinct of 27
+    gen.mod_hold       raw log-STFT     55.65  max     316.3  distinct  18  abnormal  25  ref abnormal no   survives gate: YES
+        step   9 (p=0.09): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step  10 (p=0.10): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  11 (p=0.11): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  12 (p=0.12): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  13 (p=0.13): peak 0.00476, LUFS -60.3, onset 0.0 ms, end 542 ms, dist. to modal 301.2
+    gen.mod_decay      raw log-STFT      19.5  max     219.2  distinct   7  abnormal  10  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  19 (p=0.19): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  21 (p=0.21): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 194.5
+        step  44 (p=0.44): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_sustain    raw log-STFT     222.4  max     341.6  distinct  19  abnormal  49  ref abnormal yes  survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   5 (p=0.05): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   6 (p=0.06): peak 0.00476, LUFS -60.6, onset 0.0 ms, end 583 ms, dist. to modal 342.8
+        step   7 (p=0.07): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   8 (p=0.08): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+
+  Process 7 (attempts 1): floor log-STFT single 0, pooled 302.6; baseline 8 distinct of 27
+    gen.mod_hold       raw log-STFT     63.79  max       953  distinct  10  abnormal  27  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   2 (p=0.02): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   7 (p=0.07): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_decay      raw log-STFT     21.41  max     306.2  distinct   9  abnormal  10  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   3 (p=0.03): peak 0.00772, LUFS -60.3, onset 0.0 ms, end 633 ms, dist. to modal 295
+        step   5 (p=0.05): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 204.8
+        step   6 (p=0.06): peak 0.00476, LUFS -60.3, onset 0.0 ms, end 513 ms, dist. to modal 306.2
+        step  13 (p=0.13): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 188.8
+    gen.mod_sustain    raw log-STFT     191.2  max     312.3  distinct  13  abnormal  16  ref abnormal yes  survives gate: YES
+        step   7 (p=0.07): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step  22 (p=0.22): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 186.2
+        step  26 (p=0.26): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  39 (p=0.39): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 179.2
+        step  48 (p=0.48): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+
+  Process 8 (attempts 1): floor log-STFT single 317.9, pooled 317.9; baseline 9 distinct of 27
+    gen.mod_hold       raw log-STFT     33.61  max     315.5  distinct  14  abnormal  16  ref abnormal no   survives gate: no
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  10 (p=0.10): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 187.8
+        step  19 (p=0.19): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step  20 (p=0.20): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  27 (p=0.27): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_decay      raw log-STFT     21.44  max     219.2  distinct   7  abnormal  11  ref abnormal no   survives gate: no
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   9 (p=0.09): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step  10 (p=0.10): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  15 (p=0.15): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_sustain    raw log-STFT     163.3  max     303.9  distinct  17  abnormal  44  ref abnormal yes  survives gate: no
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 183.2
+        step   4 (p=0.04): peak 0.00473, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 207.3
+        step   9 (p=0.09): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 185
+
+  Process 9 (attempts 1): floor log-STFT single 190.4, pooled 191.8; baseline 9 distinct of 27
+    gen.mod_hold       raw log-STFT     45.28  max     314.6  distinct  15  abnormal  20  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00473, LUFS -59.5, onset 0.0 ms, end 650 ms, dist. to modal 314.6
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   7 (p=0.07): peak 0.00473, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 224.9
+        step   8 (p=0.08): peak 0.00473, LUFS -60.5, onset 0.0 ms, end 640 ms, dist. to modal 287.3
+    gen.mod_decay      raw log-STFT     42.79  max     334.3  distinct  16  abnormal  19  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   2 (p=0.02): peak 0.00476, LUFS -59.7, onset 0.0 ms, end 588 ms, dist. to modal 303.1
+        step  11 (p=0.11): peak 0.00671, LUFS -60.6, onset 0.0 ms, end 643 ms, dist. to modal 312.3
+        step  14 (p=0.14): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  23 (p=0.23): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 206.4
+    gen.mod_sustain    raw log-STFT      28.4  max     300.6  distinct  14  abnormal  14  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 183.6
+        step   6 (p=0.06): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 178.7
+        step   7 (p=0.07): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 184.2
+
+  Process 10 (attempts 1): floor log-STFT single 191.8, pooled 251.8; baseline 6 distinct of 27
+    gen.mod_hold       raw log-STFT     35.11  max     326.8  distinct  13  abnormal  16  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  10 (p=0.10): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 651 ms, dist. to modal 203.3
+        step  16 (p=0.16): peak 0.00855, LUFS -59.8, onset 0.0 ms, end 649 ms, dist. to modal 299.3
+        step  20 (p=0.20): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step  21 (p=0.21): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_decay      raw log-STFT     226.5  max      2106  distinct  12  abnormal  23  ref abnormal yes  survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   1 (p=0.01): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   2 (p=0.02): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   4 (p=0.04): peak 0.00476, LUFS -60.4, onset 0.0 ms, end 542 ms, dist. to modal 302
+        step   5 (p=0.05): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+    gen.mod_sustain    raw log-STFT     51.97  max      2127  distinct  10  abnormal  15  ref abnormal no   survives gate: YES
+        step   0 (p=0.00): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   3 (p=0.03): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+        step   9 (p=0.09): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step  10 (p=0.10): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 219.2
+        step  11 (p=0.11): peak 0.00467, LUFS -60.3, onset 6.4 ms, end 653 ms, dist. to modal 191.8
+
+  Earlier processes (01 worker logs, raw mean log-STFT):
+    gen.mod_hold       2026-07-08: 0   2026-07-13 canonical: 3.705   2026-07-21 _fp3: 2.793
+    gen.mod_decay      2026-07-08: 0   2026-07-13 canonical: 0   2026-07-21 _fp3: 0
+    gen.mod_sustain    2026-07-08: 0   2026-07-13 canonical: 2099   2026-07-21 _fp3: 0
+  Reference clip of gen.mod_hold identical across processes: yes
+  Reference clip of gen.mod_decay identical across processes: no
+  Reference clip of gen.mod_sustain identical across processes: no
+
+  Renders CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\repeat_check_renders_repeat10.csv
+  Summary CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\repeat_check_summary_repeat10.csv
+  WAVs        -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\repeat_check_repeat10
+
+  RUN END  2026-12-02T00:35:18  (duration 5m50s)

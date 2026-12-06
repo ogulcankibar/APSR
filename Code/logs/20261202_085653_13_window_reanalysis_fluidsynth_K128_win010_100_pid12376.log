@@ -1,0 +1,217 @@
+﻿======================================================================
+  RUN LOG  20261202_085653_13_window_reanalysis_fluidsynth_K128_win010_100_pid12376.log
+  started  : 2026-12-02T08:56:53
+  script   : 13_window_reanalysis  (tag: fluidsynth_K128_win010_100)
+  argv     : 13_window_reanalysis.py --synth fluidsynth
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_085653_13_window_reanalysis_fluidsynth_K128_win010_100_pid12376.log
+  Loudness : EBU R128 (-23 LUFS)
+  Cache    : audio_cache_K128  (no rendering)
+  Window   : 0.10-1.00 s = samples 4800-48000 (165 STFT frames; full clip 559)
+  Segment  : re-normalised to -23 LUFS (gate -70 LUFS)
+  Suffix   : _K128_win010_100
+
+========================================================================
+  FluidSynth: 48 parameters from D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\audio_cache_K128
+========================================================================
+  NOTE: no render-noise floor is subtracted here (the baseline renders
+        are not cached); canonical FluidSynth V subtracts it.
+  [  1/48]  note.pitch_bend                K=128  V_full=      44082  V_win=      23943   5.4s  ETA 4m12s
+  [  2/48]  cc.modulation                  K=128  V_full=      36736  V_win=      18630   5.3s  ETA 4m05s
+  [  3/48]  cc.breath                      K=128  V_full=          0  V_win=          0   5.2s  ETA 3m57s
+  [  4/48]  cc.expression                  K=128  V_full= 9.9312e+05  V_win= 3.3523e+05   5.1s  ETA 3m50s
+  [  5/48]  cc.balance                     K=128  V_full=      50552  V_win=      25033   5.0s  ETA 3m43s
+  [  6/48]  cc.pan                         K=128  V_full=      53336  V_win=      27350   5.2s  ETA 3m38s
+  [  7/48]  cc.brightness                  K=128  V_full=          0  V_win=          0   5.1s  ETA 3m32s
+  [  8/48]  cc.resonance                   K=128  V_full=          0  V_win=          0   5.2s  ETA 3m27s
+  [  9/48]  cc.attack_time                 K=128  V_full=          0  V_win=          0   5.2s  ETA 3m22s
+  [ 10/48]  cc.release_time                K=128  V_full=          0  V_win=          0   5.3s  ETA 3m17s
+  [ 11/48]  cc.vib_rate                    K=128  V_full=          0  V_win=          0   5.6s  ETA 3m13s
+  [ 12/48]  cc.vib_depth                   K=128  V_full=          0  V_win=          0   5.4s  ETA 3m08s
+  [ 13/48]  cc.vib_delay                   K=128  V_full=          0  V_win=          0   5.4s  ETA 3m04s
+  [ 14/48]  cc.portamento                  K=128  V_full=          0  V_win=          0   5.5s  ETA 2m59s
+  [ 15/48]  cc.reverb                      K=128  V_full=      28272  V_win=      16505   5.5s  ETA 2m54s
+  [ 16/48]  cc.chorus                      K=128  V_full=      22322  V_win=      15743   5.4s  ETA 2m49s
+  [ 17/48]  cc.tremolo                     K=128  V_full=          0  V_win=          0   5.5s  ETA 2m44s
+  [ 18/48]  cc.phaser                      K=128  V_full=          0  V_win=          0   5.5s  ETA 2m39s
+  [ 19/48]  cc.detune                      K=128  V_full=          0  V_win=          0   5.4s  ETA 2m34s
+  [ 20/48]  gen.vol_attack                 K=128  V_full=      11501  V_win=     7707.9   5.5s  ETA 2m29s
+  [ 21/48]  gen.vol_hold                   K=128  V_full=      17724  V_win=      10839   5.6s  ETA 2m24s
+  [ 22/48]  gen.vol_decay                  K=128  V_full=          0  V_win=          0   5.3s  ETA 2m18s
+  [ 23/48]  gen.vol_sustain                K=128  V_full=          0  V_win=          0   5.6s  ETA 2m13s
+  [ 24/48]  gen.vol_release                K=128  V_full=      34241  V_win=          0   5.8s  ETA 2m08s
+  [ 25/48]  gen.attenuation                K=128  V_full= 1.0402e+06  V_win= 3.5844e+05   5.6s  ETA 2m03s
+  [ 26/48]  gen.mod_attack                 K=128  V_full=      10315  V_win=     7488.8   5.6s  ETA 1m58s
+  [ 27/48]  gen.mod_hold                   K=128  V_full=      15941  V_win=      11303   5.5s  ETA 1m53s
+  [ 28/48]  gen.mod_decay                  K=128  V_full=      28192  V_win=      16509   5.6s  ETA 1m48s
+  [ 29/48]  gen.mod_sustain                K=128  V_full=          0  V_win=          0   5.6s  ETA 1m42s
+  [ 30/48]  gen.mod_release                K=128  V_full=     8147.8  V_win=          0   5.7s  ETA 1m37s
+  [ 31/48]  gen.filter_fc                  K=128  V_full=      64994  V_win=      33419   5.5s  ETA 1m32s
+  [ 32/48]  gen.filter_q                   K=128  V_full= 5.4661e+05  V_win=  1.641e+05   5.7s  ETA 1m26s
+  [ 33/48]  gen.mod_env_flt                K=128  V_full=  1.408e+06  V_win= 5.0403e+05   5.7s  ETA 1m21s
+  [ 34/48]  gen.mod_lfo_flt                K=128  V_full=      43201  V_win=      22998   5.4s  ETA 1m16s
+  [ 35/48]  gen.mod_lfo_freq               K=128  V_full=          0  V_win=          0   5.4s  ETA 1m10s
+  [ 36/48]  gen.mod_lfo_dly                K=128  V_full=          0  V_win=          0   5.6s  ETA 1m05s
+  [ 37/48]  gen.vib_lfo_freq               K=128  V_full=      37458  V_win=      18376   5.6s  ETA 0m59s
+  [ 38/48]  gen.vib_lfo_dly                K=128  V_full=      22733  V_win=      12471   5.7s  ETA 0m54s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 39/48]  gen.mod_lfo_pit                K=128  V_full= 6.8798e+05  V_win= 2.7538e+05   5.6s  ETA 0m49s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 40/48]  gen.vib_lfo_pit                K=128  V_full= 6.8797e+05  V_win= 2.7538e+05   5.6s  ETA 0m43s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 41/48]  gen.mod_env_pit                K=128  V_full= 1.5228e+06  V_win= 5.3098e+05   5.8s  ETA 0m38s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 42/48]  gen.coarse_tune                K=128  V_full= 1.5282e+06  V_win= 5.3308e+05   5.6s  ETA 0m32s
+  [ 43/48]  gen.fine_tune                  K=128  V_full=      54306  V_win=      28566   5.6s  ETA 0m27s
+  [ 44/48]  gen.scale_tuning               K=128  V_full=          0  V_win=          0   5.7s  ETA 0m21s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 45/48]  gen.mod_lfo_vol                K=128  V_full= 6.5121e+05  V_win= 1.8499e+05   5.8s  ETA 0m16s
+  [ 46/48]  gen.reverb_send                K=128  V_full=      34645  V_win=      17151   5.8s  ETA 0m10s
+  [ 47/48]  gen.chorus_send                K=128  V_full=      30442  V_win=      16627   5.9s  ETA 0m05s
+  [ 48/48]  gen.sample_start               K=128  V_full= 7.0659e+05  V_win= 2.1526e+05   5.5s  ETA 0m00s
+
+  Clips read: 48 x 128   segments below about -60 dBFS: 311
+  rho(V_full_cache, V_canonical) = +0.9993   (cache fidelity)
+  rho(V_window, V_full_cache)    = +0.9737   (five-map aggregate: +0.9498)
+  rho(S, V): canonical +0.9841   full cache +0.9827   window +0.9409
+  rho(S, V_agg): full cache +0.9924   window +0.9445
+
+   #  top-5, full clip (cache)           top-5, window                     
+   1  coarse tune (SF2)                  coarse tune (SF2)                 
+   2  mod-env to pitch (SF2)             mod-env to pitch (SF2)            
+   3  mod-env to filter (SF2)            mod-env to filter (SF2)           
+   4  attenuation (SF2)                  attenuation (SF2)                 
+   5  expression (CC)                    expression (CC)                   
+  Shared by both top-5 lists: 5 of 5
+  Window CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\sobol_variance_K128_win010_100.csv
+  Full   CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\sobol_variance_K128_cachefull.csv
+  Summary CSV: keeping the existing rows of csound, pedalboard, pyo, torchsynth
+
+========================================================================
+  Summary, window 0.10-1.00 s (re-normalised)
+========================================================================
+  backend       n  fidelity  win/full  S/V full  S/V win  top-5
+  FluidSynth   48   +0.9993   +0.9737   +0.9827  +0.9409    5/5
+
+  Summary CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\window_reanalysis_K128_win010_100.csv
+
+  RUN END  2026-12-02T09:01:17  (duration 4m24s)

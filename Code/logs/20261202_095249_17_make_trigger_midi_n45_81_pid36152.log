@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20261202_095249_17_make_trigger_midi_n45_81_pid36152.log
+  started  : 2026-12-02T09:52:49
+  script   : 17_make_trigger_midi  (tag: n45_81)
+  argv     : 17_make_trigger_midi.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_095249_17_make_trigger_midi_n45_81_pid36152.log
+
+  Source : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\data\00_MIDI_FILES\A_note_440Hz.mid
+           ['program_change channel=0 program=0 time=0', 'note_on channel=0 note=69 velocity=64 time=0', 'note_off channel=0 note=69 velocity=64 time=960', "MetaMessage('end_of_track', time=0)"]
+  note 45: A2_note_110Hz.mid exists, kept (use --force to rewrite)
+           read-back OK
+  note 81: A5_note_880Hz.mid exists, kept (use --force to rewrite)
+           read-back OK
+
+  Done.
+
+  RUN END  2026-12-02T09:52:49  (duration 0m00s)

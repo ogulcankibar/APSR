@@ -1,0 +1,22 @@
+﻿======================================================================
+  RUN LOG  20261202_211349_02_sobol_variance_pedalboard_K32_n81_refinalize_pid41064.log
+  started  : 2026-12-02T21:13:49
+  script   : 02_sobol_variance  (tag: pedalboard_K32_n81_refinalize)
+  argv     : 02_sobol_variance.py --refinalize --synth pedalboard --note 81 --n-sobol 32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_211349_02_sobol_variance_pedalboard_K32_n81_refinalize_pid41064.log
+
+  Excluded (not analysed, see conditioning.py): lfo2.flt_depth
+  Refinalized 55 parameters (no rendering). Top-5 by V:
+    1. flt.mode                     V=8.0917e+05
+    2. del.time                     V=97845
+    3. del.mix                      V=79306
+    4. cho.rate                     V=78320
+    5. cho.depth                    V=73919
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\sobol_variance_K32_n81.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_sobol_variance_top15_K32_n81.png
+
+  RUN END  2026-12-02T21:13:49  (duration 0m00s)

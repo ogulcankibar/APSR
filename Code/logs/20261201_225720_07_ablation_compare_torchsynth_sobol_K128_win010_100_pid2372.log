@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261201_225720_07_ablation_compare_torchsynth_sobol_K128_win010_100_pid2372.log
+  started  : 2026-12-01T22:57:20
+  script   : 07_ablation_compare  (tag: torchsynth_sobol_K128_win010_100)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sobol --suffix _K128_win010_100 --base _K128_cachefull
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261201_225720_07_ablation_compare_torchsynth_sobol_K128_win010_100_pid2372.log
+
+========================================================================
+  TorchSynth — sobol ablation '_K128_win010_100' vs base '_K128_cachefull'  (n = 76)
+========================================================================
+  Spearman rho = +0.8488    Kendall tau = +0.7379
+
+   #  base top-5                         ablation top-5                    
+   1  osc-2 tuning             4.656e+05  osc-2 tuning             2.975e+05
+   2  env-1 release            4.429e+05  osc-2 mod depth          2.676e+05
+   3  env-2 release            4.429e+05  mixer noise level        8.937e+04
+   4  osc-2 mod depth          4.038e+05  mixer osc-2 level        2.981e+04
+   5  LFO-1 level env release  3.158e+05  osc-2 shape              1.452e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  LFO-1 level env release           5.5    46.0   -40.5     3.1578e+05         1712.7
+  LFO-2 level env release           5.5    45.0   -39.5     3.1578e+05         1712.8
+  env-2 release                     2.5    37.5   -35.0     4.4285e+05         1981.9
+  env-1 release                     2.5    37.5   -35.0     4.4285e+05         1981.9
+  LFO-2 level env attack           27.0    51.5   -24.5         5844.5         1274.6
+  LFO-1 level env attack           28.0    51.5   -23.5         5844.4         1274.6
+  env-2 attack                     14.5    35.5   -21.0          12041         2046.7
+  env-1 attack                     14.5    35.5   -21.0          12041         2046.7
+  LFO-1 square mix                 40.0    26.0   +14.0         4752.2         2347.8
+  LFO-2 square mix                 39.0    25.0   +14.0         4752.3           2348
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sobol_K128_win010_100.csv
+
+  RUN END  2026-12-01T22:57:20  (duration 0m00s)

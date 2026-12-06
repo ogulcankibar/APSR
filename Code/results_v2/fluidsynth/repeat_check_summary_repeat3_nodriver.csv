@@ -1,0 +1,13 @@
+attempts,param,process,abnormal_steps,floor_pooled_centroid,floor_pooled_log_mel,floor_pooled_log_stft,floor_pooled_mfcc,floor_pooled_rms,floor_single_centroid,floor_single_log_mel,floor_single_log_stft,floor_single_mfcc,floor_single_rms,gated_pooled_floor,gated_single_floor,max_centroid,max_log_mel,max_log_stft,max_mfcc,max_rms,n_abnormal,n_distinct,n_renders,raw_centroid,raw_log_mel,raw_log_stft,raw_mfcc,raw_rms,ref_abnormal,survives_gate_single
+1,baseline (floor),1,,0,0,0,0,0,0,0,0,0,0,,,,,,,,0,1,27,,,,,,,
+1,gen.mod_hold,1,,,,,,,,,,,,rms;log_stft;log_mel;mfcc;centroid,rms;log_stft;log_mel;mfcc;centroid,0,0,0,0,0,0,1,101,0,0,0,0,0,0,0
+1,gen.mod_decay,1,,,,,,,,,,,,rms;log_stft;log_mel;mfcc;centroid,rms;log_stft;log_mel;mfcc;centroid,0,0,0,0,0,0,1,101,0,0,0,0,0,0,0
+1,gen.mod_sustain,1,,,,,,,,,,,,rms;log_stft;log_mel;mfcc;centroid,rms;log_stft;log_mel;mfcc;centroid,0,0,0,0,0,0,1,101,0,0,0,0,0,0,0
+1,baseline (floor),2,,0,0,0,0,0,0,0,0,0,0,,,,,,,,0,1,27,,,,,,,
+1,gen.mod_hold,2,,,,,,,,,,,,rms;log_stft;log_mel;mfcc;centroid,rms;log_stft;log_mel;mfcc;centroid,0,0,0,0,0,0,1,101,0,0,0,0,0,0,0
+1,gen.mod_decay,2,,,,,,,,,,,,rms;log_stft;log_mel;mfcc;centroid,rms;log_stft;log_mel;mfcc;centroid,0,0,0,0,0,0,1,101,0,0,0,0,0,0,0
+1,gen.mod_sustain,2,,,,,,,,,,,,rms;log_stft;log_mel;mfcc;centroid,rms;log_stft;log_mel;mfcc;centroid,0,0,0,0,0,0,1,101,0,0,0,0,0,0,0
+1,baseline (floor),3,,0,0,0,0,0,0,0,0,0,0,,,,,,,,0,1,27,,,,,,,
+1,gen.mod_hold,3,,,,,,,,,,,,rms;log_stft;log_mel;mfcc;centroid,rms;log_stft;log_mel;mfcc;centroid,0,0,0,0,0,0,1,101,0,0,0,0,0,0,0
+1,gen.mod_decay,3,,,,,,,,,,,,rms;log_stft;log_mel;mfcc;centroid,rms;log_stft;log_mel;mfcc;centroid,0,0,0,0,0,0,1,101,0,0,0,0,0,0,0
+1,gen.mod_sustain,3,,,,,,,,,,,,rms;log_stft;log_mel;mfcc;centroid,rms;log_stft;log_mel;mfcc;centroid,0,0,0,0,0,0,1,101,0,0,0,0,0,0,0

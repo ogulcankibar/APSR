@@ -1,0 +1,51 @@
+﻿======================================================================
+  RUN LOG  20261202_010104_03_correlation_validation_fluidsynth_offline_K128_offline_pid34300.log
+  started  : 2026-12-02T01:01:04
+  script   : 03_correlation_validation  (tag: fluidsynth_offline_K128_offline)
+  argv     : 03_correlation_validation.py --synth fluidsynth --s-suffix _offline --v-suffix _K128_offline
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_010104_03_correlation_validation_fluidsynth_offline_K128_offline_pid34300.log
+  S source: perturbation_sensitivity_offline.csv
+  V source: sobol_variance_K128_offline.csv
+
+  [figure audit] fluidsynth_rank_agreement_offline_K128_offline.png: 82.0 x 100.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_rank_agreement_offline_K128_offline.png
+
+==================================================================
+  FluidSynth  (n = 48 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.9997   p = 3.608e-76
+  Spearman rho(S, V_agg)      = +0.9994   p = 3.017e-69   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  cc.expression                1.0000    1.0   1.0   +0.0
+    2  cc.pan                       0.2550    2.0   2.0   +0.0
+    3  cc.balance                   0.2394    3.0   3.0   +0.0
+    4  cc.modulation                0.2016    4.0   5.0   -1.0
+    5  note.pitch_bend              0.1705    5.0   4.0   +1.0
+    6  cc.reverb                    0.1586    6.0   6.0   +0.0
+    7  cc.chorus                    0.1216    7.0   7.0   +0.0
+   28  cc.brightness                0.0000   28.0  28.0   +0.0
+   28  cc.detune                    0.0000   28.0  28.0   +0.0
+   28  cc.attack_time               0.0000   28.0  28.0   +0.0
+
+  Strongest disagreements (|rank gap|):
+    cc.modulation              S_rk=4  V_rk=5  (S high / V low)
+    note.pitch_bend            S_rk=5  V_rk=4  (V high / S low)
+    cc.breath                  S_rk=28  V_rk=28  (V high / S low)
+    cc.attack_time             S_rk=28  V_rk=28  (V high / S low)
+    cc.brightness              S_rk=28  V_rk=28  (V high / S low)
+  Pairs CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\validation_pairs_offline_K128_offline.csv
+  Figure    -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_rank_agreement_offline_K128_offline.png
+
+==================================================================
+  Cross-backend validation summary  (headline | five-map aggregate)
+==================================================================
+  FluidSynth   rho = +0.9997  rho_agg = +0.9994  (p = 3.61e-76, n = 48)  [STRONG]
+
+  Summary -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\validation_summary_offline_K128_offline.csv
+
+  RUN END  2026-12-02T01:01:04  (duration 0m00s)

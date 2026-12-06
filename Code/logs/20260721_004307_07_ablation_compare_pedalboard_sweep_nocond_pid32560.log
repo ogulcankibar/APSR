@@ -1,0 +1,39 @@
+﻿======================================================================
+  RUN LOG  20260721_004307_07_ablation_compare_pedalboard_sweep_nocond_pid32560.log
+  started  : 2026-07-21T00:43:07
+  script   : 07_ablation_compare  (tag: pedalboard_sweep_nocond)
+  argv     : 07_ablation_compare.py --synth pedalboard --kind sweep --suffix _nocond
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260721_004307_07_ablation_compare_pedalboard_sweep_nocond_pid32560.log
+
+========================================================================
+  Pedalboard — sweep ablation '_nocond' vs base 'canonical'  (n = 56)
+========================================================================
+  Spearman rho = +0.8965    Kendall tau = +0.8106
+
+   #  base top-5                         ablation top-5                    
+   1  filter mode                     1  filter mode                0.8924
+   2  filter cutoff              0.4195  distortion drive           0.6079
+   3  delay time                   0.37  filter cutoff               0.419
+   4  delay mix                  0.3086  delay time                 0.2971
+   5  master tune                0.3065  chorus rate                0.2766
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  master volume                    44.0    11.0   +33.0       0.022374        0.23861
+  distortion mix                   32.0     7.0   +25.0       0.097805        0.25854
+  distortion drive                 22.0     2.0   +20.0         0.1443        0.60789
+  reverb wet mix                   35.0    23.0   +12.0       0.089507        0.14707
+  mixer noise level                16.0     6.0   +10.0        0.18214        0.26385
+  amp env release                   7.0    16.0    -9.0        0.29124        0.18674
+  delay mix                         4.0    13.0    -9.0        0.30864        0.22635
+  delay tone filter                18.0    10.0    +8.0        0.16592        0.24667
+  osc-2 detune (coarse)            12.0    19.0    -7.0        0.20889        0.16628
+  osc-2 detune (fine)              14.0    21.0    -7.0        0.19473        0.15524
+
+  Comparison CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\ablation_compare_sweep_nocond.csv
+
+  RUN END  2026-07-21T00:43:08  (duration 0m01s)

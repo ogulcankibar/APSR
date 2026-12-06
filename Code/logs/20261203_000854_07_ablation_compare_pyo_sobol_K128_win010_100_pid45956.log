@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000854_07_ablation_compare_pyo_sobol_K128_win010_100_pid45956.log
+  started  : 2026-12-03T00:08:54
+  script   : 07_ablation_compare  (tag: pyo_sobol_K128_win010_100)
+  argv     : 07_ablation_compare.py --synth pyo --kind sobol --suffix _K128_win010_100 --base _K128_cachefull
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000854_07_ablation_compare_pyo_sobol_K128_win010_100_pid45956.log
+
+========================================================================
+  Pyo — sobol ablation '_K128_win010_100' vs base '_K128_cachefull'  (n = 51)
+========================================================================
+  Spearman rho = +0.9705    Kendall tau = +0.8933
+
+   #  base top-5                         ablation top-5                    
+   1  filter type              1.586e+06  filter type              5.034e+05
+   2  amp env release          1.351e+06  amp env release          3.041e+05
+   3  filter resonance         3.984e+05  delay mix                1.603e+05
+   4  delay mix                2.498e+05  filter resonance         1.399e+05
+   5  master volume            1.811e+05  master volume            1.009e+05
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  distortion drive                 27.0    44.0   -17.0       1.06e+05          37063
+  distortion input gain            19.0    26.0    -7.0     1.0754e+05          40768
+  LFO-2 flt depth                  34.0    41.0    -7.0      1.036e+05          37317
+  chorus mix                       24.0    30.0    -6.0     1.0668e+05          38860
+  mod env decay                    42.0    36.0    +6.0     1.0194e+05          37629
+  chorus feedback                  40.0    45.0    -5.0     1.0198e+05          37026
+  amp env decay                    44.0    39.0    +5.0     1.0177e+05          37475
+  delay feedback                   35.0    31.0    +4.0     1.0307e+05          38191
+  distortion slope                 18.0    22.0    -4.0     1.0937e+05          41721
+  LFO-1 pitch depth                39.0    42.0    -3.0       1.02e+05          37304
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\ablation_compare_sobol_K128_win010_100.csv
+
+  RUN END  2026-12-03T00:08:54  (duration 0m00s)

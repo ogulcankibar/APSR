@@ -1,0 +1,13 @@
+﻿======================================================================
+  RUN LOG  20261203_212058_01_perturbation_sensitivity_fluidsynth_c15_pid41420.log
+  started  : 2026-12-03T21:20:58
+  script   : 01_perturbation_sensitivity  (tag: fluidsynth_c15)
+  argv     : 01_perturbation_sensitivity.py --synth fluidsynth --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2 --clip-sec 1.5
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_212058_01_perturbation_sensitivity_fluidsynth_c15_pid41420.log
+
+
+  RUN END  2026-12-03T21:23:37  (duration 2m38s)

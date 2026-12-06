@@ -1,0 +1,51 @@
+﻿======================================================================
+  RUN LOG  20261203_180146_03_correlation_validation_pedalboard_add_K128_pid17864.log
+  started  : 2026-12-03T18:01:46
+  script   : 03_correlation_validation  (tag: pedalboard_add_K128)
+  argv     : 03_correlation_validation.py --synth pedalboard_add
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_180146_03_correlation_validation_pedalboard_add_K128_pid17864.log
+  S source: perturbation_sensitivity.csv
+  V source: sobol_variance_K128.csv
+
+  [figure audit] pedalboard_add_rank_agreement_K128.png: 82.0 x 100.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_add_rank_agreement_K128.png
+
+==================================================================
+  Pedalboard additive  (n = 35 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.9036   p = 1.067e-13
+  Spearman rho(S, V_agg)      = +0.9440   p = 1.881e-17   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  master.tune                  0.9341    1.0   1.0   +0.0
+    2  del.time                     0.6319    2.0   4.0   -2.0
+    3  add.tilt                     0.5451    3.0   5.0   -2.0
+    4  add.decay_tilt               0.4666    4.0   3.0   +1.0
+    5  del.feedback                 0.4660    5.0   8.0   -3.0
+    6  add.detune                   0.4043    6.0  13.0   -7.0
+    7  cho.rate                     0.3927    7.0   6.0   +1.0
+    8  add.partials                 0.3764    8.0   2.0   +6.0
+    9  cho.depth                    0.3636    9.0   7.0   +2.0
+   10  del.mix                      0.3625   10.0  10.0   +0.0
+
+  Strongest disagreements (|rank gap|):
+    lfo1.pitch_depth           S_rk=12  V_rk=26  (S high / V low)
+    amp.sustain                S_rk=15  V_rk=24  (S high / V low)
+    amp.release                S_rk=13  V_rk=20  (S high / V low)
+    add.detune                 S_rk=6  V_rk=13  (S high / V low)
+    cho.mix                    S_rk=19  V_rk=12  (V high / S low)
+  Pairs CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard_add\validation_pairs_K128.csv
+  Figure    -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_add_rank_agreement_K128.png
+
+==================================================================
+  Cross-backend validation summary  (headline | five-map aggregate)
+==================================================================
+  Pedalboard additive rho = +0.9036  rho_agg = +0.9440  (p = 1.07e-13, n = 35)  [STRONG]
+
+  Summary -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\validation_summary_K128_pedalboard_add.csv
+
+  RUN END  2026-12-03T18:01:47  (duration 0m01s)

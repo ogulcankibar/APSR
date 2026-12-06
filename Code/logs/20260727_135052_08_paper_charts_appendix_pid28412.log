@@ -1,0 +1,26 @@
+﻿======================================================================
+  RUN LOG  20260727_135052_08_paper_charts_appendix_pid28412.log
+  started  : 2026-07-27T13:50:52
+  script   : 08_paper_charts  (tag: appendix)
+  argv     : 08_paper_charts.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260727_135052_08_paper_charts_appendix_pid28412.log
+
+  -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\appendix_k_convergence.png
+  -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\appendix_sensitivity_concentration.png
+     90% reached at k / N (zero-score params):
+       TorchSynth   k= 26 of  76   (24 score exactly 0)
+       Pyo          k=  5 of  56   (29 score exactly 0)
+       Pedalboard   k= 34 of  56   (4 score exactly 0)
+       Csound       k= 32 of  52   (8 score exactly 0)
+       FluidSynth   k=  4 of  48   (26 score exactly 0)
+  -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\appendix_functional_families.png
+  -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\appendix_conditioning_ablation.png
+  -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\appendix_anchor_robustness.png
+
+  All appendix charts written.
+
+  RUN END  2026-07-27T13:51:06  (duration 0m13s)

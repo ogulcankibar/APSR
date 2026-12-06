@@ -1,0 +1,123 @@
+﻿======================================================================
+  RUN LOG  20260713_233959_02_sobol_variance_torchsynth_pid59752.log
+  started  : 2026-07-13T23:39:59
+  script   : 02_sobol_variance  (tag: torchsynth)
+  argv     : 02_sobol_variance.py --synth torchsynth --n-sobol 64 --no-export
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_233959_02_sobol_variance_torchsynth_pid59752.log
+
+======================================================================
+  Test 2 — Sobol Output-Variance Validation (V_i)
+  Synth        : TorchSynth  (76 analysed / 76 total parameters)
+  Sobol K      : 64 deterministic quasi-uniform values (same set for every parameter)
+  Conditioning : EBU R128 (-23 LUFS)
+  V_i maps     : log_stft, log_mel, mfcc, rms_env, centroid  (headline: log_stft)
+  Audio cache  : DISABLED (--no-export)
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the variance floor)...
+  Var floor    : log_stft=0, log_mel=0, mfcc=0, rms_env=0, centroid=0
+  [  1/76]  adsr1.attack                      V=       11285    1.9s  ETA 2m24s
+  [  2/76]  adsr1.decay                       V=  3.4653e-24    1.7s  ETA 2m14s
+  [  3/76]  adsr1.sustain                     V=  3.4653e-24    1.6s  ETA 2m08s
+  [  4/76]  adsr1.release                     V=  4.3755e+05    1.4s  ETA 2m00s
+  [  5/76]  adsr1.alpha                       V=      7845.1    1.6s  ETA 1m58s
+  [  6/76]  adsr2.attack                      V=       11285    1.7s  ETA 1m56s
+  [  7/76]  adsr2.decay                       V=  3.4653e-24    1.7s  ETA 1m54s
+  [  8/76]  adsr2.sustain                     V=  3.4653e-24    1.7s  ETA 1m53s
+  [  9/76]  adsr2.release                     V=  4.3755e+05    1.5s  ETA 1m50s
+  [ 10/76]  adsr2.alpha                       V=      7845.1    1.7s  ETA 1m49s
+  [ 11/76]  lfo1.frequency                    V=      4648.9    1.7s  ETA 1m48s
+  [ 12/76]  lfo1.mod_depth                    V=      3464.2    1.7s  ETA 1m47s
+  [ 13/76]  lfo1.initial_phase                V=      3424.2    1.7s  ETA 1m45s
+  [ 14/76]  lfo1.sin                          V=      152.88    1.7s  ETA 1m44s
+  [ 15/76]  lfo1.tri                          V=       150.1    1.8s  ETA 1m43s
+  [ 16/76]  lfo1.saw                          V=      1176.8    1.7s  ETA 1m41s
+  [ 17/76]  lfo1.rsaw                         V=      1186.5    1.7s  ETA 1m40s
+  [ 18/76]  lfo1.sqr                          V=      1423.9    1.8s  ETA 1m38s
+  [ 19/76]  lfo1_amp.attack                   V=      4240.4    1.7s  ETA 1m36s
+  [ 20/76]  lfo1_amp.decay                    V=  3.4653e-24    1.7s  ETA 1m35s
+  [ 21/76]  lfo1_amp.sustain                  V=  3.4653e-24    1.7s  ETA 1m33s
+  [ 22/76]  lfo1_amp.release                  V=  3.0786e+05    1.5s  ETA 1m31s
+  [ 23/76]  lfo1_amp.alpha                    V=      2396.3    1.7s  ETA 1m29s
+  [ 24/76]  lfo1_rate.attack                  V=      1609.3    1.7s  ETA 1m28s
+  [ 25/76]  lfo1_rate.decay                   V=  3.4653e-24    1.7s  ETA 1m26s
+  [ 26/76]  lfo1_rate.sustain                 V=  3.4653e-24    1.7s  ETA 1m25s
+  [ 27/76]  lfo1_rate.release                 V=      1795.2    1.7s  ETA 1m23s
+  [ 28/76]  lfo1_rate.alpha                   V=      2733.6    1.7s  ETA 1m21s
+  [ 29/76]  lfo2.frequency                    V=      4648.9    1.7s  ETA 1m20s
+  [ 30/76]  lfo2.mod_depth                    V=      3464.2    1.7s  ETA 1m18s
+  [ 31/76]  lfo2.initial_phase                V=      3424.2    1.7s  ETA 1m16s
+  [ 32/76]  lfo2.sin                          V=      152.88    1.8s  ETA 1m15s
+  [ 33/76]  lfo2.tri                          V=       150.1    1.8s  ETA 1m13s
+  [ 34/76]  lfo2.saw                          V=      1176.8    1.7s  ETA 1m11s
+  [ 35/76]  lfo2.rsaw                         V=      1186.5    1.7s  ETA 1m10s
+  [ 36/76]  lfo2.sqr                          V=      1423.9    1.7s  ETA 1m08s
+  [ 37/76]  lfo2_amp.attack                   V=      4240.4    1.7s  ETA 1m06s
+  [ 38/76]  lfo2_amp.decay                    V=  3.4653e-24    1.7s  ETA 1m04s
+  [ 39/76]  lfo2_amp.sustain                  V=  3.4653e-24    1.7s  ETA 1m03s
+  [ 40/76]  lfo2_amp.release                  V=  3.0786e+05    1.5s  ETA 1m01s
+  [ 41/76]  lfo2_amp.alpha                    V=      2396.3    1.7s  ETA 0m59s
+  [ 42/76]  lfo2_rate.attack                  V=      1609.4    1.7s  ETA 0m58s
+  [ 43/76]  lfo2_rate.decay                   V=  3.4653e-24    1.7s  ETA 0m56s
+  [ 44/76]  lfo2_rate.sustain                 V=  3.4653e-24    1.7s  ETA 0m54s
+  [ 45/76]  lfo2_rate.release                 V=      1795.2    1.7s  ETA 0m52s
+  [ 46/76]  lfo2_rate.alpha                   V=      2733.6    1.7s  ETA 0m51s
+  [ 47/76]  mixer.vco1                        V=      4288.8    1.7s  ETA 0m49s
+  [ 48/76]  mixer.vco2                        V=       60054    1.7s  ETA 0m47s
+  [ 49/76]  mixer.noise                       V=  1.3925e+05    1.7s  ETA 0m46s
+  [ 50/76]  mm.adsr1_vco1p                    V=  3.4653e-24    1.7s  ETA 0m44s
+  [ 51/76]  mm.adsr1_vco1a                    V=      2320.8    1.7s  ETA 0m42s
+  [ 52/76]  mm.adsr1_vco2p                    V=  3.4653e-24    1.7s  ETA 0m41s
+  [ 53/76]  mm.adsr1_vco2a                    V=      2337.3    1.7s  ETA 0m39s
+  [ 54/76]  mm.adsr1_noisea                   V=  3.4653e-24    1.7s  ETA 0m37s
+  [ 55/76]  mm.adsr2_vco1p                    V=  3.4653e-24    1.7s  ETA 0m35s
+  [ 56/76]  mm.adsr2_vco1a                    V=      2320.8    1.7s  ETA 0m34s
+  [ 57/76]  mm.adsr2_vco2p                    V=  3.4653e-24    1.7s  ETA 0m32s
+  [ 58/76]  mm.adsr2_vco2a                    V=      2337.3    1.7s  ETA 0m30s
+  [ 59/76]  mm.adsr2_noisea                   V=  3.4653e-24    1.7s  ETA 0m29s
+  [ 60/76]  mm.lfo1_vco1p                     V=  3.4653e-24    1.7s  ETA 0m27s
+  [ 61/76]  mm.lfo1_vco1a                     V=      730.79    1.7s  ETA 0m25s
+  [ 62/76]  mm.lfo1_vco2p                     V=  3.4653e-24    1.7s  ETA 0m23s
+  [ 63/76]  mm.lfo1_vco2a                     V=      1503.6    1.7s  ETA 0m22s
+  [ 64/76]  mm.lfo1_noisea                    V=  3.4653e-24    1.7s  ETA 0m20s
+  [ 65/76]  mm.lfo2_vco1p                     V=  3.4653e-24    1.7s  ETA 0m18s
+  [ 66/76]  mm.lfo2_vco1a                     V=      730.79    1.8s  ETA 0m17s
+  [ 67/76]  mm.lfo2_vco2p                     V=  3.4653e-24    1.8s  ETA 0m15s
+  [ 68/76]  mm.lfo2_vco2a                     V=      1503.6    1.8s  ETA 0m13s
+  [ 69/76]  mm.lfo2_noisea                    V=  3.4653e-24    1.7s  ETA 0m12s
+  [ 70/76]  vco1.tuning                       V=       13951    1.7s  ETA 0m10s
+  [ 71/76]  vco1.mod_depth                    V=       16330    1.7s  ETA 0m08s
+  [ 72/76]  vco1.initial_phase                V=       13391    1.7s  ETA 0m06s
+  [ 73/76]  vco2.tuning                       V=  4.9924e+05    1.8s  ETA 0m05s
+  [ 74/76]  vco2.mod_depth                    V=  4.4126e+05    1.8s  ETA 0m03s
+  [ 75/76]  vco2.initial_phase                V=       18983    1.9s  ETA 0m01s
+  [ 76/76]  vco2.shape                        V=       23863    1.9s  ETA 0m00s
+
+======================================================================
+  TorchSynth — top-15 by V_i (log_stft map)
+======================================================================
+    #  parameter                      V_log_stft     V_log_mel        V_mfcc     V_rms_env    V_centroid
+    1  vco2.tuning                    4.9924e+05    1.2743e+05    1.0697e+05     0.0078797    8.6742e+06
+    2  vco2.mod_depth                 4.4126e+05    1.1345e+05         96300      0.058025    1.8379e+08
+    3  adsr1.release                  4.3755e+05    2.6132e+05    2.4844e+05       0.10514    3.8254e+08
+    4  adsr2.release                  4.3755e+05    2.6132e+05    2.4844e+05       0.10514    3.8254e+08
+    5  lfo2_amp.release               3.0786e+05    1.9947e+05    1.8824e+05      0.022688    3.8246e+08
+    6  lfo1_amp.release               3.0786e+05    1.9947e+05    1.8824e+05      0.022688    3.8246e+08
+    7  mixer.noise                    1.3925e+05        4720.7        3432.1    0.00041131    5.2967e+08
+    8  mixer.vco2                          60054         18662         18163    0.00055875    8.6453e+07
+    9  vco2.shape                          23863        8142.8        6886.9    9.7781e-06    4.8396e+05
+   10  vco2.initial_phase                  18983        4530.4        4163.5     0.0049973    7.0453e+07
+   11  vco1.mod_depth                      16330         12685         10341      0.051906    8.9658e+07
+   12  vco1.tuning                         13951         22039         18230     0.0055815    8.3822e+06
+   13  vco1.initial_phase                  13391        4203.6        3939.3     0.0049517    7.0067e+07
+   14  adsr1.attack                        11285        4686.7        4521.4     0.0073368           274
+   15  adsr2.attack                        11285        4686.7        4521.4     0.0073368           274
+
+  Completed in 2m11s  (76 parameters x 64 renders)
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\sobol_variance_K64.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\torchsynth_sobol_variance_top15_K64.png
+
+  RUN END  2026-07-13T23:42:10  (duration 2m11s)

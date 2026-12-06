@@ -1,0 +1,118 @@
+﻿======================================================================
+  RUN LOG  20261005_223805_04_sweep_spectrograms_all_s_cache_pid33928.log
+  started  : 2026-10-05T22:38:05
+  script   : 04_sweep_spectrograms  (tag: all_s_cache)
+  argv     : 04_sweep_spectrograms.py --all --from-cache
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261005_223805_04_sweep_spectrograms_all_s_cache_pid33928.log
+============================================================
+  Sweep Spectrogram Grids
+  Audio source : exported sweep WAVs (no rendering)
+  Rank-1 by    : S_i
+  Sweep values : [0.0, 0.25, 0.5, 0.75, 1.0]
+  Synthesizers : ['torchsynth', 'pyo', 'pedalboard', 'csound', 'fluidsynth']
+============================================================
+
+============================================================
+  TorchSynth  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): adsr1.release   S_i=0.9226
+  Reading the exported sweep clips (no rendering) ...
+    cached p=0.00: sweep000_v0.0000.wav
+    cached p=0.25: sweep001_v0.2500.wav
+    cached p=0.50: sweep002_v0.5000.wav
+    cached p=0.75: sweep003_v0.7500.wav
+    cached p=1.00: sweep004_v1.0000.wav
+    p=0.00  RMS=0.04955
+    p=0.25  RMS=0.04989
+    p=0.50  RMS=0.04951
+    p=0.75  RMS=0.06444
+    p=1.00  RMS=0.07132
+  [figure audit] torchsynth_sweep_spectrograms.png: 170.0 x 44.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\torchsynth_sweep_spectrograms.png
+
+============================================================
+  Pyo  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): amp.release   S_i=0.9544
+  Reading the exported sweep clips (no rendering) ...
+    cached p=0.00: sweep000_v0.0000.wav
+    cached p=0.25: sweep001_v0.2500.wav
+    cached p=0.50: sweep002_v0.5000.wav
+    cached p=0.75: sweep003_v0.7500.wav
+    cached p=1.00: sweep004_v1.0000.wav
+    p=0.00  RMS=0.03843
+    p=0.25  RMS=0.04889
+    p=0.50  RMS=0.04905
+    p=0.75  RMS=0.05868
+    p=1.00  RMS=0.05868
+  [figure audit] pyo_sweep_spectrograms.png: 170.0 x 44.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pyo_sweep_spectrograms.png
+
+============================================================
+  Pedalboard  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): flt.mode   S_i=1
+  Reading the exported sweep clips (no rendering) ...
+    cached p=0.00: sweep000_v0.0000.wav
+    cached p=0.25: sweep001_v0.2500.wav
+    cached p=0.50: sweep002_v0.5000.wav
+    cached p=0.75: sweep003_v0.7500.wav
+    cached p=1.00: sweep004_v1.0000.wav
+    p=0.00  RMS=0.05655
+    p=0.25  RMS=0.06076
+    p=0.50  RMS=0.04987
+    p=0.75  RMS=0.04793
+    p=1.00  RMS=0.05156
+  [figure audit] pedalboard_sweep_spectrograms.png: 170.0 x 44.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_sweep_spectrograms.png
+
+============================================================
+  Csound  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): flt.type   S_i=1
+  Reading the exported sweep clips (no rendering) ...
+    cached p=0.00: sweep000_v0.0000.wav
+    cached p=0.25: sweep001_v0.2500.wav
+    cached p=0.50: sweep002_v0.5000.wav
+    cached p=0.75: sweep003_v0.7500.wav
+    cached p=1.00: sweep004_v1.0000.wav
+    p=0.00  RMS=0.06267
+    p=0.25  RMS=0.06267
+    p=0.50  RMS=0.04526
+    p=0.75  RMS=0.04526
+    p=1.00  RMS=0.04526
+  [figure audit] csound_sweep_spectrograms.png: 170.0 x 44.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\csound_sweep_spectrograms.png
+
+============================================================
+  FluidSynth  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): gen.mod_sustain   S_i=1
+  Reading the exported sweep clips (no rendering) ...
+    cached p=0.00: sweep000_v0.0000.wav
+    cached p=0.25: sweep001_v0.2500.wav
+    cached p=0.50: sweep002_v0.5000.wav
+    cached p=0.75: sweep003_v0.7500.wav
+    cached p=1.00: sweep004_v1.0000.wav
+    p=0.00  RMS=0.04677
+    p=0.25  RMS=0.04677
+    p=0.50  RMS=0.04677
+    p=0.75  RMS=0.04677
+    p=1.00  RMS=0.04677
+  [figure audit] fluidsynth_sweep_spectrograms.png: 170.0 x 44.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_sweep_spectrograms.png
+
+============================================================
+  Building combined 5×5 figure ...
+  Saved combined figure: D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\all_sweep_spectrograms.png
+
+============================================================
+  Done.
+============================================================
+
+
+  RUN END  2026-10-05T22:38:11  (duration 0m06s)

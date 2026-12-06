@@ -1,0 +1,51 @@
+﻿======================================================================
+  RUN LOG  20261202_004201_14_fluidsynth_repeat_check__repeat3_nodriver_pid45628.log
+  started  : 2026-12-02T00:42:01
+  script   : 14_fluidsynth_repeat_check  (tag: _repeat3_nodriver)
+  argv     : 14_fluidsynth_repeat_check.py --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2 --processes 3 --no-driver
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_004201_14_fluidsynth_repeat_check__repeat3_nodriver_pid45628.log
+  Normalisation: EBU R128 (-23 LUFS)
+  Processes    : 3 x 330 renders (warm-up, 3 floor pairs, 20 baseline repeats, 3 sweeps of 101)
+  Controls     : gen.mod_hold, gen.mod_decay, gen.mod_sustain
+
+  ── process 1/3, attempt 1 ──
+
+  ── process 2/3, attempt 1 ──
+
+  ── process 3/3, attempt 1 ──
+
+==============================================================================
+  E5 summary: 3 of 3 processes completed
+==============================================================================
+
+  Process 1 (attempts 1): floor log-STFT single 0, pooled 0; baseline 1 distinct of 27
+    gen.mod_hold       raw log-STFT         0  max         0  distinct   1  abnormal   0  ref abnormal no   survives gate: no
+    gen.mod_decay      raw log-STFT         0  max         0  distinct   1  abnormal   0  ref abnormal no   survives gate: no
+    gen.mod_sustain    raw log-STFT         0  max         0  distinct   1  abnormal   0  ref abnormal no   survives gate: no
+
+  Process 2 (attempts 1): floor log-STFT single 0, pooled 0; baseline 1 distinct of 27
+    gen.mod_hold       raw log-STFT         0  max         0  distinct   1  abnormal   0  ref abnormal no   survives gate: no
+    gen.mod_decay      raw log-STFT         0  max         0  distinct   1  abnormal   0  ref abnormal no   survives gate: no
+    gen.mod_sustain    raw log-STFT         0  max         0  distinct   1  abnormal   0  ref abnormal no   survives gate: no
+
+  Process 3 (attempts 1): floor log-STFT single 0, pooled 0; baseline 1 distinct of 27
+    gen.mod_hold       raw log-STFT         0  max         0  distinct   1  abnormal   0  ref abnormal no   survives gate: no
+    gen.mod_decay      raw log-STFT         0  max         0  distinct   1  abnormal   0  ref abnormal no   survives gate: no
+    gen.mod_sustain    raw log-STFT         0  max         0  distinct   1  abnormal   0  ref abnormal no   survives gate: no
+
+  Earlier processes (01 worker logs, raw mean log-STFT):
+    gen.mod_hold       2026-07-08: 0   2026-07-13 canonical: 3.705   2026-07-21 _fp3: 2.793
+    gen.mod_decay      2026-07-08: 0   2026-07-13 canonical: 0   2026-07-21 _fp3: 0
+    gen.mod_sustain    2026-07-08: 0   2026-07-13 canonical: 2099   2026-07-21 _fp3: 0
+  Reference clip of gen.mod_hold identical across processes: yes
+  Reference clip of gen.mod_decay identical across processes: yes
+  Reference clip of gen.mod_sustain identical across processes: yes
+
+  Renders CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\repeat_check_renders_repeat3_nodriver.csv
+  Summary CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\repeat_check_summary_repeat3_nodriver.csv
+  WAVs        -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\repeat_check_repeat3_nodriver
+
+  RUN END  2026-12-02T00:42:51  (duration 0m50s)

@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000855_07_ablation_compare_pedalboard_sweep_n81_pid33364.log
+  started  : 2026-12-03T00:08:55
+  script   : 07_ablation_compare  (tag: pedalboard_sweep_n81)
+  argv     : 07_ablation_compare.py --synth pedalboard --kind sweep --suffix _n81
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000855_07_ablation_compare_pedalboard_sweep_n81_pid33364.log
+
+========================================================================
+  Pedalboard — sweep ablation '_n81' vs base 'canonical'  (n = 55)
+========================================================================
+  Spearman rho = +0.9869    Kendall tau = +0.9236
+
+   #  base top-5                         ablation top-5                    
+   1  filter mode                     1  filter mode                     1
+   2  filter cutoff              0.4195  delay time                 0.4106
+   3  delay time                   0.37  filter cutoff              0.4105
+   4  delay mix                  0.3086  amp env release            0.3598
+   5  master tune                0.3065  master tune                0.3278
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  filter key follow                54.0    43.0   +11.0              0       0.052387
+  delay feedback                   20.0    13.0    +7.0        0.16406        0.18654
+  osc-2 detune (fine)              14.0    20.0    -6.0        0.19473        0.16075
+  mixer noise level                16.0    12.0    +4.0        0.18214        0.19339
+  mod env release                  37.0    33.0    +4.0       0.084475       0.093078
+  reverb wet mix                   35.0    31.0    +4.0       0.089507       0.099758
+  distortion tone                  25.0    28.0    -3.0        0.12259        0.11389
+  amp env release                   7.0     4.0    +3.0        0.29124        0.35981
+  master volume                    44.0    47.0    -3.0       0.022374       0.024353
+  mixer osc1                       33.5    36.5    -3.0       0.091772       0.084906
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\ablation_compare_sweep_n81.csv
+
+  RUN END  2026-12-03T00:08:55  (duration 0m00s)

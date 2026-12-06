@@ -1,0 +1,25 @@
+﻿======================================================================
+  RUN LOG  20260720_193951_06_gain_like_flags_csound_K128_pid12216.log
+  started  : 2026-07-20T19:39:51
+  script   : 06_gain_like_flags  (tag: csound_K128)
+  argv     : 06_gain_like_flags.py --synth csound
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260720_193951_06_gain_like_flags_csound_K128_pid12216.log
+  Cache   : audio_cache_K128   silence peak < 0.001   spread tol 0.001
+
+======================================================================
+  Csound  (52 parameters, 6656 clips scanned in 102s)
+======================================================================
+  Parameters with >=1 silent clip: 0
+  parameter              n_silent       spread     S_i  S_rk  flag
+
+  Gain-like excluded: none
+  Timbre-only top-5 : flt.type=1.000 | master.tune=0.366 | flt.cutoff=0.365 | osc1.detune_c=0.273 | del.mix=0.261
+  rho(timbre-only, full restricted to kept) = +1.0000
+  Flags  CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\gain_like_flags.csv
+  Timbre CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\timbre_only_ranking.csv
+
+  RUN END  2026-07-20T19:41:35  (duration 1m43s)

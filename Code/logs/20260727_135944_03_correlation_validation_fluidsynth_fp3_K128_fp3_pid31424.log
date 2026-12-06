@@ -1,0 +1,50 @@
+﻿======================================================================
+  RUN LOG  20260727_135944_03_correlation_validation_fluidsynth_fp3_K128_fp3_pid31424.log
+  started  : 2026-07-27T13:59:44
+  script   : 03_correlation_validation  (tag: fluidsynth_fp3_K128_fp3)
+  argv     : 03_correlation_validation.py --synth fluidsynth --s-suffix _fp3 --v-suffix _K128_fp3
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260727_135944_03_correlation_validation_fluidsynth_fp3_K128_fp3_pid31424.log
+  S source: perturbation_sensitivity_fp3.csv
+  V source: sobol_variance_K128_fp3.csv
+
+
+==================================================================
+  FluidSynth  (n = 48 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.3705   p = 9.534e-03
+  Spearman rho(S, V_agg)      = +0.3180   p = 2.761e-02   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  cc.expression                1.0000    1.0   1.0   +0.0
+    2  cc.balance                   0.3126    2.0   4.0   -2.0
+    3  cc.modulation                0.2194    3.0   6.0   -3.0
+    4  cc.pan                       0.0835    4.0   3.0   +1.0
+    5  note.pitch_bend              0.0723    5.0   5.0   +0.0
+    6  cc.breath                    0.0584    6.0  41.0  -35.0
+    7  gen.mod_lfo_dly              0.0219    7.0  11.0   -4.0
+    8  cc.reverb                    0.0207    8.0  12.0   -4.0
+    9  cc.chorus                    0.0090    9.0  13.0   -4.0
+   10  cc.brightness                0.0017   10.0  41.0  -31.0
+
+  Strongest disagreements (|rank gap|):
+    cc.breath                  S_rk=6  V_rk=41  (S high / V low)
+    cc.brightness              S_rk=10  V_rk=41  (S high / V low)
+    cc.attack_time             S_rk=11  V_rk=41  (S high / V low)
+    cc.release_time            S_rk=14  V_rk=41  (S high / V low)
+    gen.mod_hold               S_rk=15  V_rk=41  (S high / V low)
+  Pairs CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\validation_pairs_fp3_K128_fp3.csv
+  Figure    -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_validation_scatter_fp3_K128_fp3.png
+
+==================================================================
+  Cross-backend validation summary  (headline | five-map aggregate)
+==================================================================
+  FluidSynth   rho = +0.3705  rho_agg = +0.3180  (p = 9.53e-03, n = 48)  [WEAK]
+
+  Summary -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\validation_summary_fp3_K128_fp3.csv
+
+  RUN END  2026-07-27T13:59:46  (duration 0m02s)

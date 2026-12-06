@@ -1,0 +1,30 @@
+﻿======================================================================
+  RUN LOG  20260713_115439_01_perturbation_sensitivity_pyo_pid43080.log
+  started  : 2026-07-13T11:54:39
+  script   : 01_perturbation_sensitivity  (tag: pyo)
+  argv     : 01_perturbation_sensitivity.py --synth pyo
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_115439_01_perturbation_sensitivity_pyo_pid43080.log
+
+  [INFO] Existing checkpoint deleted (fresh run; use --resume to keep it).
+
+WxPython is not found for the current python version.
+Pyo will use a minimal GUI toolkit written with Tkinter (if available).
+This toolkit has limited functionnalities and is no more
+maintained or updated. If you want to use all of pyo's
+GUI features, you should install WxPython, available here:
+http://www.wxpython.org/
+
+======================================================================
+  Perturbation Sensitivity Sweep  (S_i, new_beginning.md §2.1)
+  Synth        : Pyo  (56 analysed / 56 total parameters)
+  Trigger      : note 69, 1.0s, velocity 64  |  clip 3.0s @ 48000 Hz
+  Sweep G      : 101  (step = 0.0100)
+  Reference    : in-sweep clip at p_i = 0.5 (update_framework.md Test 1)
+  Conditioning : EBU R128 (-23 LUFS)
+  Metrics      : rms, log_stft, log_mel, mfcc, centroid  (noise gate: 3.0x render-to-render floor)
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the noise floor)...

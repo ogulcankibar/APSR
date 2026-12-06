@@ -1,0 +1,39 @@
+﻿======================================================================
+  RUN LOG  20260721_004309_07_ablation_compare_torchsynth_sobol_K128_nocond_pid31516.log
+  started  : 2026-07-21T00:43:09
+  script   : 07_ablation_compare  (tag: torchsynth_sobol_K128_nocond)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sobol --suffix _K128_nocond
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260721_004309_07_ablation_compare_torchsynth_sobol_K128_nocond_pid31516.log
+
+========================================================================
+  TorchSynth — sobol ablation '_K128_nocond' vs base '_K128'  (n = 76)
+========================================================================
+  Spearman rho = +0.9725    Kendall tau = +0.9129
+
+   #  base top-5                         ablation top-5                    
+   1  osc-2 tuning             4.918e+05  env-1 release            6.737e+05
+   2  env-1 release            4.369e+05  env-2 release            6.737e+05
+   3  env-2 release            4.369e+05  osc-2 tuning             5.272e+05
+   4  osc-2 mod depth          4.368e+05  LFO-1 level env release  5.191e+05
+   5  LFO-1 level env release  3.077e+05  LFO-2 level env release  5.191e+05
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  mixer osc-1 level                20.0    40.0   -20.0         4277.5         1396.5
+  osc-1 initial phase              13.0    33.0   -20.0          13290           2694
+  mod: env-1 → osc-1 amp           29.5    46.0   -16.5         2331.9         778.68
+  mod: env-2 → osc-1 amp           29.5    45.0   -15.5         2331.9         778.68
+  mod: env-2 → osc-2 amp           31.5    17.5   +14.0         2319.7         7677.1
+  mod: env-1 → osc-2 amp           31.5    17.5   +14.0         2319.7         7677.1
+  mod: LFO-2 → osc-2 amp           39.5    31.5    +8.0         1493.8         2920.1
+  mod: LFO-1 → osc-2 amp           39.5    31.5    +8.0         1493.8         2920.1
+  LFO-2 level env curve            33.5    29.0    +4.5         2315.4         3167.1
+  osc-2 initial phase              10.0    14.0    -4.0          18907          10772
+
+  Comparison CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sobol_K128_nocond.csv
+
+  RUN END  2026-07-21T00:43:11  (duration 0m01s)

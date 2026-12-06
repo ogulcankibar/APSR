@@ -1,0 +1,33 @@
+﻿======================================================================
+  RUN LOG  20261202_224936_00_smoke_test_fluidsynth_pid8460.log
+  started  : 2026-12-02T22:49:36
+  script   : 00_smoke_test  (tag: fluidsynth)
+  argv     : 00_smoke_test.py --synth fluidsynth --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_224936_00_smoke_test_fluidsynth_pid8460.log
+  Trigger : note 69, velocity 64, clip 3.0s @ 48000 Hz | EBU R128 (-23 LUFS)
+
+==================================================================
+  FluidSynth
+==================================================================
+  create        : ok (15.5s)
+  configuration : offline rendering (no audio driver); generators applied as offsets; pitch bend centred at the anchor; SF2 bank 0, program 0 'Piano 1' (sf_GMbank.sf2)
+  preset guard  : absent preset (bank 5, program 0) rejected
+  parameters    : 48 analysed / 50 total
+  render/clip   : 0.03s
+  deterministic : True
+  mini sweep    : ok — 'note.pitch_bend' rawSTFT dev at 0.0/1.0 = 404.2 / 385.1
+  mini variance : ok — V(log_stft) over 3 clips = 7.941e+04
+  projected     : Test 1 ≈ 2m   Test 2 ≈ 3m   (48×101 / 48×128 renders)
+
+==================================================================
+  SUMMARY
+==================================================================
+  synth        status params  s/clip  determ.  ~Test1  ~Test2
+  fluidsynth   PASS       48    0.03      yes      2m      3m
+
+  ALL CLEAR — safe to start the real runs.
+
+  RUN END  2026-12-02T22:49:51  (duration 0m15s)

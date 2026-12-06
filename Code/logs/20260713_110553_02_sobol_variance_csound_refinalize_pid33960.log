@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20260713_110553_02_sobol_variance_csound_refinalize_pid33960.log
+  started  : 2026-07-13T11:05:53
+  script   : 02_sobol_variance  (tag: csound_refinalize)
+  argv     : 02_sobol_variance.py --refinalize --synth csound
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_110553_02_sobol_variance_csound_refinalize_pid33960.log
+
+  Refinalized 52 parameters (no rendering). Top-5 by V:
+    1. flt.type                     V=1.5372e+06
+    2. del.mix                      V=82359
+    3. del.time                     V=58620
+    4. cho.rate                     V=52130
+    5. amp.attack                   V=48558
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\sobol_variance.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\csound_sobol_variance_top15.png
+
+  RUN END  2026-07-13T11:05:53  (duration 0m00s)

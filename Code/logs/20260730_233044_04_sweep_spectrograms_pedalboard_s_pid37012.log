@@ -1,0 +1,37 @@
+﻿======================================================================
+  RUN LOG  20260730_233044_04_sweep_spectrograms_pedalboard_s_pid37012.log
+  started  : 2026-07-30T23:30:44
+  script   : 04_sweep_spectrograms  (tag: pedalboard_s)
+  argv     : 04_sweep_spectrograms.py --synth pedalboard
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260730_233044_04_sweep_spectrograms_pedalboard_s_pid37012.log
+============================================================
+  Sweep Spectrogram Grids
+  Rank-1 by    : S_i
+  Sweep values : [0.0, 0.25, 0.5, 0.75, 1.0]
+  Synthesizers : ['pedalboard']
+============================================================
+
+============================================================
+  Pedalboard  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): flt.mode   S_i=1
+  Initialising Pedalboard ...
+  PedalboardSynth(n_parameters=56, sr=48000, midi_note=69, duration=1.00s)
+  Rendering 5 audio clips (param_idx=25) ...
+    p=0.00  RMS=0.05656
+    p=0.25  RMS=0.06077
+    p=0.50  RMS=0.04988
+    p=0.75  RMS=0.04794
+    p=1.00  RMS=0.05157
+  Saved: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_sweep_spectrograms.png
+
+============================================================
+  Done.
+============================================================
+
+
+  RUN END  2026-07-30T23:30:44  (duration 0m00s)

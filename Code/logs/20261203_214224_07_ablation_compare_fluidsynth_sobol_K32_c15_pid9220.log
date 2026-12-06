@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_214224_07_ablation_compare_fluidsynth_sobol_K32_c15_pid9220.log
+  started  : 2026-12-03T21:42:24
+  script   : 07_ablation_compare  (tag: fluidsynth_sobol_K32_c15)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sobol --suffix _K32_c15 --base _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_214224_07_ablation_compare_fluidsynth_sobol_K32_c15_pid9220.log
+
+========================================================================
+  FluidSynth — sobol ablation '_K32_c15' vs base '_K32'  (n = 48)
+========================================================================
+  Spearman rho = +0.9953    Kendall tau = +0.9733
+
+   #  base top-5                         ablation top-5                    
+   1  mod-env to pitch (SF2)   1.12e+06  mod-env to pitch (SF2)   5.948e+05
+   2  coarse tune (SF2)        1.103e+06  coarse tune (SF2)        5.872e+05
+   3  mod-env to filter (SF2)  1.039e+06  mod-env to filter (SF2)  5.76e+05
+   4  attenuation (SF2)        7.988e+05  attenuation (SF2)        4.329e+05
+   5  expression (CC)          7.692e+05  expression (CC)          4.153e+05
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  vol-env release (SF2)            20.0    28.0    -8.0          35130         9620.5
+  chorus send (CC)                 25.0    23.0    +2.0          21912          21724
+  reverb send (CC)                 22.0    20.0    +2.0          30570          25805
+  pan (CC)                         14.0    15.0    -1.0          48172          35753
+  mod-LFO to filter (SF2)          15.0    14.0    +1.0          46996          39477
+  fine tune (SF2)                  13.0    12.0    +1.0          56601          45701
+  filter cutoff (SF2)              12.0    13.0    -1.0          58139          44213
+  modulation wheel (CC)            18.0    17.0    +1.0          38130          30282
+  mod-env hold (SF2)               27.0    26.0    +1.0          16577          15714
+  vib-LFO rate (SF2)               17.0    18.0    -1.0          38515          30182
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sobol_K32_c15.csv
+
+  RUN END  2026-12-03T21:42:24  (duration 0m00s)

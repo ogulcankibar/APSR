@@ -1,0 +1,39 @@
+﻿======================================================================
+  RUN LOG  20260721_004312_07_ablation_compare_pedalboard_sobol_K128_nocond_pid13744.log
+  started  : 2026-07-21T00:43:12
+  script   : 07_ablation_compare  (tag: pedalboard_sobol_K128_nocond)
+  argv     : 07_ablation_compare.py --synth pedalboard --kind sobol --suffix _K128_nocond
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260721_004312_07_ablation_compare_pedalboard_sobol_K128_nocond_pid13744.log
+
+========================================================================
+  Pedalboard — sobol ablation '_K128_nocond' vs base '_K128'  (n = 56)
+========================================================================
+  Spearman rho = +0.9184    Kendall tau = +0.8524
+
+   #  base top-5                         ablation top-5                    
+   1  filter mode              8.778e+05  filter mode              5.65e+05
+   2  delay time               9.544e+04  distortion drive         1.892e+05
+   3  delay mix                8.287e+04  delay tone filter        1.424e+05
+   4  chorus rate              7.701e+04  mixer noise level        1.189e+05
+   5  chorus depth             7.194e+04  delay time               9.098e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  master volume                    47.0     7.0   +40.0          214.7          75565
+  delay tone filter                17.0     3.0   +14.0          18982     1.4245e+05
+  filter resonance                 18.0    28.0   -10.0          17297         5447.1
+  distortion drive                 12.0     2.0   +10.0          37965     1.8925e+05
+  distortion tone                  24.0    16.0    +8.0           9311          32339
+  distortion mix                    9.0    14.0    -5.0          46678          36486
+  filter env depth                 37.5    32.5    +5.0         2872.7         3536.1
+  chorus centre delay               6.0    11.0    -5.0          67999          66837
+  mod env depth                    37.5    32.5    +5.0         2872.7         3536.1
+  chorus depth                      5.0    10.0    -5.0          71939          70322
+
+  Comparison CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\ablation_compare_sobol_K128_nocond.csv
+
+  RUN END  2026-07-21T00:43:13  (duration 0m01s)

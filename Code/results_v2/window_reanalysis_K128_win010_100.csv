@@ -1,0 +1,6 @@
+synth,n,k,silent_segments,rho_fullcache_vs_canonical,rho_window_vs_fullcache,rho_window_vs_canonical,rho_agg_window_vs_fullcache,rho_S_canonical,rho_S_fullcache,rho_S_window,rho_S_agg_fullcache,rho_S_agg_window,top5_overlap,top5_fullcache,top5_window
+torchsynth,76,128,0,0.987296,0.832745,0.822051,0.748061,0.921697,0.947164,0.766322,0.860573,0.692881,3,vco2.tuning|vco2.mod_depth|mixer.noise|adsr1.release|adsr2.release,vco2.tuning|vco2.mod_depth|mixer.noise|mixer.vco2|vco2.shape
+pyo,51,128,0,0.939336,0.970498,0.927005,0.978009,0.814120,0.794468,0.787679,0.818179,0.794659,5,flt.type|amp.release|flt.resonance|del.mix|master.volume,flt.type|amp.release|del.mix|flt.resonance|master.volume
+pedalboard,55,128,0,0.999711,0.922996,0.923213,0.917295,0.918738,0.918378,0.855663,0.947894,0.889005,4,flt.mode|del.time|del.mix|cho.rate|cho.depth,flt.mode|del.mix|cho.rate|cho.depth|cho.centre_delay
+csound,48,128,0,0.999891,0.910632,0.910197,0.844896,0.839887,0.838258,0.789700,0.948186,0.888466,3,flt.type|del.mix|del.time|cho.rate|amp.attack,flt.type|del.mix|cho.rate|cho.mix|cho.depth
+fluidsynth,48,128,304,0.999771,0.972759,0.972759,0.952612,0.990948,0.990490,0.948154,0.994386,0.948154,5,gen.coarse_tune|gen.mod_env_pit|gen.mod_env_flt|gen.attenuation|cc.expression,gen.mod_env_pit|gen.coarse_tune|gen.mod_env_flt|gen.attenuation|cc.expression

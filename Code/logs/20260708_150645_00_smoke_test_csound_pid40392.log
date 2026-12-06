@@ -1,0 +1,36 @@
+﻿======================================================================
+  RUN LOG  20260708_150645_00_smoke_test_csound_pid40392.log
+  started  : 2026-07-08T15:06:45
+  script   : 00_smoke_test  (tag: csound)
+  argv     : 00_smoke_test.py --synth csound
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260708_150645_00_smoke_test_csound_pid40392.log
+  Trigger : note 69, velocity 64, clip 3.0s @ 48000 Hz | EBU R128 (-23 LUFS)
+
+==================================================================
+  Csound
+==================================================================
+  create        : ok (0.0s)
+  parameters    : 52 analysed / 52 total
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  render/clip   : 0.19s
+  deterministic : True
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  mini sweep    : ok — 'osc1.wave' rawSTFT dev at 0.0/1.0 = 126.6 / 112.3
+  mini variance : ok — V(log_stft) over 3 clips = 1.125e+04
+  projected     : Test 1 ≈ 17m   Test 2 ≈ 11m   (52×101 / 52×64 renders)
+
+==================================================================
+  SUMMARY
+==================================================================
+  synth        status params  s/clip  determ.  ~Test1  ~Test2
+  csound       PASS       52    0.19      yes     17m     11m
+
+  ALL CLEAR — safe to start the real runs.
+
+  RUN END  2026-07-08T15:06:47  (duration 0m02s)

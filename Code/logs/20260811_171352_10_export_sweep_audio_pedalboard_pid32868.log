@@ -1,0 +1,19 @@
+﻿======================================================================
+  RUN LOG  20260811_171352_10_export_sweep_audio_pedalboard_pid32868.log
+  started  : 2026-08-11T17:13:52
+  script   : 10_export_sweep_audio  (tag: pedalboard)
+  argv     : 10_export_sweep_audio.py --synth pedalboard --reference
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260811_171352_10_export_sweep_audio_pedalboard_pid32868.log
+
+  Initialising Pedalboard ...
+======================================================================
+  Reference clip — Pedalboard
+  Every analysed parameter at 0.5
+  Conditioning : EBU R128 (-23 LUFS)
+======================================================================
+  Reference -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\audio_cache_sweep\reference_v0.5000.wav
+
+  RUN END  2026-08-11T17:13:53  (duration 0m01s)

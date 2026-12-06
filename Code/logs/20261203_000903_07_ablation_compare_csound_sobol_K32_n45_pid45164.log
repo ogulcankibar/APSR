@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000903_07_ablation_compare_csound_sobol_K32_n45_pid45164.log
+  started  : 2026-12-03T00:09:03
+  script   : 07_ablation_compare  (tag: csound_sobol_K32_n45)
+  argv     : 07_ablation_compare.py --synth csound --kind sobol --suffix _K32_n45 --base _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000903_07_ablation_compare_csound_sobol_K32_n45_pid45164.log
+
+========================================================================
+  Csound — sobol ablation '_K32_n45' vs base '_K32'  (n = 48)
+========================================================================
+  Spearman rho = +0.9722    Kendall tau = +0.8881
+
+   #  base top-5                         ablation top-5                    
+   1  filter type              1.574e+06  filter type              1.487e+06
+   2  delay mix                7.64e+04  delay mix                7.649e+04
+   3  delay time               5.946e+04  delay time               5.94e+04
+   4  chorus rate              5.246e+04  chorus rate              5.232e+04
+   5  amp env attack           5.174e+04  amp env attack           5.147e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  mod env sustain                  37.0    26.0   +11.0         3033.4           4504
+  osc-1 waveform                   29.0    37.0    -8.0         4805.2         2807.7
+  mixer osc1                       27.5    34.5    -7.0         5137.8         3281.2
+  filter LFO-2 depth               32.0    25.0    +7.0         3883.8         4939.6
+  osc-1 level                      27.5    34.5    -7.0         5137.8         3281.2
+  LFO-1 waveform                   23.0    29.0    -6.0         7547.1         4284.2
+  osc-1 octave                     18.0    23.0    -5.0          11561         5797.9
+  filter env depth                 20.0    15.0    +5.0         9571.6          11662
+  LFO-2 onset delay                35.0    31.0    +4.0         3427.6         3602.6
+  amp env sustain                  17.0    14.0    +3.0          11986          12067
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\ablation_compare_sobol_K32_n45.csv
+
+  RUN END  2026-12-03T00:09:03  (duration 0m00s)

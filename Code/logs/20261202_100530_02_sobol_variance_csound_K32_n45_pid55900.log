@@ -1,0 +1,211 @@
+﻿======================================================================
+  RUN LOG  20261202_100530_02_sobol_variance_csound_K32_n45_pid55900.log
+  started  : 2026-12-02T10:05:30
+  script   : 02_sobol_variance  (tag: csound_K32_n45)
+  argv     : 02_sobol_variance.py --synth csound --note 45 --n-sobol 32 --no-export
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_100530_02_sobol_variance_csound_K32_n45_pid55900.log
+
+======================================================================
+  Test 2 — Sobol Output-Variance Validation (V_i)
+  Synth        : Csound  (52 analysed / 52 total parameters)
+  Trigger      : note 45 (110 Hz), 1.0s, velocity 64  |  clip 3.0s @ 48000 Hz  |  A2_note_110Hz.mid
+  Sobol K      : 32 deterministic quasi-uniform values (same set for every parameter)
+  Conditioning : EBU R128 (-23 LUFS)
+  V_i maps     : log_stft, log_mel, mfcc, rms_env, centroid  (headline: log_stft)
+  Audio cache  : DISABLED (--no-export)
+  Ablation     : outputs suffixed '_K32_n45'
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the variance floor)...
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  Var floor    : log_stft=0, log_mel=0, mfcc=0, rms_env=0, centroid=0
+  NOTE: Csound renders sequentially — 1664 renders ahead.
+
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  1/52]  osc1.wave                         V=      2807.7    3.1s  ETA 2m37s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  2/52]  osc1.amplitude                    V=      3281.2    3.0s  ETA 2m30s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  3/52]  osc1.detune_c                     V=      9047.7    3.0s  ETA 2m27s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  4/52]  osc1.detune_f                     V=      8643.9    3.0s  ETA 2m23s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  5/52]  osc1.octave                       V=      5797.9    3.0s  ETA 2m20s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  6/52]  osc2.wave                         V=      2283.5    2.9s  ETA 2m16s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  7/52]  osc2.amplitude                    V=      2356.9    2.9s  ETA 2m12s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  8/52]  osc2.detune_c                     V=        7353    2.9s  ETA 2m09s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  9/52]  osc2.detune_f                     V=      6879.5    2.9s  ETA 2m06s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 10/52]  osc2.octave                       V=      4428.8    2.9s  ETA 2m03s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 11/52]  mix.osc1                          V=      3281.2    2.9s  ETA 2m00s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 12/52]  mix.osc2                          V=      2356.9    2.8s  ETA 1m57s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 13/52]  mix.noise                         V=       28309    3.3s  ETA 1m55s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 14/52]  amp.attack                        V=       51471    2.8s  ETA 1m52s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 15/52]  amp.decay                         V=      4124.4    2.8s  ETA 1m48s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 16/52]  amp.sustain                       V=       12067    2.9s  ETA 1m45s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 17/52]  amp.release                       V=  1.0934e-25    3.0s  ETA 1m42s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 18/52]  amp.alpha                         V=  1.0934e-25    2.8s  ETA 1m39s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 19/52]  mod.attack                        V=      4341.3    2.9s  ETA 1m36s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 20/52]  mod.decay                         V=      1580.3    2.9s  ETA 1m33s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 21/52]  mod.sustain                       V=        4504    2.9s  ETA 1m30s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 22/52]  mod.release                       V=  1.0934e-25    2.9s  ETA 1m27s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 23/52]  mod.depth                         V=  1.0934e-25    3.0s  ETA 1m25s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 24/52]  flt.cutoff                        V=       36591    2.9s  ETA 1m22s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 25/52]  flt.resonance                     V=  1.0934e-25    2.9s  ETA 1m19s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 26/52]  flt.type                          V=  1.4868e+06    3.0s  ETA 1m16s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 27/52]  flt.env_depth                     V=       11662    2.9s  ETA 1m13s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 28/52]  flt.lfo2_depth                    V=      4939.6    2.9s  ETA 1m10s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 29/52]  flt.key_follow                    V=      243.71    2.9s  ETA 1m07s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 30/52]  lfo1.rate                         V=       19204    2.9s  ETA 1m04s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 31/52]  lfo1.pitch_depth                  V=      8797.7    2.9s  ETA 1m01s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 32/52]  lfo1.amp_depth                    V=      5222.9    2.9s  ETA 0m58s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 33/52]  lfo1.wave                         V=      4284.3    2.9s  ETA 0m55s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 34/52]  lfo2.rate                         V=      7119.1    2.9s  ETA 0m52s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 35/52]  lfo2.flt_depth                    V=  1.0934e-25    2.9s  ETA 0m49s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 36/52]  lfo2.wave                         V=      270.77    3.0s  ETA 0m46s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 37/52]  lfo2.delay                        V=      3602.6    3.0s  ETA 0m43s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 38/52]  rev.time                          V=       25300    2.9s  ETA 0m40s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 39/52]  rev.level                         V=       38399    2.9s  ETA 0m38s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 40/52]  rev.damp                          V=  1.0934e-25    2.9s  ETA 0m35s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 41/52]  cho.rate                          V=       52322    2.9s  ETA 0m32s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 42/52]  cho.depth                         V=       39640    3.1s  ETA 0m29s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 43/52]  cho.mix                           V=       41038    3.0s  ETA 0m26s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 44/52]  del.time                          V=       59399    3.0s  ETA 0m23s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 45/52]  del.feedback                      V=      7620.3    3.0s  ETA 0m20s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 46/52]  del.mix                           V=       76495    3.1s  ETA 0m17s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 47/52]  dist.drive                        V=      3584.4    3.0s  ETA 0m14s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 48/52]  dist.tone                         V=      1609.7    2.9s  ETA 0m11s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 49/52]  dist.mix                          V=      3569.3    2.9s  ETA 0m08s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 50/52]  master.volume                     V=  4.1015e-07    3.1s  ETA 0m05s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 51/52]  master.tune                       V=       13138    3.0s  ETA 0m02s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [ 52/52]  master.lfo3_rate                  V=      3046.4    3.1s  ETA 0m00s
+
+======================================================================
+  Csound — top-15 by V_i (log_stft map)
+======================================================================
+    #  parameter                      V_log_stft     V_log_mel        V_mfcc     V_rms_env    V_centroid
+    1  flt.type                       1.4868e+06         73388         64100      0.052171      1.15e+10
+    2  del.mix                             76495         14089         12241      0.025988    1.2353e+07
+    3  del.time                            59399        8958.5        5639.2     0.0075128    1.6051e+07
+    4  cho.rate                            52322        1929.9         999.3     0.0003703    1.1189e+07
+    5  amp.attack                          51471         12687         11352      0.054003    1.0976e+07
+    6  cho.mix                             41038        5612.3        3460.9    0.00035615    1.1631e+08
+    7  cho.depth                           39640        849.75        438.43    0.00019906    1.6023e+07
+    8  rev.level                           38399        6202.6          4426     0.0074021    1.2801e+07
+    9  flt.cutoff                          36591         48054         42772    0.00078304    8.1553e+08
+   10  mix.noise                           28309         10197        8129.1     0.0010906    6.7927e+08
+   11  rev.time                            25300        3667.2        2498.9     0.0070511    6.1903e+06
+   12  lfo1.rate                           19204        8260.8        5418.3    0.00043959    4.1237e+06
+   13  master.tune                         13138         11972        8215.1    6.6851e-05    5.5173e+06
+   14  amp.sustain                         12067        2992.5          2402      0.019491    3.0908e+06
+   15  flt.env_depth                       11662         15648         13427    0.00051434     1.763e+08
+
+  Completed in 2m33s  (52 parameters x 32 renders)
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\sobol_variance_K32_n45.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\csound_sobol_variance_top15_K32_n45.png
+
+  RUN END  2026-12-02T10:08:04  (duration 2m34s)

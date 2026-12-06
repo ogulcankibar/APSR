@@ -1,0 +1,87 @@
+﻿======================================================================
+  RUN LOG  20261202_195242_16_fluidsynth_generator_check_recheck_pid47912.log
+  started  : 2026-12-02T19:52:42
+  script   : 16_fluidsynth_generator_check  (tag: recheck)
+  argv     : 16_fluidsynth_generator_check.py --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2 --recheck
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_195242_16_fluidsynth_generator_check_recheck_pid47912.log
+  Normalisation: EBU R128 (-23 LUFS)
+  Without gens : offline rendering (no audio driver); generators NOT applied; SF2 bank 0, program 0 'Piano 1' (sf_GMbank.sf2)
+  With gens    : offline rendering (no audio driver); generators applied as offsets; SF2 bank 0, program 0 'Piano 1' (sf_GMbank.sf2)
+  C-library log: silenced
+
+  1. Baseline without generators, two renders identical: YES  (158715e388e1, 158715e388e1)
+  2. Baseline with generators (all offsets 0) identical to 1: YES -> offset semantics confirmed  (158715e388e1)
+     baseline: peak 0.00467, -60.3 LUFS, onset 6.4 ms, end 651 ms, dominant 493.0 Hz
+
+  3. 29 generator parameters at p = 0 and p = 1 (generators applied):
+     parameter            p chg   LUFS     peak  onset    end    f_dom dev log-STFT
+     gen.vol_attack       0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.vol_attack       1 yes  -63.5  0.00198   85.5    651    493.0        295.6
+     gen.vol_hold         0 yes  -60.5  0.00467    6.4    541    493.0        243.5
+     gen.vol_hold         1  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.vol_decay        0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.vol_decay        1  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.vol_sustain      0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.vol_sustain      1  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.vol_release      0 yes  -60.3  0.00467    6.4    651    493.0        167.2
+     gen.vol_release      1 yes  -60.3  0.00467    6.4    651    493.0        335.5
+     gen.attenuation      0 yes  -22.0  0.41057    5.9   1490    493.0         1853
+     gen.attenuation      1 yes   -inf  0.00003    nan    nan    493.0         2002
+     gen.mod_attack       0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.mod_attack       1 yes  -60.7  0.00342   10.8    653    493.0        241.7
+     gen.mod_hold         0 yes  -60.3  0.00467    6.4    651    493.0        188.9
+     gen.mod_hold         1 yes  -60.3  0.00467    6.4    653    493.0        208.9
+     gen.mod_decay        0 yes  -59.9  0.00467    6.4    173    492.0        289.8
+     gen.mod_decay        1 yes  -60.3  0.00467    6.4    653    493.0        205.3
+     gen.mod_sustain      0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.mod_sustain      1  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.mod_release      0 yes  -60.3  0.00467    6.4    651    493.0        167.6
+     gen.mod_release      1 yes  -60.3  0.00467    6.4    651    493.0        80.92
+     gen.filter_fc        0 yes  -66.9  0.00150   10.7    196    493.0        455.1
+     gen.filter_fc        1 yes  -59.8  0.00586    6.2    659    493.0        309.1
+     gen.filter_q         0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.filter_q         1 yes   -inf  0.00089    nan    nan    493.0         1969
+     gen.mod_env_flt      0 yes   -inf  0.00006    nan    nan    493.0         2004
+     gen.mod_env_flt      1 yes  -59.8  0.00586    6.2    659    493.0        309.1
+     gen.mod_lfo_flt      0 yes  -62.0  0.00415    6.5    665    489.0        322.2
+     gen.mod_lfo_flt      1 yes  -61.3  0.00586    6.3    585    497.0        312.9
+     gen.mod_lfo_freq     0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.mod_lfo_freq     1  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.mod_lfo_dly      0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.mod_lfo_dly      1  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.vib_lfo_freq     0 yes  -60.0  0.00470    6.4    657    493.0        278.9
+     gen.vib_lfo_freq     1 yes  -60.0  0.00473    6.4    665    493.0        285.2
+     gen.vib_lfo_dly      0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.vib_lfo_dly      1 yes  -60.6  0.00470    6.4    659    493.0          277
+     gen.mod_lfo_pit      0 yes  -64.7  0.00439    9.9    133    162.0        443.3
+     gen.mod_lfo_pit      1 yes   -inf  0.00317    5.1     15     62.0         1947
+     gen.vib_lfo_pit      0 yes  -64.7  0.00439    9.9    133    162.0        443.3
+     gen.vib_lfo_pit      1 yes   -inf  0.00317    5.1     15     76.0         1946
+     gen.mod_env_pit      0 yes   -inf  0.00003    nan    nan   7114.0         2006
+     gen.mod_env_pit      1 yes   -inf  0.00024    nan    nan    886.0         1980
+     gen.coarse_tune      0 yes   -inf  0.00003    nan    nan   7114.0         2006
+     gen.coarse_tune      1 yes   -inf  0.00012    nan    nan    582.0         1982
+     gen.fine_tune        0 yes  -60.2  0.00479    6.8    631    466.0        351.2
+     gen.fine_tune        1 yes  -60.1  0.00397    6.0    583    518.0        352.6
+     gen.scale_tuning     0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.scale_tuning     1  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.mod_lfo_vol      0 yes   -3.8  1.00003  113.6   2670    493.0         1943
+     gen.mod_lfo_vol      1 yes   -3.6  1.00003    6.3   2623    493.0         1881
+     gen.reverb_send      0 yes  -60.0  0.00467    6.4    561    493.0        271.3
+     gen.reverb_send      1 yes  -59.1  0.00467    6.4    786    493.0        302.6
+     gen.chorus_send      0 yes  -61.0  0.00394    6.4    651    493.0        222.6
+     gen.chorus_send      1 yes  -55.6  0.00858    6.4    655    493.0        341.3
+     gen.sample_start     0  no  -60.3  0.00467    6.4    651    493.0            0
+     gen.sample_start     1 yes   -inf  0.00049    nan    nan    493.0         1971
+
+  Summary: offline determinism OK; offset semantics OK; 23 of 29 generators change the clip at p = 0 or p = 1; render errors: 0
+  No change at either extreme: gen.vol_decay, gen.vol_sustain, gen.mod_sustain, gen.mod_lfo_freq, gen.mod_lfo_dly, gen.scale_tuning
+  CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\generator_check_recheck.csv
+
+  Recheck against generator_check.csv: 60 of 60 clips bit-identical
+  RECHECK PASSED: the canonical renders are unchanged
+
+  RUN END  2026-12-02T19:53:07  (duration 0m25s)

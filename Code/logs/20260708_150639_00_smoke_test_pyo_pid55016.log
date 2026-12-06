@@ -1,0 +1,25 @@
+﻿======================================================================
+  RUN LOG  20260708_150639_00_smoke_test_pyo_pid55016.log
+  started  : 2026-07-08T15:06:39
+  script   : 00_smoke_test  (tag: pyo)
+  argv     : 00_smoke_test.py --synth pyo
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260708_150639_00_smoke_test_pyo_pid55016.log
+  Trigger : note 69, velocity 64, clip 3.0s @ 48000 Hz | EBU R128 (-23 LUFS)
+
+==================================================================
+  Pyo
+==================================================================
+
+WxPython is not found for the current python version.
+Pyo will use a minimal GUI toolkit written with Tkinter (if available).
+This toolkit has limited functionnalities and is no more
+maintained or updated. If you want to use all of pyo's
+GUI features, you should install WxPython, available here:
+http://www.wxpython.org/
+
+  create        : ok (0.1s)
+  parameters    : 56 analysed / 56 total

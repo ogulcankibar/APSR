@@ -1,0 +1,136 @@
+﻿======================================================================
+  RUN LOG  20261203_212101_01_perturbation_sensitivity_fluidsynth_c15_worker_pid58220.log
+  started  : 2026-12-03T21:21:01
+  script   : 01_perturbation_sensitivity  (tag: fluidsynth_c15_worker)
+  argv     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\01_perturbation_sensitivity.py --worker --synth fluidsynth --n-sweep 101 --device cpu --anchor 0.5 --floor-pairs 1 --note 69 --clip-sec 1.5 --sf2-bank 0 --sf2-preset 0 --out-suffix _c15 --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_212101_01_perturbation_sensitivity_fluidsynth_c15_worker_pid58220.log
+
+  FluidSynth   : audio driver NOT started (offline rendering); SF2 generators APPLIED as offsets
+  SF2 preset   : bank 0, program 0 'Piano 1'  (sf_GMbank.sf2)
+  FluidSynth   : offline rendering (no audio driver); generators applied as offsets; pitch bend centred at the anchor; SF2 bank 0, program 0 'Piano 1' (sf_GMbank.sf2)
+======================================================================
+  Perturbation Sensitivity Sweep  (S_i, new_beginning.md §2.1)
+  Synth        : FluidSynth  (48 analysed / 50 total parameters)
+  Trigger      : note 69 (440 Hz), 1.0s, velocity 64  |  clip 3.0s @ 48000 Hz  |  A_note_440Hz.mid
+  Analysed     : first 1.5 s (72000 samples) of each 3 s render (E2, shorter tail; cut before loudness normalisation)
+  Sweep G      : 101  (step = 0.0100)
+  Reference    : in-sweep clip at p_i = 0.5 (background anchor 0.5)
+  Conditioning : EBU R128 (-23 LUFS)
+  Metrics      : rms, log_stft, log_mel, mfcc, centroid  (noise gate: 3.0x render-to-render floor, 1 pair(s))
+  Ablation     : outputs suffixed '_c15'
+  C-library log: silenced
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the noise floor)...
+  Noise floor  : rms=0, log_stft=0, log_mel=0, mfcc=0, centroid=0
+  NOTE: FluidSynth renders sequentially — 4848 renders ahead; expect a long run.
+
+  [  1/48]  note.pitch_bend                   rawSTFT=    320.7    3.2s  ETA 2m31s
+  [  2/48]  cc.modulation                     rawSTFT=    243.6    3.3s  ETA 2m30s
+  [  3/48]  cc.breath                         rawSTFT=        0    3.1s  ETA 2m23s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [  4/48]  cc.expression                     rawSTFT=    578.9    3.0s  ETA 2m18s
+  [  5/48]  cc.balance                        rawSTFT=    151.2    3.1s  ETA 2m15s
+  [  6/48]  cc.pan                            rawSTFT=    245.8    3.0s  ETA 2m10s
+  [  7/48]  cc.brightness                     rawSTFT=        0    3.0s  ETA 2m07s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [  8/48]  cc.resonance                      rawSTFT=        0    3.0s  ETA 2m03s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [  9/48]  cc.attack_time                    rawSTFT=        0    2.8s  ETA 1m59s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 10/48]  cc.release_time                   rawSTFT=        0    3.5s  ETA 1m57s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 11/48]  cc.vib_rate                       rawSTFT=        0    3.2s  ETA 1m54s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 12/48]  cc.vib_depth                      rawSTFT=        0    3.2s  ETA 1m51s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 13/48]  cc.vib_delay                      rawSTFT=        0    3.0s  ETA 1m48s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 14/48]  cc.portamento                     rawSTFT=        0    3.0s  ETA 1m45s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 15/48]  cc.reverb                         rawSTFT=    222.8    3.1s  ETA 1m42s
+  [ 16/48]  cc.chorus                         rawSTFT=    204.5    3.0s  ETA 1m38s
+  [ 17/48]  cc.tremolo                        rawSTFT=        0    3.0s  ETA 1m35s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 18/48]  cc.phaser                         rawSTFT=        0    3.0s  ETA 1m32s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 19/48]  cc.detune                         rawSTFT=        0    3.0s  ETA 1m29s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 20/48]  gen.vol_attack                    rawSTFT=    64.78    3.0s  ETA 1m25s
+  [ 21/48]  gen.vol_hold                      rawSTFT=    106.3    3.1s  ETA 1m22s
+  [ 22/48]  gen.vol_decay                     rawSTFT=        0    3.2s  ETA 1m19s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 23/48]  gen.vol_sustain                   rawSTFT=        0    3.8s  ETA 1m17s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 24/48]  gen.vol_release                   rawSTFT=    143.4    3.3s  ETA 1m14s
+  [ 25/48]  gen.attenuation                   rawSTFT=    966.5    3.8s  ETA 1m12s
+  [ 26/48]  gen.mod_attack                    rawSTFT=    69.44    3.3s  ETA 1m09s
+  [ 27/48]  gen.mod_hold                      rawSTFT=    186.4    2.9s  ETA 1m05s
+  [ 28/48]  gen.mod_decay                     rawSTFT=    220.4    3.0s  ETA 1m02s
+  [ 29/48]  gen.mod_sustain                   rawSTFT=        0    3.0s  ETA 0m59s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 30/48]  gen.mod_release                   rawSTFT=    94.46    3.2s  ETA 0m56s
+  [ 31/48]  gen.filter_fc                     rawSTFT=    287.6    3.7s  ETA 0m53s
+  [ 32/48]  gen.filter_q                      rawSTFT=    243.7    3.4s  ETA 0m50s
+  [ 33/48]  gen.mod_env_flt                   rawSTFT=    698.2    3.3s  ETA 0m47s
+  [ 34/48]  gen.mod_lfo_flt                   rawSTFT=    274.8    3.2s  ETA 0m44s
+  [ 35/48]  gen.mod_lfo_freq                  rawSTFT=        0    3.1s  ETA 0m41s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 36/48]  gen.mod_lfo_dly                   rawSTFT=        0    3.3s  ETA 0m38s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 37/48]  gen.vib_lfo_freq                  rawSTFT=    254.3    3.2s  ETA 0m34s
+  [ 38/48]  gen.vib_lfo_dly                   rawSTFT=    111.6    3.3s  ETA 0m31s
+  [ 39/48]  gen.mod_lfo_pit                   rawSTFT=      500    3.1s  ETA 0m28s
+  [ 40/48]  gen.vib_lfo_pit                   rawSTFT=      500    3.5s  ETA 0m25s
+  [ 41/48]  gen.mod_env_pit                   rawSTFT=    963.1    3.5s  ETA 0m22s
+  [ 42/48]  gen.coarse_tune                   rawSTFT=    984.2    3.2s  ETA 0m19s
+  [ 43/48]  gen.fine_tune                     rawSTFT=    289.5    2.9s  ETA 0m15s
+  [ 44/48]  gen.scale_tuning                  rawSTFT=        0    2.7s  ETA 0m12s  gated:rms;log_stft;log_mel;mfcc;centroid
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 45/48]  gen.mod_lfo_vol                   rawSTFT=    921.7    2.7s  ETA 0m09s
+  [ 46/48]  gen.reverb_send                   rawSTFT=    241.1    2.9s  ETA 0m06s
+  [ 47/48]  gen.chorus_send                   rawSTFT=    227.4    2.8s  ETA 0m03s
+  [ 48/48]  gen.sample_start                  rawSTFT=    325.8    2.8s  ETA 0m00s
+
+======================================================================
+  FluidSynth — top-15 by S_i (magnitude)
+======================================================================
+    #  parameter                        S_i  S_shape     nm_rms  nm_log_stft  nm_log_mel    nm_mfcc  nm_centroid
+    1  gen.coarse_tune               1.0000   0.5538     1.0000     1.0000     1.0000     1.0000     1.0000
+    2  gen.mod_env_pit               0.9806   0.5512     0.9873     0.9786     0.9807     0.9797     0.9769
+    3  gen.attenuation               0.7263   0.4812     0.5069     0.9821     0.6602     0.6634     0.8188
+    4  gen.mod_env_flt               0.5869   0.3811     0.4705     0.7095     0.6069     0.6050     0.5429
+    5  gen.mod_lfo_vol               0.5239   0.5339     0.1068     0.9365     0.4772     0.4709     0.6281
+    6  cc.expression                 0.4517   0.2805     0.3694     0.5882     0.4179     0.4095     0.4733
+    7  gen.mod_lfo_pit               0.4343   0.2741     0.3397     0.5081     0.5176     0.5031     0.3029
+    8  gen.vib_lfo_pit               0.4342   0.2745     0.3397     0.5080     0.5176     0.5030     0.3028
+    9  gen.sample_start              0.2543   0.2274     0.2562     0.3311     0.2540     0.2487     0.1814
+   10  note.pitch_bend               0.2065   0.5130     0.0476     0.3258     0.3169     0.2862     0.0561
+   11  gen.filter_q                  0.1993   0.1697     0.2195     0.2476     0.1743     0.1688     0.1863
+   12  gen.filter_fc                 0.1918   0.5402     0.1151     0.2923     0.2029     0.1853     0.1636
+   13  gen.mod_lfo_flt               0.1674   0.5519     0.0613     0.2792     0.1998     0.1763     0.1206
+   14  gen.fine_tune                 0.1610   0.4275     0.0428     0.2941     0.2359     0.1960     0.0363
+   15  gen.mod_decay                 0.1402   0.3593     0.0677     0.2239     0.1369     0.1164     0.1559
+
+  Completed in 2m34s  (48 parameters x 101 renders)
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\perturbation_sensitivity_c15.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_perturbation_top15_c15.png
+
+  RUN END  2026-12-03T21:23:35  (duration 2m34s)

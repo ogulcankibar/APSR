@@ -1,0 +1,39 @@
+﻿======================================================================
+  RUN LOG  20260721_003543_07_ablation_compare_fluidsynth_sweep_fp3_pid31672.log
+  started  : 2026-07-21T00:35:43
+  script   : 07_ablation_compare  (tag: fluidsynth_sweep_fp3)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sweep --suffix _fp3
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260721_003543_07_ablation_compare_fluidsynth_sweep_fp3_pid31672.log
+
+========================================================================
+  FluidSynth — sweep ablation '_fp3' vs base 'canonical'  (n = 48)
+========================================================================
+  Spearman rho = +0.3631    Kendall tau = +0.3084
+
+   #  base top-5                         ablation top-5                    
+   1  mod-env sustain (SF2)           1  expression (CC)                 1
+   2  expression (CC)            0.4183  stereo balance (CC)        0.3126
+   3  stereo balance (CC)       0.08551  modulation wheel (CC)      0.2194
+   4  pan (CC)                  0.07692  pan (CC)                  0.08355
+   5  pitch bend                0.04676  pitch bend                0.07228
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  mod-env sustain (SF2)             1.0    33.0   -32.0              1              0
+  breath (CC)                      35.5     6.0   +29.5              0       0.058396
+  mod-LFO delay (SF2)              35.5     7.0   +28.5              0       0.021856
+  attack time (CC)                 35.5    11.0   +24.5              0        0.00115
+  mod-env to filter (SF2)           9.0    33.0   -24.0        0.00863              0
+  resonance (CC)                   35.5    13.0   +22.5              0       0.000268
+  tremolo (CC)                     11.0    33.0   -22.0       0.000392              0
+  release time (CC)                35.5    14.0   +21.5              0       0.000238
+  vol-env sustain (SF2)            12.0    33.0   -21.0       0.000298              0
+  mod-env hold (SF2)               35.5    15.0   +20.5              0        8.7e-05
+
+  Comparison CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sweep_fp3.csv
+
+  RUN END  2026-07-21T00:35:45  (duration 0m01s)

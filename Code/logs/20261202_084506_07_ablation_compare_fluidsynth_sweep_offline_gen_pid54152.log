@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_084506_07_ablation_compare_fluidsynth_sweep_offline_gen_pid54152.log
+  started  : 2026-12-02T08:45:06
+  script   : 07_ablation_compare  (tag: fluidsynth_sweep_offline_gen)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sweep --suffix _offline_gen
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_084506_07_ablation_compare_fluidsynth_sweep_offline_gen_pid54152.log
+
+========================================================================
+  FluidSynth — sweep ablation '_offline_gen' vs base 'canonical'  (n = 48)
+========================================================================
+  Spearman rho = +0.0439    Kendall tau = +0.0441
+
+   #  base top-5                         ablation top-5                    
+   1  mod-env sustain (SF2)           1  coarse tune (SF2)          0.9167
+   2  expression (CC)            0.4183  mod-env to pitch (SF2)     0.9115
+   3  stereo balance (CC)       0.08551  attenuation (SF2)          0.7579
+   4  pan (CC)                  0.07692  mod-LFO to volume (SF2)    0.7063
+   5  pitch bend                0.04676  mod-env to filter (SF2)    0.5472
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  mod-env sustain (SF2)             1.0    39.5   -38.5              1              0
+  coarse tune (SF2)                35.5     1.0   +34.5              0        0.91673
+  mod-env to pitch (SF2)           35.5     2.0   +33.5              0         0.9115
+  brightness (CC)                   6.0    39.5   -33.5       0.028064              0
+  attenuation (SF2)                35.5     3.0   +32.5              0        0.75789
+  mod-LFO to volume (SF2)          35.5     4.0   +31.5              0        0.70631
+  tremolo (CC)                     11.0    39.5   -28.5       0.000392              0
+  vol-env sustain (SF2)            12.0    39.5   -27.5       0.000298              0
+  vib-LFO to pitch (SF2)           35.5     8.0   +27.5              0        0.40862
+  sample start (SF2)               35.5     9.0   +26.5              0        0.24839
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sweep_offline_gen.csv
+
+  RUN END  2026-12-02T08:45:06  (duration 0m00s)

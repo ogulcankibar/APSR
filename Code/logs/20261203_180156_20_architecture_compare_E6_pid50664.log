@@ -1,0 +1,68 @@
+﻿======================================================================
+  RUN LOG  20261203_180156_20_architecture_compare_E6_pid50664.log
+  started  : 2026-12-03T18:01:56
+  script   : 20_architecture_compare  (tag: E6)
+  argv     : 20_architecture_compare.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_180156_20_architecture_compare_E6_pid50664.log
+
+  subtractive (pedalboard): N = 55, rho(S,V) = +0.919, rho(S,V_agg) = +0.948, 90 % of S at 34 of 55, inert 3: amp.decay, flt.key_follow, mod.decay
+    top 5 S: filter mode 1.00; filter cutoff 0.42; delay time 0.37; delay mix 0.31; master tune 0.31
+    top 5 V: filter mode; delay time; delay mix; chorus rate; chorus depth
+    source block (27): filter mode 1/1; filter cutoff 2/11; osc-1 detune (coarse) 11/20; osc-2 detune (coarse) 12/21; osc-1 detune (fine) 13/22; osc-2 detune (fine) 14/23; filter resonance 15/18; mixer noise level 16/7; mod env sustain 19/27; osc-1 octave 21/26; osc-2 octave 23/28; filter env depth 27.5/37.5; mod env depth 27.5/37.5; osc-2 waveform 30/32; osc-1 waveform 31/31; mixer osc1 33.5/33.5; osc-1 level 33.5/33.5; mod env release 37/39; mixer osc2 38.5/35.5; osc-2 level 38.5/35.5; mod env attack 48/48; LFO-2 rate 49/49; LFO-2 onset delay 50/50; LFO-2 waveform 51/51; filter LFO-2 depth 52/52; filter key follow 54/54; mod env decay 54/54
+
+  FM (pedalboard_fm): N = 36, rho(S,V) = +0.939, rho(S,V_agg) = +0.938, 90 % of S at 23 of 36, inert 1: amp.decay
+    top 5 S: FM ratio 1.00; master tune 0.60; FM index 0.51; FM fine ratio 0.34; chorus rate 0.32
+    top 5 V: FM ratio; FM index; master tune; distortion drive; chorus rate
+    source block (8): FM ratio 1/1; FM index 3/2; FM fine ratio 4/10; FM env depth 8/12; FM index-env sustain 24/25; FM index-env release 25/28; FM index-env attack 28/27; FM index-env decay 35/35
+
+  additive (pedalboard_add): N = 35, rho(S,V) = +0.904, rho(S,V_agg) = +0.944, 90 % of S at 23 of 35, inert 1: amp.decay
+    top 5 S: master tune 0.93; delay time 0.63; additive spectral tilt 0.55; additive decay tilt 0.47; delay feedback 0.47
+    top 5 V: master tune; additive partials; additive decay tilt; delay time; additive spectral tilt
+    source block (7): additive spectral tilt 3/5; additive decay tilt 4/3; additive detune 6/13; additive partials 8/2; additive decay 11/9; additive inharmonicity 14/11; additive even partials 24/21
+
+  Shared controls (28): agreement of their ranks between architectures
+    subtractive vs FM        Sweep    rho = +0.805  tau = +0.624
+    subtractive vs FM        Variance rho = +0.704  tau = +0.540
+    subtractive vs additive  Sweep    rho = +0.821  tau = +0.672
+    subtractive vs additive  Variance rho = +0.787  tau = +0.619
+             FM vs additive  Sweep    rho = +0.917  tau = +0.783
+             FM vs additive  Variance rho = +0.840  tau = +0.698
+
+  Shared controls: Sweep Test rank among the 28 (subtractive / FM / additive)
+    delay time                     1.0   3.0   2.0   spread  2.0
+    delay mix                      2.0   8.0   6.0   spread  6.0
+    master tune                    3.0   1.0   1.0   spread  2.0
+    chorus rate                    4.0   2.0   4.0   spread  2.0
+    amp env release                5.0   6.0   8.0   spread  3.0
+    chorus depth                   6.0   4.0   5.0   spread  2.0
+    chorus centre delay            7.0  11.0  11.0   spread  4.0
+    amp env sustain                8.0  16.0   9.0   spread  8.0
+    chorus mix                     9.0  12.0  13.0   spread  4.0
+    delay tone filter             10.0  14.0  16.0   spread  6.0
+    delay feedback                11.0  10.0   3.0   spread  8.0
+    distortion drive              12.0   5.0  14.0   spread  9.0
+    master phaser mix             13.0  21.0  20.0   spread  8.0
+    distortion tone               14.0  19.0  19.0   spread  5.0
+    amp env curve                 15.0  20.0  17.0   spread  5.0
+    LFO-1 rate                    16.0   7.0  10.0   spread  9.0
+    distortion mix                17.0  24.0  25.0   spread  8.0
+    reverb wet mix                18.0  17.0  18.0   spread  1.0
+    LFO-1 waveform                19.0  15.0  15.0   spread  4.0
+    LFO-1 onset delay             20.0   9.0  12.0   spread 11.0
+    reverb room size              21.0  22.0  21.0   spread  1.0
+    LFO-1 pitch depth             22.0  13.0   7.0   spread 15.0
+    LFO-1 amp depth               23.0  23.0  22.0   spread  1.0
+    master volume                 24.0  18.0  23.0   spread  6.0
+    amp env attack                25.0  27.0  24.0   spread  3.0
+    reverb width                  26.0  25.0  26.0   spread  1.0
+    reverb damping                27.0  26.0  27.0   spread  1.0
+    amp env decay                 28.0  28.0  28.0   spread  0.0
+
+  CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\architecture_compare.csv
+  CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\architecture_compare_summary.csv
+
+  RUN END  2026-12-03T18:01:56  (duration 0m00s)

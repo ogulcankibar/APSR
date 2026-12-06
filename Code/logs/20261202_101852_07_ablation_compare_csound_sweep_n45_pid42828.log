@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_101852_07_ablation_compare_csound_sweep_n45_pid42828.log
+  started  : 2026-12-02T10:18:52
+  script   : 07_ablation_compare  (tag: csound_sweep_n45)
+  argv     : 07_ablation_compare.py --synth csound --kind sweep --suffix _n45
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_101852_07_ablation_compare_csound_sweep_n45_pid42828.log
+
+========================================================================
+  Csound — sweep ablation '_n45' vs base 'canonical'  (n = 52)
+========================================================================
+  Spearman rho = +0.9876    Kendall tau = +0.9252
+
+   #  base top-5                         ablation top-5                    
+   1  filter type                     1  filter type                     1
+   2  master tune                0.3658  filter cutoff              0.3898
+   3  filter cutoff               0.365  delay mix                  0.2564
+   4  osc-1 detune (coarse)      0.2727  delay time                 0.2404
+   5  delay mix                  0.2606  master tune                0.2348
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  osc-1 octave                     13.0    19.0    -6.0        0.18728        0.13138
+  filter key follow                48.5    43.0    +5.5              0       0.028218
+  osc-1 detune (coarse)             4.0     9.0    -5.0        0.27269        0.19833
+  LFO-1 waveform                   22.0    27.0    -5.0        0.11113       0.092035
+  osc-2 octave                     18.0    23.0    -5.0        0.14538        0.10781
+  master volume                    44.0    48.5    -4.5          1e-06              0
+  osc-2 detune (coarse)             9.0    13.0    -4.0        0.21438        0.16908
+  filter env depth                 12.0     8.0    +4.0        0.19147        0.20146
+  osc-2 waveform                   42.0    38.0    +4.0       0.050453       0.068042
+  filter LFO-2 depth               25.0    22.0    +3.0        0.10589         0.1188
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\ablation_compare_sweep_n45.csv
+
+  RUN END  2026-12-02T10:18:52  (duration 0m00s)

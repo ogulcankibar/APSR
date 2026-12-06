@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_214225_07_ablation_compare_pedalboard_sobol_K32_c15_pid46280.log
+  started  : 2026-12-03T21:42:25
+  script   : 07_ablation_compare  (tag: pedalboard_sobol_K32_c15)
+  argv     : 07_ablation_compare.py --synth pedalboard --kind sobol --suffix _K32_c15 --base _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_214225_07_ablation_compare_pedalboard_sobol_K32_c15_pid46280.log
+
+========================================================================
+  Pedalboard — sobol ablation '_K32_c15' vs base '_K32'  (n = 55)
+========================================================================
+  Spearman rho = +0.9771    Kendall tau = +0.9148
+
+   #  base top-5                         ablation top-5                    
+   1  filter mode              8.782e+05  filter mode              4.521e+05
+   2  delay time               9.772e+04  amp env curve            4.716e+04
+   3  delay mix                7.927e+04  delay mix                4.538e+04
+   4  chorus rate              7.735e+04  chorus rate              3.815e+04
+   5  chorus depth             7.285e+04  chorus depth             3.583e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  LFO-1 rate                       29.0    43.0   -14.0         5001.4         613.97
+  LFO-1 waveform                   30.0    41.0   -11.0         4870.9         649.41
+  delay feedback                   15.0    25.0   -10.0          27586         3525.2
+  amp env curve                     9.0     2.0    +7.0          51890          47157
+  amp env sustain                   8.0    14.0    -6.0          52657          12410
+  amp env attack                   40.0    35.0    +5.0         2113.3         1791.8
+  delay time                        2.0     6.0    -4.0          97722          35466
+  amp env release                  14.0    17.0    -3.0          36017         8210.7
+  master tune                      16.0    13.0    +3.0          26570          13407
+  LFO-1 onset delay                41.0    39.0    +2.0         2070.3          947.8
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\ablation_compare_sobol_K32_c15.csv
+
+  RUN END  2026-12-03T21:42:25  (duration 0m00s)

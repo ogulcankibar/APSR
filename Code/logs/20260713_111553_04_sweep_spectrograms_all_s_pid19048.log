@@ -1,0 +1,48 @@
+﻿======================================================================
+  RUN LOG  20260713_111553_04_sweep_spectrograms_all_s_pid19048.log
+  started  : 2026-07-13T11:15:53
+  script   : 04_sweep_spectrograms  (tag: all_s)
+  argv     : 04_sweep_spectrograms.py --all --device cuda --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_111553_04_sweep_spectrograms_all_s_pid19048.log
+============================================================
+  Sweep Spectrogram Grids
+  Rank-1 by    : S_i
+  Sweep values : [0.0, 0.25, 0.5, 0.75, 1.0]
+  Synthesizers : ['torchsynth', 'pyo', 'pedalboard', 'csound', 'fluidsynth']
+============================================================
+
+============================================================
+  TorchSynth  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): adsr1.release   S_i=0.9226
+  Initialising TorchSynth ...
+  TorchSynth(n_parameters=76, sr=48000, midi_note=69, duration=1.00s)
+  Rendering 5 audio clips (param_idx=3) ...
+    p=0.00  RMS=0.04956
+    p=0.25  RMS=0.04990
+    p=0.50  RMS=0.04952
+    p=0.75  RMS=0.06445
+    p=1.00  RMS=0.07133
+  Saved: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\torchsynth_sweep_spectrograms.png
+
+============================================================
+  Pyo  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): del.mix   S_i=0.6939
+  Initialising Pyo ...
+
+WxPython is not found for the current python version.
+Pyo will use a minimal GUI toolkit written with Tkinter (if available).
+This toolkit has limited functionnalities and is no more
+maintained or updated. If you want to use all of pyo's
+GUI features, you should install WxPython, available here:
+http://www.wxpython.org/
+
+  PyoSynth(n_parameters=56, sr=48000, midi_note=69, duration=1.00s)
+  Rendering 5 audio clips (param_idx=48) ...
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)

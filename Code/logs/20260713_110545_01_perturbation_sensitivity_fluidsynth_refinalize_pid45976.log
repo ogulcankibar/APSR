@@ -1,0 +1,37 @@
+﻿======================================================================
+  RUN LOG  20260713_110545_01_perturbation_sensitivity_fluidsynth_refinalize_pid45976.log
+  started  : 2026-07-13T11:05:45
+  script   : 01_perturbation_sensitivity  (tag: fluidsynth_refinalize)
+  argv     : 01_perturbation_sensitivity.py --refinalize --synth fluidsynth
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_110545_01_perturbation_sensitivity_fluidsynth_refinalize_pid45976.log
+
+
+======================================================================
+  FluidSynth — top-15 by S_i (magnitude)
+======================================================================
+    #  parameter                        S_i  S_shape     nm_rms  nm_log_stft  nm_log_mel    nm_mfcc  nm_centroid
+    1  gen.mod_sustain               1.0000   0.2355     1.0000     1.0000     1.0000     1.0000     1.0000
+    2  cc.expression                 0.4183   0.3021     0.5799     0.3666     0.3379     0.3286     0.4783
+    3  cc.balance                    0.0855   0.2573     0.1754     0.0000     0.0731     0.0679     0.1111
+    4  cc.pan                        0.0769   0.2122     0.1110     0.0000     0.0919     0.0793     0.1025
+    5  note.pitch_bend               0.0468   0.2181     0.0200     0.0000     0.1038     0.0901     0.0199
+    6  cc.brightness                 0.0281   0.0269     0.0054     0.0432     0.0351     0.0308     0.0258
+    7  cc.modulation                 0.0158   0.2156     0.0382     0.0000     0.0000     0.0000     0.0410
+    8  cc.reverb                     0.0103   0.1213     0.0172     0.0000     0.0000     0.0000     0.0343
+    9  gen.mod_env_flt               0.0086   0.0170     0.0053     0.0126     0.0127     0.0120     0.0005
+   10  cc.chorus                     0.0048   0.1441     0.0156     0.0000     0.0000     0.0000     0.0082
+   11  cc.tremolo                    0.0004   0.0083     0.0008     0.0000     0.0000     0.0000     0.0011
+   12  gen.vol_sustain               0.0003   0.0155     0.0000     0.0000     0.0000     0.0000     0.0015
+   13  gen.mod_release               0.0002   0.0059     0.0006     0.0000     0.0000     0.0000     0.0006
+   14  gen.mod_attack                0.0002   0.0052     0.0003     0.0000     0.0000     0.0000     0.0006
+   15  gen.mod_lfo_flt               0.0001   0.0063     0.0005     0.0000     0.0000     0.0000     0.0002
+
+  Refinalized 48 parameters (no rendering).
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\perturbation_sensitivity.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_perturbation_top15.png
+
+  RUN END  2026-07-13T11:05:46  (duration 0m00s)

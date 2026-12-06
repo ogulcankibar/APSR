@@ -1,0 +1,28 @@
+﻿======================================================================
+  RUN LOG  20261006_220413_08_paper_charts_appendix_pid41600.log
+  started  : 2026-10-06T22:04:13
+  script   : 08_paper_charts  (tag: appendix)
+  argv     : 08_paper_charts.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261006_220413_08_paper_charts_appendix_pid41600.log
+
+  [figure audit] k_budget_convergence.png: 170.0 x 72.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\k_budget_convergence.png
+  [figure audit] sensitivity_concentration.png: 82.0 x 72.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\sensitivity_concentration.png
+     90% reached at k / N (zero-score params):
+       FluidSynth   k=  4 of  48   (26 score exactly 0)
+       Pyo          k=  5 of  56   (29 score exactly 0)
+       TorchSynth   k= 26 of  76   (24 score exactly 0)
+       Pedalboard   k= 34 of  56   (4 score exactly 0)
+       Csound       k= 32 of  52   (8 score exactly 0)
+  [figure audit] functional_families.png: 170.0 x 62.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\functional_families.png
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\ablation_conditioning.png
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\ablation_anchor.png
+
+  All appendix charts written.
+
+  RUN END  2026-10-06T22:04:16  (duration 0m02s)

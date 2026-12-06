@@ -1,0 +1,37 @@
+﻿======================================================================
+  RUN LOG  20261203_173840_19_e6_patch_check_both_pid51540.log
+  started  : 2026-12-03T17:38:40
+  script   : 19_e6_patch_check  (tag: both)
+  argv     : 19_e6_patch_check.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_173840_19_e6_patch_check_both_pid51540.log
+
+======================================================================
+  Pedalboard FM
+======================================================================
+  parameters    : 36 (shared 28 + source 8)
+  anchor        : 144000 samples (expected 144000), render 0.04 s, deterministic True
+                  peak 0.5389, RMS 0.0960, finite True
+  strongest peak: 439.8 Hz (normalised anchor clip, first 0.45 s)
+  extremes      : 35 of 36 parameters change the clip at p = 0 or 1
+  no change     : amp.decay
+  silent clips  : none
+  projected     : Sweep Test ≈ 2 min, Variance Test ≈ 3 min
+  CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard_fm\patch_check.csv
+
+======================================================================
+  Pedalboard additive
+======================================================================
+  parameters    : 35 (shared 28 + source 7)
+  anchor        : 144000 samples (expected 144000), render 0.13 s, deterministic True
+                  peak 0.2646, RMS 0.0582, finite True
+  strongest peak: 437.4 Hz (normalised anchor clip, first 0.45 s)
+  extremes      : 34 of 35 parameters change the clip at p = 0 or 1
+  no change     : amp.decay
+  silent clips  : none
+  projected     : Sweep Test ≈ 8 min, Variance Test ≈ 10 min
+  CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard_add\patch_check.csv
+
+  RUN END  2026-12-03T17:39:02  (duration 0m22s)

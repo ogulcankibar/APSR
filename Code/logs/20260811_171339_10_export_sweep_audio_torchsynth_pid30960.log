@@ -1,0 +1,20 @@
+﻿======================================================================
+  RUN LOG  20260811_171339_10_export_sweep_audio_torchsynth_pid30960.log
+  started  : 2026-08-11T17:13:39
+  script   : 10_export_sweep_audio  (tag: torchsynth)
+  argv     : 10_export_sweep_audio.py --synth torchsynth --device cuda --reference
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260811_171339_10_export_sweep_audio_torchsynth_pid30960.log
+
+  Initialising TorchSynth ...
+  (first torch/CUDA import may take up to a minute)
+======================================================================
+  Reference clip — TorchSynth
+  Every analysed parameter at 0.5
+  Conditioning : EBU R128 (-23 LUFS)
+======================================================================
+  Reference -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\audio_cache_sweep\reference_v0.5000.wav
+
+  RUN END  2026-08-11T17:13:40  (duration 0m01s)

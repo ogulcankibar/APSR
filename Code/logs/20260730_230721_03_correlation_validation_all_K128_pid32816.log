@@ -1,0 +1,45 @@
+﻿======================================================================
+  RUN LOG  20260730_230721_03_correlation_validation_all_K128_pid32816.log
+  started  : 2026-07-30T23:07:21
+  script   : 03_correlation_validation  (tag: all_K128)
+  argv     : 03_correlation_validation.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260730_230721_03_correlation_validation_all_K128_pid32816.log
+  S source: perturbation_sensitivity.csv
+  V source: sobol_variance_K128.csv
+
+
+==================================================================
+  TorchSynth  (n = 76 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.9606   p = 6.564e-43
+  Spearman rho(S, V_agg)      = +0.9482   p = 1.381e-38   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  adsr1.release                0.9226    1.5   2.5   -1.0
+    1  adsr2.release                0.9226    1.5   2.5   -1.0
+    3  lfo1_amp.release             0.7155    3.5   5.5   -2.0
+    3  lfo2_amp.release             0.7155    3.5   5.5   -2.0
+    5  vco2.tuning                  0.6785    5.0   1.0   +4.0
+    6  vco2.mod_depth               0.6012    6.0   4.0   +2.0
+    7  vco1.tuning                  0.2420    7.0  12.0   -5.0
+    8  vco1.mod_depth               0.2315    8.0  11.0   -3.0
+    9  vco2.initial_phase           0.2299    9.0  10.0   -1.0
+   10  vco1.initial_phase           0.2145   10.0  13.0   -3.0
+
+  Strongest disagreements (|rank gap|):
+Traceback (most recent call last):
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\03_correlation_validation.py", line 315, in <module>
+    main()
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\03_correlation_validation.py", line 290, in main
+    summary = [r for s in synths
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\03_correlation_validation.py", line 291, in <listcomp>
+    if (r := validate_synth(s, args.v_suffix, args.s_suffix)) is not None]
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\03_correlation_validation.py", line 248, in validate_synth
+    for i in worst:
+NameError: name 'worst' is not defined
+
+  RUN END  2026-07-30T23:07:21  (duration 0m00s)

@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000846_07_ablation_compare_torchsynth_sweep_a75_pid54512.log
+  started  : 2026-12-03T00:08:46
+  script   : 07_ablation_compare  (tag: torchsynth_sweep_a75)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sweep --suffix _a75
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000846_07_ablation_compare_torchsynth_sweep_a75_pid54512.log
+
+========================================================================
+  TorchSynth — sweep ablation '_a75' vs base 'canonical'  (n = 76)
+========================================================================
+  Spearman rho = +0.4396    Kendall tau = +0.3395
+
+   #  base top-5                         ablation top-5                    
+   1  osc-2 tuning               0.8764  osc-2 mod depth            0.9349
+   2  osc-2 mod depth            0.7939  osc-2 tuning               0.7932
+   3  env-1 release              0.6351  osc-1 mod depth            0.5249
+   4  env-2 release              0.6351  osc-1 tuning               0.4656
+   5  LFO-1 level env release     0.501  mod: env-2 → osc-2 pitch   0.3982
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  mod: env-2 → osc-2 pitch         70.5     5.0   +65.5              0        0.39817
+  mod: env-1 → osc-2 pitch         70.5     6.0   +64.5              0        0.39817
+  mod: LFO-1 → osc-2 pitch         70.5    11.0   +59.5              0        0.29433
+  mod: LFO-2 → osc-2 pitch         70.5    12.0   +58.5              0        0.29432
+  mod: env-2 → osc-1 amp           14.5    55.5   -41.0        0.13352       0.064044
+  mod: env-1 → osc-1 amp           14.5    55.5   -41.0        0.13352       0.064044
+  mod: env-1 → osc-1 pitch         70.5    36.5   +34.0              0        0.12715
+  mod: env-2 → osc-1 pitch         70.5    36.5   +34.0              0        0.12715
+  mod: env-2 → osc-2 amp           16.5    49.5   -33.0        0.12632       0.072423
+  mod: env-1 → osc-2 amp           16.5    49.5   -33.0        0.12632       0.072423
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sweep_a75.csv
+
+  RUN END  2026-12-03T00:08:46  (duration 0m00s)

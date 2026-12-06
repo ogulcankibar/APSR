@@ -1,0 +1,79 @@
+﻿======================================================================
+  RUN LOG  20260720_195730_06_gain_like_flags_all_K128_pid30136.log
+  started  : 2026-07-20T19:57:30
+  script   : 06_gain_like_flags  (tag: all_K128)
+  argv     : 06_gain_like_flags.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260720_195730_06_gain_like_flags_all_K128_pid30136.log
+  Cache   : audio_cache_K128   silence peak < 0.001   close tol 0.05   min frac 0.8
+
+======================================================================
+  TorchSynth  (76 parameters, 9728 clips scanned in 72s)
+======================================================================
+  Parameters with >=1 silent clip: 0
+  parameter              n_silent frac_close  spread_max     S_i  S_rk  flag
+  Sobol-inert (ALL clips bit-identical): adsr1.decay, adsr1.sustain, adsr2.decay, adsr2.sustain, lfo1_amp.decay, lfo1_amp.sustain, lfo1_rate.decay, lfo1_rate.sustain, lfo2_amp.decay, lfo2_amp.sustain, lfo2_rate.decay, lfo2_rate.sustain, mm.adsr1_vco1p, mm.adsr1_vco2p, mm.adsr1_noisea, mm.adsr2_vco1p, mm.adsr2_vco2p, mm.adsr2_noisea, mm.lfo1_vco1p, mm.lfo1_vco2p, mm.lfo1_noisea, mm.lfo2_vco1p, mm.lfo2_vco2p, mm.lfo2_noisea
+
+  Mute-transition excluded from timbre-only ranking: none
+  Timbre-only top-5 : adsr1.release=0.923 | adsr2.release=0.923 | lfo1_amp.release=0.715 | lfo2_amp.release=0.715 | vco2.tuning=0.678
+  rho(timbre-only, full restricted to kept) = +0.9999
+  Flags  CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\gain_like_flags.csv
+  Timbre CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\timbre_only_ranking.csv
+
+======================================================================
+  Pyo  (56 parameters, 7168 clips scanned in 98s)
+======================================================================
+  Parameters with >=1 silent clip: 0
+  parameter              n_silent frac_close  spread_max     S_i  S_rk  flag
+
+  Mute-transition excluded from timbre-only ranking: none
+  Timbre-only top-5 : amp.release=0.947 | flt.type=0.711 | flt.resonance=0.315 | del.mix=0.137 | flt.cutoff=0.110
+  rho(timbre-only, full restricted to kept) = +0.8018
+  Flags  CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\gain_like_flags.csv
+  Timbre CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\timbre_only_ranking.csv
+
+======================================================================
+  Pedalboard  (56 parameters, 7168 clips scanned in 49s)
+======================================================================
+  Parameters with >=1 silent clip: 0
+  parameter              n_silent frac_close  spread_max     S_i  S_rk  flag
+  Sobol-inert (ALL clips bit-identical): amp.decay, mod.decay, flt.key_follow, lfo2.flt_depth
+
+  Mute-transition excluded from timbre-only ranking: none
+  Timbre-only top-5 : flt.mode=1.000 | flt.cutoff=0.420 | del.time=0.370 | del.mix=0.309 | master.tune=0.307
+  rho(timbre-only, full restricted to kept) = +1.0000
+  Flags  CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\gain_like_flags.csv
+  Timbre CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\timbre_only_ranking.csv
+
+======================================================================
+  Csound  (52 parameters, 6656 clips scanned in 7s)
+======================================================================
+  Parameters with >=1 silent clip: 0
+  parameter              n_silent frac_close  spread_max     S_i  S_rk  flag
+  Sobol-inert (ALL clips bit-identical): amp.release, amp.alpha, mod.release, mod.depth, flt.resonance, flt.key_follow, lfo2.flt_depth, rev.damp
+
+  Mute-transition excluded from timbre-only ranking: none
+  Timbre-only top-5 : flt.type=1.000 | master.tune=0.366 | flt.cutoff=0.365 | osc1.detune_c=0.273 | del.mix=0.261
+  rho(timbre-only, full restricted to kept) = +1.0000
+  Flags  CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\gain_like_flags.csv
+  Timbre CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\timbre_only_ranking.csv
+
+======================================================================
+  FluidSynth  (49 parameters, 6208 clips scanned in 90s)
+======================================================================
+  Parameters with >=1 silent clip: 2
+  parameter              n_silent frac_close  spread_max     S_i  S_rk  flag
+  cc.expression             30/128     0.265   3.817e-01   0.418     2  MUTE-TRANSITION
+  cc.volume                 15/64      0.265   3.817e-01     nan   nan  MUTE-TRANSITION
+  Sobol-inert (ALL clips bit-identical): cc.breath, cc.brightness, cc.resonance, cc.attack_time, cc.tremolo, cc.phaser, cc.detune, gen.vol_attack, gen.vol_hold, gen.vol_decay, gen.vol_sustain, gen.vol_release, gen.attenuation, gen.mod_attack, gen.mod_decay, gen.mod_sustain, gen.filter_fc, gen.filter_q, gen.mod_env_flt, gen.mod_lfo_dly, gen.vib_lfo_freq, gen.vib_lfo_dly, gen.mod_lfo_pit, gen.vib_lfo_pit, gen.mod_env_pit, gen.fine_tune, gen.mod_lfo_vol, gen.reverb_send, gen.chorus_send
+
+  Mute-transition excluded from timbre-only ranking: ['cc.expression', 'cc.volume']
+  Timbre-only top-5 : gen.mod_sustain=1.000 | cc.balance=0.104 | cc.pan=0.103 | cc.modulation=0.075 | note.pitch_bend=0.064
+  rho(timbre-only, full restricted to kept) = +0.8607
+  Flags  CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\gain_like_flags.csv
+  Timbre CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\timbre_only_ranking.csv
+
+  RUN END  2026-07-20T20:02:48  (duration 5m18s)

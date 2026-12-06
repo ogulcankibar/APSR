@@ -1,0 +1,39 @@
+﻿======================================================================
+  RUN LOG  20260721_002904_07_ablation_compare_torchsynth_sweep_G51_pid10672.log
+  started  : 2026-07-21T00:29:04
+  script   : 07_ablation_compare  (tag: torchsynth_sweep_G51)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sweep --suffix _G51
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260721_002904_07_ablation_compare_torchsynth_sweep_G51_pid10672.log
+
+========================================================================
+  TorchSynth — sweep ablation '_G51' vs base 'canonical'  (n = 76)
+========================================================================
+  Spearman rho = +0.9995    Kendall tau = +0.9935
+
+   #  base top-5                         ablation top-5                    
+   1  env-1 release              0.9226  env-1 release              0.9241
+   2  env-2 release              0.9226  env-2 release              0.9241
+   3  LFO-1 level env release    0.7155  LFO-1 level env release    0.7181
+   4  LFO-2 level env release    0.7155  LFO-2 level env release    0.7181
+   5  osc-2 tuning               0.6785  osc-2 tuning               0.6763
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  LFO-1 rate env curve             33.5    35.5    -2.0       0.040419       0.040366
+  LFO-1 level env curve            31.5    29.5    +2.0       0.041321       0.042113
+  LFO-2 rate env curve             33.5    35.5    -2.0       0.040419       0.040366
+  LFO-2 level env curve            31.5    29.5    +2.0       0.041321       0.042113
+  mod: LFO-1 → osc-1 amp           35.5    33.5    +2.0        0.04008       0.040371
+  mod: LFO-1 → osc-2 amp           29.5    31.5    -2.0       0.041369        0.04164
+  mod: LFO-2 → osc-2 amp           29.5    31.5    -2.0       0.041369        0.04164
+  mod: LFO-2 → osc-1 amp           35.5    33.5    +2.0        0.04008       0.040371
+  LFO-1 rate env attack            47.0    47.5    -0.5       0.016045       0.016317
+  LFO-2 rate env attack            48.0    47.5    +0.5       0.016044       0.016317
+
+  Comparison CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sweep_G51.csv
+
+  RUN END  2026-07-21T00:29:06  (duration 0m01s)

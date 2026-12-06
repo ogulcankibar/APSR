@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_104422_07_ablation_compare_pedalboard_sobol_K32_n81_pid24872.log
+  started  : 2026-12-02T10:44:22
+  script   : 07_ablation_compare  (tag: pedalboard_sobol_K32_n81)
+  argv     : 07_ablation_compare.py --synth pedalboard --kind sobol --suffix _K32_n81 --base _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_104422_07_ablation_compare_pedalboard_sobol_K32_n81_pid24872.log
+
+========================================================================
+  Pedalboard — sobol ablation '_K32_n81' vs base '_K32'  (n = 56)
+========================================================================
+  Spearman rho = +0.9910    Kendall tau = +0.9533
+
+   #  base top-5                         ablation top-5                    
+   1  filter mode              8.782e+05  filter mode              8.092e+05
+   2  delay time               9.772e+04  delay time               9.785e+04
+   3  delay mix                7.927e+04  delay mix                7.931e+04
+   4  chorus rate              7.735e+04  chorus rate              7.832e+04
+   5  chorus depth             7.285e+04  chorus depth             7.392e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  filter key follow                54.5    47.0    +7.5     3.8747e-25         536.79
+  LFO-1 rate                       29.0    36.0    -7.0         5001.4         5256.2
+  mod env sustain                  27.0    34.0    -7.0           5827         5540.2
+  LFO-1 waveform                   30.0    35.0    -5.0         4870.9         5423.4
+  osc-1 waveform                   31.0    27.0    +4.0         4863.3         7620.3
+  mixer osc1                       33.5    30.5    +3.0         4315.8         6481.6
+  mixer osc2                       35.5    32.5    +3.0         4013.6         5993.6
+  osc-1 level                      33.5    30.5    +3.0         4315.8         6481.6
+  osc-2 level                      35.5    32.5    +3.0         4013.6         5993.6
+  osc-2 waveform                   32.0    29.0    +3.0         4819.1           6864
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\ablation_compare_sobol_K32_n81.csv
+
+  RUN END  2026-12-02T10:44:22  (duration 0m00s)

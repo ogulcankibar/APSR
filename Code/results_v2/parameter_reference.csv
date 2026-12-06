@@ -1,0 +1,279 @@
+synth,parameter,identifier,range,mapping,value_at_anchor,S_i,S_rank,V_log_stft,V_rank,V_agg,V_agg_rank,rank_gap,inert,mute_transition
+TorchSynth,osc-2 tuning,vco2.tuning,±24 st,linear,0 st,0.876362,1.0,723260,1.0,0.642220,2.0,+0.0,0,0
+TorchSynth,osc-2 mod depth,vco2.mod_depth,±96 st,"symmetric power, |2p − 1|⁵",0 st,0.793901,2.0,604826,2.0,0.731945,1.0,+0.0,0,0
+TorchSynth,env-1 release,adsr1.release,0–5 s,"power, p²",1.25 s,0.635140,3.5,199934,4.5,0.460982,3.5,-1.0,0,0
+TorchSynth,env-2 release,adsr2.release,0–5 s,"power, p²",1.25 s,0.635140,3.5,199934,4.5,0.460982,3.5,-1.0,0,0
+TorchSynth,LFO-1 level env release,lfo1_amp.release,0–5 s,"power, p²",1.25 s,0.501044,5.5,145313,6.5,0.326178,5.5,-1.0,0,0
+TorchSynth,LFO-2 level env release,lfo2_amp.release,0–5 s,"power, p²",1.25 s,0.501044,5.5,145313,6.5,0.326178,5.5,-1.0,0,0
+TorchSynth,osc-2 initial phase,vco2.initial_phase,−π to π rad,linear,0 rad,0.437106,7.0,28432.7,12.0,0.066681,13.0,-5.0,0,0
+TorchSynth,osc-1 initial phase,vco1.initial_phase,−π to π rad,linear,0 rad,0.420206,8.0,19537.3,14.0,0.062965,14.0,-6.0,0,0
+TorchSynth,osc-1 tuning,vco1.tuning,±24 st,linear,0 st,0.376927,9.0,21103.3,13.0,0.106532,11.0,-4.0,0,0
+TorchSynth,osc-1 mod depth,vco1.mod_depth,±96 st,"symmetric power, |2p − 1|⁵",0 st,0.361285,10.0,16995.4,15.0,0.250943,8.0,-5.0,0,0
+TorchSynth,mixer osc-2 level,mixer.vco2,0–1,linear,0.5,0.314309,11.0,71261,8.0,0.096986,12.0,+3.0,0,0
+TorchSynth,mixer noise level,mixer.noise,0–1,"power, p⁴⁰",≈ 10⁻¹²,0.275157,12.0,216574,3.0,0.278010,7.0,+9.0,0,0
+TorchSynth,mixer osc-1 level,mixer.vco1,0–1,linear,0.5,0.193252,13.0,6280.1,20.0,0.011972,38.0,-7.0,0,0
+TorchSynth,mod: env-1 → osc-1 amp,mm.adsr1_vco1a,0–1,"power, p²",0.25,0.133520,14.5,3431.09,33.5,0.009510,41.5,-19.0,0,0
+TorchSynth,mod: env-2 → osc-1 amp,mm.adsr2_vco1a,0–1,"power, p²",0.25,0.133520,14.5,3431.09,33.5,0.009510,41.5,-19.0,0,0
+TorchSynth,mod: env-1 → osc-2 amp,mm.adsr1_vco2a,0–1,"power, p²",0.25,0.126315,16.5,3308.34,35.5,0.009441,43.5,-19.0,0,0
+TorchSynth,mod: env-2 → osc-2 amp,mm.adsr2_vco2a,0–1,"power, p²",0.25,0.126315,16.5,3308.34,35.5,0.009441,43.5,-19.0,0,0
+TorchSynth,env-2 attack,adsr2.attack,0–2 s,"power, p²",0.5 s,0.124604,18.5,30489.2,10.5,0.179194,9.5,+8.0,0,0
+TorchSynth,env-1 attack,adsr1.attack,0–2 s,"power, p²",0.5 s,0.124604,18.5,30489.2,10.5,0.179194,9.5,+8.0,0,0
+TorchSynth,osc-2 shape,vco2.shape,0–1,linear,0.5,0.091349,20.0,31878.4,9.0,0.031592,23.0,+11.0,0,0
+TorchSynth,LFO-2 level env attack,lfo2_amp.attack,0–2 s,"power, p²",0.5 s,0.075783,21.5,13885,18.5,0.059556,15.5,+3.0,0,0
+TorchSynth,LFO-1 level env attack,lfo1_amp.attack,0–2 s,"power, p²",0.5 s,0.075783,21.5,13885,18.5,0.059556,15.5,+3.0,0,0
+TorchSynth,env-1 curve,adsr1.alpha,0.1–6,linear,3.05,0.074747,23.5,14939.7,16.5,0.049270,17.5,+7.0,0,0
+TorchSynth,env-2 curve,adsr2.alpha,0.1–6,linear,3.05,0.074747,23.5,14939.7,16.5,0.049270,17.5,+7.0,0,0
+TorchSynth,mod: LFO-2 → osc-1 amp,mm.lfo2_vco1a,0–1,"power, p²",0.25,0.071313,25.5,1074.39,53.5,0.005338,55.5,-28.0,0,0
+TorchSynth,mod: LFO-1 → osc-1 amp,mm.lfo1_vco1a,0–1,"power, p²",0.25,0.071313,25.5,1074.39,53.5,0.005338,55.5,-28.0,0,0
+TorchSynth,mod: LFO-1 → osc-2 amp,mm.lfo1_vco2a,0–1,"power, p²",0.25,0.069983,27.5,1807.27,43.5,0.006612,47.5,-16.0,0,0
+TorchSynth,mod: LFO-2 → osc-2 amp,mm.lfo2_vco2a,0–1,"power, p²",0.25,0.069983,27.5,1807.27,43.5,0.006612,47.5,-16.0,0,0
+TorchSynth,LFO-2 frequency,lfo2.frequency,0–20 Hz,"power, p⁴",1.25 Hz,0.047630,29.5,6114.56,21.5,0.028371,25.0,+8.0,0,0
+TorchSynth,LFO-1 frequency,lfo1.frequency,0–20 Hz,"power, p⁴",1.25 Hz,0.047630,29.5,6114.56,21.5,0.028371,24.0,+8.0,0,0
+TorchSynth,LFO-1 rate env attack,lfo1_rate.attack,0–2 s,"power, p²",0.5 s,0.042872,31.5,3519.9,31.5,0.026411,26.0,+0.0,0,0
+TorchSynth,LFO-2 rate env attack,lfo2_rate.attack,0–2 s,"power, p²",0.5 s,0.042872,31.5,3519.9,31.5,0.026411,27.0,+0.0,0,0
+TorchSynth,LFO-1 initial phase,lfo1.initial_phase,−π to π rad,linear,0 rad,0.042465,33.5,4084.11,25.5,0.032022,21.0,+8.0,0,0
+TorchSynth,LFO-2 initial phase,lfo2.initial_phase,−π to π rad,linear,0 rad,0.042465,33.5,4084.11,25.5,0.032022,22.0,+8.0,0,0
+TorchSynth,LFO-2 mod depth,lfo2.mod_depth,−10 to 20 Hz,"symmetric power, |2p − 1|²",5 Hz,0.041471,35.5,4081.56,28.0,0.024971,29.0,+7.5,0,0
+TorchSynth,LFO-1 mod depth,lfo1.mod_depth,−10 to 20 Hz,"symmetric power, |2p − 1|²",5 Hz,0.041471,35.5,4081.57,27.0,0.024971,28.0,+8.5,0,0
+TorchSynth,LFO-1 level env curve,lfo1_amp.alpha,0.1–6,linear,3.05,0.039705,37.5,5738.17,23.5,0.017572,32.5,+14.0,0,0
+TorchSynth,LFO-2 level env curve,lfo2_amp.alpha,0.1–6,linear,3.05,0.039705,37.5,5738.17,23.5,0.017572,32.5,+14.0,0,0
+TorchSynth,LFO-2 rate env curve,lfo2_rate.alpha,0.1–6,linear,3.05,0.037595,39.5,3521.59,29.5,0.023064,30.5,+10.0,0,0
+TorchSynth,LFO-1 rate env curve,lfo1_rate.alpha,0.1–6,linear,3.05,0.037595,39.5,3521.59,29.5,0.023064,30.5,+10.0,0,0
+TorchSynth,LFO-2 rate env sustain,lfo2_rate.sustain,0–1,linear,0.5,0.033795,41.5,2601.43,37.5,0.011688,40.0,+4.0,0,0
+TorchSynth,LFO-1 rate env sustain,lfo1_rate.sustain,0–1,linear,0.5,0.033795,41.5,2601.43,37.5,0.011688,39.0,+4.0,0,0
+TorchSynth,env-1 sustain,adsr1.sustain,0–1,linear,0.5,0.032120,43.5,1813.35,41.5,0.043360,19.5,+2.0,0,0
+TorchSynth,env-2 sustain,adsr2.sustain,0–1,linear,0.5,0.032120,43.5,1813.35,41.5,0.043360,19.5,+2.0,0,0
+TorchSynth,LFO-2 rate env release,lfo2_rate.release,0–5 s,"power, p²",1.25 s,0.024430,45.5,1160.95,51.5,0.005928,49.0,-6.0,0,0
+TorchSynth,LFO-1 rate env release,lfo1_rate.release,0–5 s,"power, p²",1.25 s,0.024430,45.5,1160.95,51.5,0.005928,50.0,-6.0,0,0
+TorchSynth,LFO-2 rev-saw mix,lfo2.rsaw,0–1,linear,0.5,0.022407,47.5,1367.69,49.5,0.005447,53.0,-2.0,0,0
+TorchSynth,LFO-1 rev-saw mix,lfo1.rsaw,0–1,linear,0.5,0.022407,47.5,1367.69,49.5,0.005447,54.0,-2.0,0,0
+TorchSynth,LFO-1 saw mix,lfo1.saw,0–1,linear,0.5,0.022307,49.5,1382.94,47.5,0.005505,51.5,+2.0,0,0
+TorchSynth,LFO-2 saw mix,lfo2.saw,0–1,linear,0.5,0.022307,49.5,1382.94,47.5,0.005505,51.5,+2.0,0,0
+TorchSynth,LFO-1 square mix,lfo1.sqr,0–1,linear,0.5,0.018306,51.5,1470.85,45.5,0.003652,57.0,+6.0,0,0
+TorchSynth,LFO-2 square mix,lfo2.sqr,0–1,linear,0.5,0.018306,51.5,1470.85,45.5,0.003652,58.0,+6.0,0,0
+TorchSynth,LFO-1 rate env decay,lfo1_rate.decay,0–2 s,"power, p²",0.5 s,0.018216,53.5,2079.01,39.5,0.016782,34.5,+14.0,0,0
+TorchSynth,LFO-2 rate env decay,lfo2_rate.decay,0–2 s,"power, p²",0.5 s,0.018216,53.5,2079.01,39.5,0.016782,34.5,+14.0,0,0
+TorchSynth,LFO-2 level env sustain,lfo2_amp.sustain,0–1,linear,0.5,0.012578,55.5,595.55,55.0,0.013159,36.0,+0.5,0,0
+TorchSynth,LFO-1 level env sustain,lfo1_amp.sustain,0–1,linear,0.5,0.012578,55.5,595.549,56.0,0.013159,37.0,-0.5,0,0
+TorchSynth,env-2 decay,adsr2.decay,0–2 s,"power, p²",0.5 s,0.007360,57.5,224.722,57.5,0.008876,45.5,+0.0,0,0
+TorchSynth,env-1 decay,adsr1.decay,0–2 s,"power, p²",0.5 s,0.007360,57.5,224.722,57.5,0.008876,45.5,+0.0,0,0
+TorchSynth,LFO-1 sine mix,lfo1.sin,0–1,linear,0.5,0.005766,59.5,164.315,59.5,0.000846,62.0,+0.0,0,0
+TorchSynth,LFO-2 sine mix,lfo2.sin,0–1,linear,0.5,0.005766,59.5,164.315,59.5,0.000846,61.0,+0.0,0,0
+TorchSynth,LFO-2 triangle mix,lfo2.tri,0–1,linear,0.5,0.005407,61.5,154.325,61.5,0.000373,63.0,+0.0,0,0
+TorchSynth,LFO-1 triangle mix,lfo1.tri,0–1,linear,0.5,0.005407,61.5,154.325,61.5,0.000373,64.0,+0.0,0,0
+TorchSynth,LFO-2 level env decay,lfo2_amp.decay,0–2 s,"power, p²",0.5 s,0.004411,63.5,94.4934,64.0,0.002706,60.0,-0.5,0,0
+TorchSynth,LFO-1 level env decay,lfo1_amp.decay,0–2 s,"power, p²",0.5 s,0.004411,63.5,94.4936,63.0,0.002706,59.0,+0.5,0,0
+TorchSynth,mod: LFO-1 → osc-2 pitch,mm.lfo1_vco2p,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: LFO-1 → osc-1 pitch,mm.lfo1_vco1p,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: env-2 → osc-2 pitch,mm.adsr2_vco2p,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: LFO-1 → noise amp,mm.lfo1_noisea,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: env-2 → osc-1 pitch,mm.adsr2_vco1p,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: env-1 → noise amp,mm.adsr1_noisea,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: env-1 → osc-2 pitch,mm.adsr1_vco2p,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: env-2 → noise amp,mm.adsr2_noisea,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: env-1 → osc-1 pitch,mm.adsr1_vco1p,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: LFO-2 → osc-2 pitch,mm.lfo2_vco2p,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: LFO-2 → noise amp,mm.lfo2_noisea,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+TorchSynth,mod: LFO-2 → osc-1 pitch,mm.lfo2_vco1p,0–1,"power, p²",0.25,0.000000,70.5,2.10891e-23,70.5,0.000000,70.5,+0.0,1,0
+Pyo,amp env release,amp.release,0–5 s,"linear, ≥ 2 ms",2.5 s,0.954362,1.0,1.24468e+06,2.0,0.932261,1.0,-1.0,0,0
+Pyo,filter type,flt.type,"LP, HP",2 steps (HP from 0.5),HP,0.600000,2.0,1.52871e+06,1.0,0.499087,2.0,+1.0,0,0
+Pyo,filter resonance,flt.resonance,0–0.9 (Q 0.5–18),linear,0.45 (Q 9),0.430700,3.0,292583,3.0,0.243798,3.0,+0.0,0,0
+Pyo,delay mix,del.mix,0–1,linear,0.5,0.286315,4.0,145461,4.0,0.097934,4.0,+0.0,0,0
+Pyo,delay time,del.time,0.01–1 s,linear,0.505 s,0.223144,5.0,0,39.0,0.000138,33.0,-34.0,1,0
+Pyo,distortion mix,dist.mix,0–1,linear,0.5,0.034567,6.0,52991.7,7.0,0.043031,6.0,-1.0,0,0
+Pyo,master volume,master.volume,0.1–1,linear,0.55,0.031134,7.0,75206.7,5.0,0.052209,5.0,+2.0,0,0
+Pyo,filter cutoff,flt.cutoff,200–8000 Hz,logarithmic,1265 Hz,0.025905,8.0,34284.5,8.0,0.029413,8.0,+0.0,0,0
+Pyo,amp env attack,amp.attack,0–2 s,"linear, ≥ 2 ms",1 s,0.025313,9.0,55155.8,6.0,0.035693,7.0,+3.0,0,0
+Pyo,mod env attack,mod.attack,0–2 s,"linear, ≥ 2 ms",1 s,0.019320,10.0,23817.9,10.0,0.018730,9.0,+0.0,0,0
+Pyo,mixer noise level,mix.noise,0–0.5,linear,0.25,0.016485,11.0,25500.1,9.0,0.016555,10.0,+2.0,0,0
+Pyo,filter env depth,flt.env_depth,0–4000 Hz,linear,2000 Hz,0.012781,12.0,20402.3,11.0,0.014298,11.0,+1.0,0,0
+Pyo,mod env depth,mod.depth,0–4000 Hz,linear,2000 Hz,0.012346,13.0,18996.1,12.0,0.013526,12.0,+1.0,0,0
+Pyo,osc-2 detune (coarse),osc2.detune_c,±12 st,linear,0 st,0.011282,14.0,4684.09,15.0,0.003435,15.0,-1.0,0,0
+Pyo,osc-1 detune (fine),osc1.detune_f,±1 st,linear,0 st,0.008736,15.0,4044.45,17.0,0.002996,17.0,-2.0,0,0
+Pyo,chorus mix,cho.mix,0–1,linear,0.5,0.007046,16.0,557.329,24.0,0.001260,19.0,-8.0,0,0
+Pyo,osc-2 waveform,osc2.wave,0–1,linear,0.5,0.005384,17.0,0,39.0,0.000782,27.0,-22.0,1,0
+Pyo,osc-1 detune (coarse),osc1.detune_c,±12 st,linear,0 st,0.004496,18.0,5687.99,14.0,0.003981,14.0,+4.0,0,0
+Pyo,reverb level,rev.level,0–0.7,linear,0.35,0.004464,19.0,137.569,25.0,0.000875,24.0,-6.0,0,0
+Pyo,osc-1 octave,osc1.octave,−2 to +2 oct,"5 steps (rounded at 0.125, 0.375, 0.625, 0.875)",0 oct,0.004399,20.0,680.589,23.0,0.001083,23.0,-3.0,0,0
+Pyo,osc-2 octave,osc2.octave,−2 to +2 oct,"5 steps (rounded at 0.125, 0.375, 0.625, 0.875)",0 oct,0.003710,21.0,786.059,22.0,0.001139,21.0,-1.0,0,0
+Pyo,master tune,master.tune,±12 st,linear,0 st,0.003400,22.0,12969,13.0,0.009048,13.0,+9.0,0,0
+Pyo,osc-1 waveform,osc1.wave,0–1,linear,0.5,0.003280,23.0,1135.58,20.0,0.001304,18.0,+3.0,0,0
+Pyo,osc-2 level,osc2.amplitude,0–0.8,linear,0.4,0.003253,24.0,34.64,26.0,0.000795,26.0,-2.0,0,0
+Pyo,LFO-2 flt depth,lfo2.flt_depth,0–2000 Hz,linear,1000 Hz,0.002961,25.0,0,39.0,0.000000,45.0,-14.0,1,0
+Pyo,filter key follow,flt.key_follow,0–1,linear,0.5,0.002391,26.0,0,39.0,0.000000,45.0,-13.0,1,0
+Pyo,distortion slope,dist.slope,0–1,linear,0.5,0.002205,27.0,3310.03,18.0,0.001201,20.0,+9.0,0,0
+Pyo,distortion drive,dist.drive,0–0.95,linear,0.475,0.000000,39.5,0,39.0,0.000346,32.0,+0.5,1,0
+Pyo,amp env sustain,amp.sustain,0–1,linear,0.5,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,distortion input gain,dist.input_gain,0.1–4 ×,linear,2.05 ×,0.000000,39.5,1492.02,19.0,0.000840,25.0,+20.5,0,0
+Pyo,chorus feedback,cho.feedback,0–0.8,linear,0.4,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,amp env decay,amp.decay,0–2 s,"linear, ≥ 2 ms",1 s,0.000000,39.5,0,39.0,0.000015,37.0,+0.5,1,0
+Pyo,mixer osc1,mix.osc1,0–1,linear,0.5,0.000000,39.5,0,39.0,0.000549,30.0,+0.5,1,0
+Pyo,LFO-2 onset delay,lfo2.delay,0–2 s,linear,1 s,0.000000,39.5,0,39.0,0.000713,29.0,+0.5,1,0
+Pyo,LFO-2 rate,lfo2.rate,0.1–20 Hz,linear,10.05 Hz,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,LFO-2 waveform,lfo2.wave,4 shapes,"4 steps (at 0.251, 0.501, 0.752)",saw down,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,LFO-1 onset delay,lfo1.delay,0–2 s,linear,1 s,0.000000,39.5,0,39.0,0.000051,36.0,+0.5,1,0
+Pyo,LFO-1 pitch depth,lfo1.pitch_depth,0–4 st,linear,2 st,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,LFO-1 rate,lfo1.rate,0.1–20 Hz,linear,10.05 Hz,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,LFO-1 waveform,lfo1.wave,4 shapes,"4 steps (at 0.251, 0.501, 0.752)",saw down,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,LFO-1 amp depth,lfo1.amp_depth,0–0.5,linear,0.25,0.000000,39.5,0,39.0,0.000009,38.0,+0.5,1,0
+Pyo,delay feedback,del.feedback,0–0.9,linear,0.45,0.000000,39.5,0,39.0,0.000064,34.0,+0.5,1,0
+Pyo,chorus depth,cho.depth,0–0.5,linear,0.25,0.000000,39.5,0,39.0,0.000422,31.0,+0.5,1,0
+Pyo,osc-1 level,osc1.amplitude,0–0.8,linear,0.4,0.000000,39.5,0,39.0,0.000726,28.0,+0.5,1,0
+Pyo,mixer osc2,mix.osc2,0–1,linear,0.5,0.000000,39.5,960.144,21.0,0.001111,22.0,+18.5,0,0
+Pyo,mod env sustain,mod.sustain,0–1,linear,0.5,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,mod env release,mod.release,0–5 s,"linear, ≥ 2 ms",2.5 s,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,mod env decay,mod.decay,0–2 s,"linear, ≥ 2 ms",1 s,0.000000,39.5,0,39.0,0.000056,35.0,+0.5,1,0
+Pyo,osc-2 detune (fine),osc2.detune_f,±1 st,linear,0 st,0.000000,39.5,4501.63,16.0,0.003137,16.0,+23.5,0,0
+Pyo,reverb damping,rev.damp,0–1,linear,0.5,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pyo,reverb room size,rev.size,0–1,linear,0.5,0.000000,39.5,0,39.0,0.000000,45.0,+0.5,1,0
+Pedalboard,filter mode,flt.mode,5 modes,"5 steps (at 0.2, 0.4, 0.6, 0.8)",HP12,1.000000,1.0,877757,1.0,0.851266,1.0,+0.0,0,0
+Pedalboard,filter cutoff,flt.cutoff,200–8000 Hz,logarithmic,1265 Hz,0.419510,2.0,38552.5,11.0,0.243657,3.0,-9.0,0,0
+Pedalboard,delay time,del.time,0.01–1 s,linear,0.505 s,0.370028,3.0,95440,2.0,0.202217,4.0,+1.0,0,0
+Pedalboard,delay mix,del.mix,0–1,linear,0.5,0.308643,4.0,82874.7,3.0,0.294708,2.0,+1.0,0,0
+Pedalboard,master tune,master.tune,±12 st,linear,0 st,0.306538,5.0,27076.4,16.0,0.082900,9.0,-11.0,0,0
+Pedalboard,chorus rate,cho.rate,0.1–10 Hz,linear,5.05 Hz,0.296497,6.0,77006.6,4.0,0.092246,8.0,+2.0,0,0
+Pedalboard,amp env release,amp.release,0–5 s,"linear, ≥ 1 ms",2.5 s,0.291243,7.0,33979.7,14.0,0.101844,6.0,-7.0,0,0
+Pedalboard,chorus depth,cho.depth,0–1,linear,0.5,0.266642,8.0,71939,5.0,0.075756,10.0,+3.0,0,0
+Pedalboard,chorus centre delay,cho.centre_delay,1–30 ms,linear,15.5 ms,0.248871,9.0,67999.2,6.0,0.063008,12.0,+3.0,0,0
+Pedalboard,amp env sustain,amp.sustain,0–1,linear,0.5,0.237981,10.0,48518.6,8.0,0.150113,5.0,+2.0,0,0
+Pedalboard,osc-1 detune (coarse),osc1.detune_c,±12 st,linear,0 st,0.237862,11.0,12060.6,20.0,0.040355,18.0,-9.0,0,0
+Pedalboard,osc-2 detune (coarse),osc2.detune_c,±12 st,linear,0 st,0.208895,12.0,10767,21.0,0.029612,22.0,-9.0,0,0
+Pedalboard,osc-1 detune (fine),osc1.detune_f,±1 st,linear,0 st,0.208075,13.0,10583.9,22.0,0.028334,23.0,-9.0,0,0
+Pedalboard,osc-2 detune (fine),osc2.detune_f,±1 st,linear,0 st,0.194733,14.0,10047.8,23.0,0.023972,25.0,-9.0,0,0
+Pedalboard,filter resonance,flt.resonance,0–0.9,linear,0.45,0.185788,15.0,17296.6,18.0,0.060618,13.0,-3.0,0,0
+Pedalboard,mixer noise level,mix.noise,0–0.5,linear,0.25,0.182139,16.0,53767,7.0,0.059550,14.0,+9.0,0,0
+Pedalboard,chorus mix,cho.mix,0–1,linear,0.5,0.172244,17.0,44461.7,10.0,0.047743,15.0,+7.0,0,0
+Pedalboard,delay tone filter,del.filter_hz,100–8000 Hz,linear,4050 Hz,0.165925,18.0,18982.4,17.0,0.041384,17.0,+1.0,0,0
+Pedalboard,mod env sustain,mod.sustain,0–1,linear,0.5,0.165901,19.0,5653.8,27.0,0.047063,16.0,-8.0,0,0
+Pedalboard,delay feedback,del.feedback,0–0.9,linear,0.45,0.164057,20.0,27316.6,15.0,0.068460,11.0,+5.0,0,0
+Pedalboard,osc-1 octave,osc1.octave,−2 to +2 oct,"5 steps (rounded at 0.125, 0.375, 0.625, 0.875)",0 oct,0.152487,21.0,6857.46,26.0,0.033151,21.0,-5.0,0,0
+Pedalboard,distortion drive,dist.drive_db,0–40 dB,linear,20 dB,0.144302,22.0,37965,12.0,0.036208,19.0,+10.0,0,0
+Pedalboard,osc-2 octave,osc2.octave,−2 to +2 oct,"5 steps (rounded at 0.125, 0.375, 0.625, 0.875)",0 oct,0.131013,23.0,5642.14,28.0,0.016361,30.0,-5.0,0,0
+Pedalboard,master phaser mix,master.phaser_mix,0–0.8,linear,0.4,0.124861,24.0,8781.62,25.0,0.026041,24.0,-1.0,0,0
+Pedalboard,distortion tone,dist.tone,500–8000 Hz,linear,4250 Hz,0.122586,25.0,9310.96,24.0,0.020628,29.0,+1.0,0,0
+Pedalboard,amp env curve,amp.alpha,0.1–6,linear,3.05,0.119239,26.0,37447.5,13.0,0.096419,7.0,+13.0,0,0
+Pedalboard,filter env depth,flt.env_depth,0–4000 Hz,linear,2000 Hz,0.110966,27.5,2872.7,37.5,0.023175,26.5,-10.0,0,0
+Pedalboard,mod env depth,mod.depth,0–4000 Hz,linear,2000 Hz,0.110966,27.5,2872.7,37.5,0.023175,26.5,-10.0,0,0
+Pedalboard,LFO-1 rate,lfo1.rate,0.1–20 Hz,linear,10.05 Hz,0.110482,29.0,5000.91,29.0,0.010374,36.0,+0.0,0,0
+Pedalboard,osc-2 waveform,osc2.wave,0–1,linear,0.5,0.110428,30.0,4692.58,32.0,0.014357,33.0,-2.0,0,0
+Pedalboard,osc-1 waveform,osc1.wave,0–1,linear,0.5,0.108781,31.0,4730.98,31.0,0.014792,32.0,+0.0,0,0
+Pedalboard,distortion mix,dist.mix,0–1,linear,0.5,0.097805,32.0,46677.8,9.0,0.034276,20.0,+23.0,0,0
+Pedalboard,mixer osc1,mix.osc1,0–1,linear,0.5,0.091772,33.5,4206.26,33.5,0.010172,37.5,+0.0,0,0
+Pedalboard,osc-1 level,osc1.amplitude,0–0.8,linear,0.4,0.091772,33.5,4206.26,33.5,0.010172,37.5,+0.0,0,0
+Pedalboard,reverb wet mix,rev.wet,0–0.7,linear,0.35,0.089507,35.0,12842.9,19.0,0.015897,31.0,+16.0,0,0
+Pedalboard,LFO-1 waveform,lfo1.wave,4 shapes,"4 steps (at 0.33, 0.66, 0.83)",saw,0.084495,36.0,4788.62,30.0,0.010886,35.0,+6.0,0,0
+Pedalboard,mod env release,mod.release,0–5 s,"linear, ≥ 1 ms",2.5 s,0.084475,37.0,2414.45,39.0,0.021427,28.0,-2.0,0,0
+Pedalboard,mixer osc2,mix.osc2,0–1,linear,0.5,0.080829,38.5,3916.14,35.5,0.007693,39.5,+3.0,0,0
+Pedalboard,osc-2 level,osc2.amplitude,0–0.8,linear,0.4,0.080829,38.5,3916.14,35.5,0.007693,39.5,+3.0,0,0
+Pedalboard,LFO-1 onset delay,lfo1.delay,0–2 s,linear,1 s,0.074518,40.0,1998.04,40.0,0.007457,41.0,+0.0,0,0
+Pedalboard,reverb room size,rev.room_size,0–1,linear,0.5,0.053830,41.0,1989.93,41.0,0.005371,42.0,+0.0,0,0
+Pedalboard,LFO-1 pitch depth,lfo1.pitch_depth,0–4 st,linear,2 st,0.042333,42.0,359.78,46.0,0.002734,43.0,-4.0,0,0
+Pedalboard,LFO-1 amp depth,lfo1.amp_depth,0–0.5,linear,0.25,0.038049,43.0,1426.01,44.0,0.002336,44.0,-1.0,0,0
+Pedalboard,master volume,master.volume,0.1–1,linear,0.55,0.022374,44.0,214.7,47.0,0.000878,46.0,-3.0,0,0
+Pedalboard,amp env attack,amp.attack,0–2 s,"linear, ≥ 1 ms",1 s,0.022240,45.0,1864.48,42.0,0.014330,34.0,+3.0,0,0
+Pedalboard,reverb width,rev.width,0–1,linear,0.5,0.022076,46.0,1025.74,45.0,0.001012,45.0,+1.0,0,0
+Pedalboard,reverb damping,rev.damp,0–1,linear,0.5,0.017842,47.0,1833.12,43.0,0.000719,47.0,+4.0,0,0
+Pedalboard,mod env attack,mod.attack,0–2 s,"linear, ≥ 1 ms",1 s,0.006991,48.0,52.6955,48.0,0.000342,49.0,+0.0,0,0
+Pedalboard,LFO-2 rate,lfo2.rate,0.1–20 Hz,linear,10.05 Hz,0.004556,49.0,44.291,49.0,0.000363,48.0,+0.0,0,0
+Pedalboard,LFO-2 onset delay,lfo2.delay,0–2 s,linear,1 s,0.001814,50.0,0.393538,50.0,0.000002,50.0,+0.0,0,0
+Pedalboard,LFO-2 waveform,lfo2.wave,4 shapes,"4 steps (at 0.33, 0.66, 0.83)",saw,0.001456,51.0,0.352313,51.0,0.000002,51.0,+0.0,0,0
+Pedalboard,filter LFO-2 depth,flt.lfo2_depth,0–2000 Hz,linear,1000 Hz,0.000834,52.0,0.211884,52.0,0.000001,52.0,+0.0,0,0
+Pedalboard,filter key follow,flt.key_follow,0–1,linear,0.5,0.000000,54.0,5.8256e-24,54.0,0.000000,54.0,+0.0,1,0
+Pedalboard,amp env decay,amp.decay,0–2 s,"linear, ≥ 1 ms",1 s,0.000000,54.0,5.8256e-24,54.0,0.000000,54.0,+0.0,1,0
+Pedalboard,mod env decay,mod.decay,0–2 s,"linear, ≥ 1 ms",1 s,0.000000,54.0,5.8256e-24,54.0,0.000000,54.0,+0.0,1,0
+Csound,filter type,flt.type,"LP, HP",2 steps (HP from 0.5),HP,1.000000,1.0,1.5372e+06,1.0,1.000000,1.0,+0.0,0,0
+Csound,master tune,master.tune,±12 st,linear,0 st,0.365785,2.0,27577,11.0,0.141669,5.0,-9.0,0,0
+Csound,filter cutoff,flt.cutoff,200–8000 Hz,logarithmic,1265 Hz,0.364993,3.0,30844.2,9.0,0.246023,2.0,-6.0,0,0
+Csound,osc-1 detune (coarse),osc1.detune_c,±12 st,linear,0 st,0.272687,4.0,18414.3,14.0,0.083553,6.0,-10.0,0,0
+Csound,delay mix,del.mix,0–1,linear,0.5,0.260644,5.0,82358.8,2.0,0.178103,4.0,+3.0,0,0
+Csound,delay time,del.time,0.01–1 s,linear,0.505 s,0.248885,6.0,58619.7,3.0,0.073915,8.0,+3.0,0,0
+Csound,LFO-1 rate,lfo1.rate,0.1–20 Hz,linear,10.05 Hz,0.245685,7.0,23371.3,12.0,0.049170,14.0,-5.0,0,0
+Csound,amp env attack,amp.attack,0–2 s,"linear, ≥ 1 ms",1 s,0.224139,8.0,48558.1,5.0,0.236351,3.0,+3.0,0,0
+Csound,osc-2 detune (coarse),osc2.detune_c,±12 st,linear,0 st,0.214380,9.0,12119.8,17.0,0.062693,10.0,-8.0,0,0
+Csound,osc-1 detune (fine),osc1.detune_f,±1 st,linear,0 st,0.209026,10.0,14505.2,15.0,0.045016,16.0,-5.0,0,0
+Csound,LFO-1 pitch depth,lfo1.pitch_depth,0–4 st,linear,2 st,0.205009,11.0,14229,16.0,0.045283,15.0,-5.0,0,0
+Csound,filter env depth,flt.env_depth,0–4000 Hz,linear,2000 Hz,0.191467,12.0,9094.26,21.0,0.071269,9.0,-9.0,0,0
+Csound,osc-1 octave,osc1.octave,−2 to +2 oct,"5 steps (rounded at 0.125, 0.375, 0.625, 0.875)",0 oct,0.187280,13.0,11360.2,19.0,0.055286,11.0,-6.0,0,0
+Csound,chorus mix,cho.mix,0–1,linear,0.5,0.180478,14.0,40556.8,6.0,0.037523,18.0,+8.0,0,0
+Csound,LFO-2 rate,lfo2.rate,0.1–20 Hz,linear,10.05 Hz,0.170430,15.0,6895.16,24.0,0.024401,22.0,-9.0,0,0
+Csound,mixer noise level,mix.noise,0–0.5,linear,0.25,0.165621,16.0,29825.1,10.0,0.054413,13.0,+6.0,0,0
+Csound,osc-2 detune (fine),osc2.detune_f,±1 st,linear,0 st,0.160494,17.0,9099.91,20.0,0.028471,20.0,-3.0,0,0
+Csound,osc-2 octave,osc2.octave,−2 to +2 oct,"5 steps (rounded at 0.125, 0.375, 0.625, 0.875)",0 oct,0.145384,18.0,6493.97,25.0,0.032779,19.0,-7.0,0,0
+Csound,reverb level,rev.level,0–0.7,linear,0.35,0.144222,19.0,36225.3,8.0,0.054958,12.0,+11.0,0,0
+Csound,chorus rate,cho.rate,0.1–10 Hz,linear,5.05 Hz,0.142620,20.0,52130.5,4.0,0.017614,26.0,+16.0,0,0
+Csound,mod env attack,mod.attack,0–2 s,"linear, ≥ 1 ms",1 s,0.117270,21.0,3773.83,32.0,0.022260,25.0,-11.0,0,0
+Csound,LFO-1 waveform,lfo1.wave,2 shapes,2 steps (Csound round(); triangle above 0.5),sine,0.111126,22.0,7395.91,23.0,0.022582,24.0,-1.0,0,0
+Csound,reverb time,rev.time,0.1–10 s,linear,5.05 s,0.107625,23.0,23124.8,13.0,0.039185,17.0,+10.0,0,0
+Csound,mod env sustain,mod.sustain,0–1,linear,0.5,0.106453,24.0,2887.08,37.0,0.025479,21.0,-13.0,0,0
+Csound,filter LFO-2 depth,flt.lfo2_depth,0–2000 Hz,linear,1000 Hz,0.105890,25.0,3888.44,30.0,0.022796,23.0,-5.0,0,0
+Csound,amp env sustain,amp.sustain,0–1,linear,0.5,0.095559,26.0,11500.5,18.0,0.074827,7.0,+8.0,0,0
+Csound,LFO-2 onset delay,lfo2.delay,0–2 s,linear,1 s,0.091655,27.0,3351.44,35.0,0.012218,33.0,-8.0,0,0
+Csound,mixer osc1,mix.osc1,0–1,linear,0.5,0.090804,28.5,4994.23,27.5,0.013881,29.5,+1.0,0,0
+Csound,osc-1 level,osc1.amplitude,0–1,linear,0.5,0.090804,28.5,4994.23,27.5,0.013881,29.5,+1.0,0,0
+Csound,distortion drive,dist.drive,0–0.95,linear,0.475,0.090021,30.0,3413.71,33.0,0.016845,27.0,-3.0,0,0
+Csound,distortion mix,dist.mix,0–1,linear,0.5,0.087868,31.0,3402.69,34.0,0.015187,28.0,-3.0,0,0
+Csound,chorus depth,cho.depth,0–0.08 ms,linear,0.04 ms,0.086744,32.0,38617.6,7.0,0.010102,36.0,+25.0,0,0
+Csound,osc-1 waveform,osc1.wave,0–1,linear,0.5,0.078869,33.0,4672.47,29.0,0.010609,35.0,+4.0,0,0
+Csound,distortion tone,dist.tone,500–8000 Hz,linear,4250 Hz,0.075633,34.0,1489.18,41.0,0.011267,34.0,-7.0,0,0
+Csound,osc-2 level,osc2.amplitude,0–1,linear,0.5,0.071769,35.5,2655.75,38.5,0.008999,37.5,-3.0,0,0
+Csound,mixer osc2,mix.osc2,0–1,linear,0.5,0.071769,35.5,2655.75,38.5,0.008999,37.5,-3.0,0,0
+Csound,delay feedback,del.feedback,0–0.9,linear,0.45,0.062932,37.0,7585.01,22.0,0.013249,31.0,+15.0,0,0
+Csound,mod env decay,mod.decay,0–2 s,"linear, ≥ 1 ms",1 s,0.062107,38.0,1209.61,42.0,0.006984,39.0,-4.0,0,0
+Csound,master LFO-3 rate,master.lfo3_rate,0.1–8 Hz,linear,4.05 Hz,0.060707,39.0,3131.83,36.0,0.004182,42.0,+3.0,0,0
+Csound,amp env decay,amp.decay,0–2 s,"linear, ≥ 1 ms",1 s,0.058926,40.0,3873.21,31.0,0.012415,32.0,+9.0,0,0
+Csound,LFO-1 amp depth,lfo1.amp_depth,0–0.5,linear,0.25,0.058265,41.0,5318.02,26.0,0.006021,40.0,+15.0,0,0
+Csound,osc-2 waveform,osc2.wave,0–1,linear,0.5,0.050453,42.0,2207.14,40.0,0.004526,41.0,+2.0,0,0
+Csound,LFO-2 waveform,lfo2.wave,2 shapes,2 steps (Csound round(); triangle above 0.5),sine,0.023052,43.0,265.737,43.0,0.001024,43.0,+0.0,0,0
+Csound,master volume,master.volume,0.1–1,linear,0.55,0.000001,44.0,5.6653e-07,44.0,0.000000,44.0,+0.0,0,0
+Csound,filter resonance,flt.resonance,0–0.89,"linear, capped at 0.89",0.45,0.000000,46.5,1.75995e-24,46.5,0.000000,46.5,+0.0,1,0
+Csound,filter key follow,flt.key_follow,0–1,linear,0.5,0.000000,46.5,1.75995e-24,46.5,0.000000,46.5,+0.0,1,0
+Csound,amp env release,amp.release,0–5 s,"linear, ≥ 1 ms",2.5 s,0.000000,46.5,1.75995e-24,46.5,0.000000,46.5,+0.0,1,0
+Csound,mod env release,mod.release,0–5 s,"linear, ≥ 1 ms",2.5 s,0.000000,46.5,1.75995e-24,46.5,0.000000,46.5,+0.0,1,0
+FluidSynth,coarse tune (SF2),gen.coarse_tune,preset ± 120 st,offset (p − 0.5) × 240 st,preset value,0.922739,1.0,1.07959e+06,1.0,0.992126,1.0,+0.0,0,1
+FluidSynth,mod-env to pitch (SF2),gen.mod_env_pit,preset ± 12 000 cents (10 oct),offset (p − 0.5) × 24 000 cents,preset value,0.904874,2.0,1.07395e+06,2.0,0.980453,2.0,+0.0,0,1
+FluidSynth,attenuation (SF2),gen.attenuation,preset ± 48 dB,offset (p − 0.5) × 96 dB,preset value,0.755124,3.0,791758,4.0,0.698185,4.0,-1.0,0,1
+FluidSynth,mod-LFO to volume (SF2),gen.mod_lfo_vol,preset ± 96 dB,offset (p − 0.5) × 192 dB,preset value,0.704259,4.0,690994,6.0,0.563545,5.0,-2.0,0,0
+FluidSynth,mod-env to filter (SF2),gen.mod_env_flt,preset ± 12 000 cents (10 oct),offset (p − 0.5) × 24 000 cents,preset value,0.541219,5.0,995910,3.0,0.719697,3.0,+2.0,0,1
+FluidSynth,expression (CC),cc.expression,0–127,128 steps (⌊127 p⌋),63,0.436195,6.0,726955,5.0,0.514348,6.0,+1.0,0,1
+FluidSynth,mod-LFO to pitch (SF2),gen.mod_lfo_pit,preset ± 12 000 cents (10 oct),offset (p − 0.5) × 24 000 cents,preset value,0.389309,7.0,481676,9.0,0.307638,9.0,-2.0,0,0
+FluidSynth,vib-LFO to pitch (SF2),gen.vib_lfo_pit,preset ± 12 000 cents (10 oct),offset (p − 0.5) × 24 000 cents,preset value,0.389293,8.0,481682,8.0,0.307656,8.0,+0.0,0,0
+FluidSynth,sample start (SF2),gen.sample_start,preset ± 16 383.5 samples,offset (p − 0.5) × 32 767 samples,preset value,0.248062,9.0,577306,7.0,0.326491,7.0,+2.0,0,1
+FluidSynth,filter Q (SF2),gen.filter_q,preset ± 48 dB,offset (p − 0.5) × 96 dB,preset value,0.190352,10.0,326373,10.0,0.192348,10.0,+0.0,0,0
+FluidSynth,pitch bend,note.pitch_bend,±2 st,"linear, 16 384 steps",0 st,0.175412,11.0,65135.9,11.0,0.051948,13.0,+0.0,0,0
+FluidSynth,filter cutoff (SF2),gen.filter_fc,preset ± 6000 cents (5 oct),offset (p − 0.5) × 12 000 cents,preset value,0.165400,12.0,56863.5,12.0,0.042521,14.0,+0.0,0,0
+FluidSynth,vol-env release (SF2),gen.vol_release,preset ± 10 000 timecents (time ×/÷ 323),offset (p − 0.5) × 20 000 timecents,preset value,0.149591,13.0,34997.8,20.0,0.062159,11.0,-7.0,0,0
+FluidSynth,mod-LFO to filter (SF2),gen.mod_lfo_flt,preset ± 12 000 cents (10 oct),offset (p − 0.5) × 24 000 cents,preset value,0.140641,14.0,46316.3,16.0,0.057808,12.0,-2.0,0,0
+FluidSynth,fine tune (SF2),gen.fine_tune,preset ± 99 cents,offset (p − 0.5) × 198 cents,preset value,0.140140,15.0,56316.2,13.0,0.036439,16.0,+2.0,0,0
+FluidSynth,pan (CC),cc.pan,0–127,128 steps (⌊127 p⌋),63,0.119457,16.0,48823.2,14.0,0.026792,18.0,+2.0,0,0
+FluidSynth,reverb send (SF2),gen.reverb_send,preset ± 50 %,offset (p − 0.5) × 100 %,preset value,0.116060,17.0,36942.7,19.0,0.023952,19.0,-2.0,0,0
+FluidSynth,mod-env decay (SF2),gen.mod_decay,preset ± 10 000 timecents (time ×/÷ 323),offset (p − 0.5) × 20 000 timecents,preset value,0.114796,18.0,29686.8,22.0,0.037490,15.0,-4.0,0,0
+FluidSynth,vib-LFO rate (SF2),gen.vib_lfo_freq,preset ± 10 250 cents (8.54 oct),offset (p − 0.5) × 20 500 cents,preset value,0.110678,19.0,38125.2,17.0,0.015460,20.0,+2.0,0,0
+FluidSynth,stereo balance (CC),cc.balance,0–127,128 steps (⌊127 p⌋),63,0.099694,20.0,46358.7,15.0,0.029298,17.0,+5.0,0,0
+FluidSynth,modulation wheel (CC),cc.modulation,0–127,128 steps (⌊127 p⌋),63,0.096990,21.0,37811.4,18.0,0.014590,21.0,+3.0,0,0
+FluidSynth,reverb send (CC),cc.reverb,0–127,128 steps (⌊127 p⌋),63,0.081481,22.0,30057.6,21.0,0.010365,22.0,+1.0,0,0
+FluidSynth,chorus send (SF2),gen.chorus_send,preset ± 50 %,offset (p − 0.5) × 100 %,preset value,0.079243,23.0,26986.2,23.0,0.010088,23.0,+0.0,0,0
+FluidSynth,chorus send (CC),cc.chorus,0–127,128 steps (⌊127 p⌋),63,0.059979,24.0,21607.2,25.0,0.005997,27.0,-1.0,0,0
+FluidSynth,mod-env hold (SF2),gen.mod_hold,preset ± 8500 timecents (time ×/÷ 136),offset (p − 0.5) × 17 000 timecents,preset value,0.052009,25.0,16233.5,27.0,0.004386,28.0,-2.0,0,0
+FluidSynth,vol-env hold (SF2),gen.vol_hold,preset ± 8500 timecents (time ×/÷ 136),offset (p − 0.5) × 17 000 timecents,preset value,0.045348,26.0,19078.2,26.0,0.007165,25.0,+0.0,0,0
+FluidSynth,vib-LFO delay (SF2),gen.vib_lfo_dly,preset ± 8500 timecents (time ×/÷ 136),offset (p − 0.5) × 17 000 timecents,preset value,0.038514,27.0,24423,24.0,0.008921,24.0,+3.0,0,0
+FluidSynth,mod-env release (SF2),gen.mod_release,preset ± 10 000 timecents (time ×/÷ 323),offset (p − 0.5) × 20 000 timecents,preset value,0.036303,28.0,7872.26,30.0,0.003369,29.0,-2.0,0,0
+FluidSynth,vol-env attack (SF2),gen.vol_attack,preset ± 10 000 timecents (time ×/÷ 323),offset (p − 0.5) × 20 000 timecents,preset value,0.023990,29.0,11251.4,28.0,0.006959,26.0,+1.0,0,0
+FluidSynth,mod-env attack (SF2),gen.mod_attack,preset ± 10 000 timecents (time ×/÷ 323),offset (p − 0.5) × 20 000 timecents,preset value,0.020112,30.0,10114.8,29.0,0.002963,30.0,+1.0,0,0
+FluidSynth,vibrato delay (CC),cc.vib_delay,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,tremolo (CC),cc.tremolo,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,mod-LFO rate (SF2),gen.mod_lfo_freq,preset ± 10 250 cents (8.54 oct),offset (p − 0.5) × 20 500 cents,preset value,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,mod-LFO delay (SF2),gen.mod_lfo_dly,preset ± 8500 timecents (time ×/÷ 136),offset (p − 0.5) × 17 000 timecents,preset value,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,vibrato depth (CC),cc.vib_depth,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,vibrato rate (CC),cc.vib_rate,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,release time (CC),cc.release_time,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,resonance (CC),cc.resonance,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,brightness (CC),cc.brightness,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,breath (CC),cc.breath,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,detune (CC),cc.detune,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,attack time (CC),cc.attack_time,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,portamento (CC),cc.portamento,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,phaser (CC),cc.phaser,0–127,128 steps (⌊127 p⌋),63,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,scale tuning (SF2),gen.scale_tuning,preset ± 600 cents per key,offset (p − 0.5) × 1200 cents per key,preset value,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,mod-env sustain (SF2),gen.mod_sustain,preset ± 50 %,offset (p − 0.5) × 100 %,preset value,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,vol-env decay (SF2),gen.vol_decay,preset ± 10 000 timecents (time ×/÷ 323),offset (p − 0.5) × 20 000 timecents,preset value,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0
+FluidSynth,vol-env sustain (SF2),gen.vol_sustain,preset ± 72 dB,offset (p − 0.5) × 144 dB,preset value,0.000000,39.5,1.25099e-23,39.5,0.000000,39.5,+0.0,1,0

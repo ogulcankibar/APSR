@@ -1,0 +1,65 @@
+﻿======================================================================
+  RUN LOG  20261202_085314_15_promote_fluidsynth_offline_apply_pid48364.log
+  started  : 2026-12-02T08:53:14
+  script   : 15_promote_fluidsynth_offline  (tag: apply)
+  argv     : 15_promote_fluidsynth_offline.py --apply
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_085314_15_promote_fluidsynth_offline_apply_pid48364.log
+  Archive : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\_archive\fluidsynth_driver_on_20261202
+  Plan    : 35 move, 106 copy, 9 rename, 4 replace
+    move    Code\results_v2\fluidsynth\ablation_compare_sobol_K128_offline.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\ablation_compare_sobol_K128_offline.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sobol_K128_win010_100.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\ablation_compare_sobol_K128_win010_100.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sweep_fp3.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\ablation_compare_sweep_fp3.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sweep_offline.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\ablation_compare_sweep_offline.csv
+    move    Code\results_v2\fluidsynth\audio_cache_K128  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\audio_cache_K128
+    move    Code\results_v2\fluidsynth\audio_cache_K128_offline  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\audio_cache_K128_offline
+    move    Code\results_v2\fluidsynth\audio_cache_sweep  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\audio_cache_sweep
+    move    Code\results_v2\fluidsynth\gain_like_flags.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\gain_like_flags.csv
+    move    Code\results_v2\fluidsynth\perturbation_checkpoint.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\perturbation_checkpoint.csv
+    move    Code\results_v2\fluidsynth\perturbation_checkpoint_fp3.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\perturbation_checkpoint_fp3.csv
+    move    Code\results_v2\fluidsynth\perturbation_checkpoint_offline.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\perturbation_checkpoint_offline.csv
+    move    Code\results_v2\fluidsynth\perturbation_sensitivity.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\perturbation_sensitivity.csv
+    move    Code\results_v2\fluidsynth\perturbation_sensitivity_fp3.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\perturbation_sensitivity_fp3.csv
+    move    Code\results_v2\fluidsynth\perturbation_sensitivity_offline.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\perturbation_sensitivity_offline.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K128.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_checkpoint_K128.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K128_fp3.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_checkpoint_K128_fp3.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K128_offline.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_checkpoint_K128_offline.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K32.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_checkpoint_K32.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K32_offline.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_checkpoint_K32_offline.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K64.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_checkpoint_K64.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K128.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_K128.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K128_cachefull.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_K128_cachefull.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K128_fp3.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_K128_fp3.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K128_offline.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_K128_offline.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K128_win010_100.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_K128_win010_100.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K32.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_K32.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K32_offline.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_K32_offline.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K64.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\sobol_variance_K64.csv
+    move    Code\results_v2\fluidsynth\timbre_only_ranking.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\timbre_only_ranking.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_fp3_K128_fp3.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\validation_pairs_fp3_K128_fp3.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_K128.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\validation_pairs_K128.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_K128_win010_100.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\validation_pairs_K128_win010_100.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_K32.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\validation_pairs_K32.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_K64.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\validation_pairs_K64.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_offline_K128_offline.csv  ->  Code\results_v2\_archive\fluidsynth_driver_on_20261202\fluidsynth\validation_pairs_offline_K128_offline.csv
+    rename  Code\results_v2\fluidsynth\perturbation_sensitivity_offline_gen.csv  ->  Code\results_v2\fluidsynth\perturbation_sensitivity.csv
+    rename  Code\results_v2\fluidsynth\perturbation_checkpoint_offline_gen.csv  ->  Code\results_v2\fluidsynth\perturbation_checkpoint.csv
+    rename  Code\results_v2\fluidsynth\sobol_variance_K128_offline_gen.csv  ->  Code\results_v2\fluidsynth\sobol_variance_K128.csv
+    rename  Code\results_v2\fluidsynth\sobol_variance_checkpoint_K128_offline_gen.csv  ->  Code\results_v2\fluidsynth\sobol_variance_checkpoint_K128.csv
+    rename  Code\results_v2\fluidsynth\audio_cache_K128_offline_gen  ->  Code\results_v2\fluidsynth\audio_cache_K128
+    rename  Code\results_v2\fluidsynth\sobol_variance_K32_offline_gen.csv  ->  Code\results_v2\fluidsynth\sobol_variance_K32.csv
+    rename  Code\results_v2\fluidsynth\sobol_variance_checkpoint_K32_offline_gen.csv  ->  Code\results_v2\fluidsynth\sobol_variance_checkpoint_K32.csv
+    rename  Code\results_v2\fluidsynth\sobol_variance_K64_offline_gen.csv  ->  Code\results_v2\fluidsynth\sobol_variance_K64.csv
+    rename  Code\results_v2\fluidsynth\sobol_variance_checkpoint_K64_offline_gen.csv  ->  Code\results_v2\fluidsynth\sobol_variance_checkpoint_K64.csv
+    replace figures\fluidsynth_perturbation_top15_offline_gen.png  ->  figures\fluidsynth_perturbation_top15.png
+    replace figures\fluidsynth_sobol_variance_top15_K128_offline_gen.png  ->  figures\fluidsynth_sobol_variance_top15_K128.png
+    replace figures\fluidsynth_sobol_variance_top15_K32_offline_gen.png  ->  figures\fluidsynth_sobol_variance_top15_K32.png
+    replace figures\fluidsynth_sobol_variance_top15_K64_offline_gen.png  ->  figures\fluidsynth_sobol_variance_top15_K64.png
+    copy    106 summary and figure files into the archive
+
+  Done: 154 actions. Manifest -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\_archive\fluidsynth_driver_on_20261202\MANIFEST.csv
+  The FluidSynth wrapper defaults are already the repaired configuration (no audio driver, generators applied). Next: re-run the downstream scripts.
+
+  RUN END  2026-12-02T08:53:16  (duration 0m02s)

@@ -1,0 +1,37 @@
+﻿======================================================================
+  RUN LOG  20260720_190534_04_sweep_spectrograms_fluidsynth_s_pid18460.log
+  started  : 2026-07-20T19:05:34
+  script   : 04_sweep_spectrograms  (tag: fluidsynth_s)
+  argv     : 04_sweep_spectrograms.py --synth fluidsynth
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260720_190534_04_sweep_spectrograms_fluidsynth_s_pid18460.log
+============================================================
+  Sweep Spectrogram Grids
+  Rank-1 by    : S_i
+  Sweep values : [0.0, 0.25, 0.5, 0.75, 1.0]
+  Synthesizers : ['fluidsynth']
+============================================================
+
+============================================================
+  FluidSynth  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): gen.mod_sustain   S_i=1
+  Initialising FluidSynth ...
+  FluidSynth(n_parameters=50, sr=48000, midi_note=69, duration=1.00s)
+  Rendering 5 audio clips (param_idx=30) ...
+    p=0.00  RMS=0.04678
+    p=0.25  RMS=0.04678
+    p=0.50  RMS=0.04678
+    p=0.75  RMS=0.04678
+    p=1.00  RMS=0.04678
+  Saved: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_sweep_spectrograms.png
+
+============================================================
+  Done.
+============================================================
+
+
+  RUN END  2026-07-20T19:05:35  (duration 0m00s)

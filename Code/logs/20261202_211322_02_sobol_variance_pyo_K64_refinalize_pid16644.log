@@ -1,0 +1,22 @@
+﻿======================================================================
+  RUN LOG  20261202_211322_02_sobol_variance_pyo_K64_refinalize_pid16644.log
+  started  : 2026-12-02T21:13:22
+  script   : 02_sobol_variance  (tag: pyo_K64_refinalize)
+  argv     : 02_sobol_variance.py --refinalize --synth pyo --n-sobol 64
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_211322_02_sobol_variance_pyo_K64_refinalize_pid16644.log
+
+  Excluded (not analysed, see conditioning.py): amp.alpha, cho.rate, del.filter, flt.lfo2_depth, rev.pre_delay
+  Refinalized 51 parameters (no rendering). Top-5 by V:
+    1. flt.type                     V=1.6444e+06
+    2. amp.release                  V=1.3755e+06
+    3. flt.resonance                V=4.0295e+05
+    4. del.mix                      V=2.4639e+05
+    5. master.volume                V=1.8469e+05
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\sobol_variance_K64.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pyo_sobol_variance_top15_K64.png
+
+  RUN END  2026-12-02T21:13:23  (duration 0m00s)

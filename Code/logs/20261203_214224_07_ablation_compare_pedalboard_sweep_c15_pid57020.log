@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_214224_07_ablation_compare_pedalboard_sweep_c15_pid57020.log
+  started  : 2026-12-03T21:42:24
+  script   : 07_ablation_compare  (tag: pedalboard_sweep_c15)
+  argv     : 07_ablation_compare.py --synth pedalboard --kind sweep --suffix _c15
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_214224_07_ablation_compare_pedalboard_sweep_c15_pid57020.log
+
+========================================================================
+  Pedalboard — sweep ablation '_c15' vs base 'canonical'  (n = 55)
+========================================================================
+  Spearman rho = +0.9709    Kendall tau = +0.8905
+
+   #  base top-5                         ablation top-5                    
+   1  filter mode                     1  filter mode                     1
+   2  filter cutoff              0.4195  filter cutoff              0.4085
+   3  delay time                   0.37  chorus rate                0.2936
+   4  delay mix                  0.3086  delay mix                  0.2913
+   5  master tune                0.3065  delay time                 0.2891
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  amp env sustain                  10.0    26.0   -16.0        0.23798        0.11399
+  delay feedback                   20.0    33.0   -13.0        0.16406        0.07642
+  LFO-1 rate                       29.0    39.0   -10.0        0.11048       0.050742
+  mod env release                  37.0    30.0    +7.0       0.084475       0.095384
+  amp env curve                    26.0    21.0    +5.0        0.11924        0.12979
+  chorus mix                       17.0    12.0    +5.0        0.17224        0.17248
+  mod env sustain                  19.0    14.0    +5.0         0.1659        0.16884
+  LFO-1 amp depth                  43.0    47.0    -4.0       0.038049       0.012872
+  LFO-1 waveform                   36.0    40.0    -4.0       0.084495       0.039328
+  distortion drive                 22.0    19.0    +3.0         0.1443        0.15057
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\ablation_compare_sweep_c15.csv
+
+  RUN END  2026-12-03T21:42:24  (duration 0m00s)

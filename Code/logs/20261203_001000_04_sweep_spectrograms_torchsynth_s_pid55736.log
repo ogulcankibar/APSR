@@ -1,0 +1,39 @@
+﻿======================================================================
+  RUN LOG  20261203_001000_04_sweep_spectrograms_torchsynth_s_pid55736.log
+  started  : 2026-12-03T00:10:00
+  script   : 04_sweep_spectrograms  (tag: torchsynth_s)
+  argv     : 04_sweep_spectrograms.py --synth torchsynth --device cuda
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_001000_04_sweep_spectrograms_torchsynth_s_pid55736.log
+============================================================
+  Sweep Spectrogram Grids
+  Audio source : rendered now
+  Rank-1 by    : S_i
+  Sweep values : [0.0, 0.25, 0.5, 0.75, 1.0]
+  Synthesizers : ['torchsynth']
+============================================================
+
+============================================================
+  TorchSynth  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): vco2.tuning   S_i=0.8764
+  Initialising TorchSynth ...
+  TorchSynth(n_parameters=76, sr=48000, midi_note=69, duration=1.00s)
+  Rendering 5 audio clips (param_idx=72) ...
+    p=0.00  RMS=0.06496
+    p=0.25  RMS=0.06229
+    p=0.50  RMS=0.06053
+    p=0.75  RMS=0.05797
+    p=1.00  RMS=0.05203
+  [figure audit] torchsynth_sweep_spectrograms.png: 170.0 x 44.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\torchsynth_sweep_spectrograms.png
+
+============================================================
+  Done.
+============================================================
+
+
+  RUN END  2026-12-03T00:10:05  (duration 0m04s)

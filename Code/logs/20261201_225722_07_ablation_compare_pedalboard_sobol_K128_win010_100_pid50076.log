@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261201_225722_07_ablation_compare_pedalboard_sobol_K128_win010_100_pid50076.log
+  started  : 2026-12-01T22:57:22
+  script   : 07_ablation_compare  (tag: pedalboard_sobol_K128_win010_100)
+  argv     : 07_ablation_compare.py --synth pedalboard --kind sobol --suffix _K128_win010_100 --base _K128_cachefull
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261201_225722_07_ablation_compare_pedalboard_sobol_K128_win010_100_pid50076.log
+
+========================================================================
+  Pedalboard — sobol ablation '_K128_win010_100' vs base '_K128_cachefull'  (n = 56)
+========================================================================
+  Spearman rho = +0.9270    Kendall tau = +0.8563
+
+   #  base top-5                         ablation top-5                    
+   1  filter mode              8.113e+05  filter mode              2.539e+05
+   2  delay time               9.539e+04  delay mix                3.327e+04
+   3  delay mix                8.278e+04  chorus rate              2.274e+04
+   4  chorus rate              7.693e+04  chorus depth             2.112e+04
+   5  chorus depth             7.187e+04  chorus centre delay      1.995e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  delay feedback                   15.0    45.0   -30.0          27362         10.438
+  LFO-1 waveform                   30.0    50.0   -20.0         4843.3         7.4791
+  LFO-1 rate                       29.0    47.0   -18.0           5074         9.2141
+  amp env attack                   43.0    34.0    +9.0         1896.3         1040.7
+  amp env sustain                   8.0    15.0    -7.0          48585         4716.9
+  LFO-1 pitch depth                46.0    52.0    -6.0         450.01         3.5394
+  amp env release                  14.0    20.0    -6.0          34035         3335.1
+  LFO-1 amp depth                  44.0    49.0    -5.0         1511.2         8.9693
+  LFO-2 rate                       48.0    43.0    +5.0          139.8         23.134
+  master volume                    47.0    42.0    +5.0         308.94         138.84
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\ablation_compare_sobol_K128_win010_100.csv
+
+  RUN END  2026-12-01T22:57:22  (duration 0m00s)

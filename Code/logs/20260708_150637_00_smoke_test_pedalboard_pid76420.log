@@ -1,0 +1,32 @@
+﻿======================================================================
+  RUN LOG  20260708_150637_00_smoke_test_pedalboard_pid76420.log
+  started  : 2026-07-08T15:06:37
+  script   : 00_smoke_test  (tag: pedalboard)
+  argv     : 00_smoke_test.py --synth pedalboard
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260708_150637_00_smoke_test_pedalboard_pid76420.log
+  Trigger : note 69, velocity 64, clip 3.0s @ 48000 Hz | EBU R128 (-23 LUFS)
+
+==================================================================
+  Pedalboard
+==================================================================
+  create        : ok (0.0s)
+  parameters    : 56 analysed / 56 total
+  render/clip   : 0.05s
+  deterministic : True
+  mini sweep    : ok — 'osc1.wave' rawSTFT dev at 0.0/1.0 = 119.2 / 111.9
+  mini variance : ok — V(log_stft) over 3 clips = 1.152e+04
+  projected     : Test 1 ≈ 5m   Test 2 ≈ 3m   (56×101 / 56×64 renders)
+
+==================================================================
+  SUMMARY
+==================================================================
+  synth        status params  s/clip  determ.  ~Test1  ~Test2
+  pedalboard   PASS       56    0.05      yes      5m      3m
+
+  ALL CLEAR — safe to start the real runs.
+
+  RUN END  2026-07-08T15:06:39  (duration 0m01s)

@@ -1,0 +1,145 @@
+﻿======================================================================
+  RUN LOG  20261202_101848_03_correlation_validation_all_n45_K32_n45_pid57052.log
+  started  : 2026-12-02T10:18:48
+  script   : 03_correlation_validation  (tag: all_n45_K32_n45)
+  argv     : 03_correlation_validation.py --s-suffix _n45 --v-suffix _K32_n45
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_101848_03_correlation_validation_all_n45_K32_n45_pid57052.log
+  S source: perturbation_sensitivity_n45.csv
+  V source: sobol_variance_K32_n45.csv
+
+  [figure audit] torchsynth_rank_agreement_n45_K32_n45.png: 82.0 x 100.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\torchsynth_rank_agreement_n45_K32_n45.png
+
+==================================================================
+  TorchSynth  (n = 76 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.9838   p = 4.986e-57
+  Spearman rho(S, V_agg)      = +0.9328   p = 1.568e-34   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  adsr1.release                1.0000    1.5   1.5   +0.0
+    1  adsr2.release                1.0000    1.5   1.5   +0.0
+    3  lfo1_amp.release             0.7822    3.5   3.5   +0.0
+    3  lfo2_amp.release             0.7822    3.5   3.5   +0.0
+    5  vco2.mod_depth               0.5004    5.0   5.0   +0.0
+    6  vco2.tuning                  0.3757    6.0   6.0   +0.0
+    7  vco2.initial_phase           0.2087    7.0   9.0   -2.0
+    8  mixer.vco2                   0.1955    8.0   7.0   +1.0
+    9  vco1.initial_phase           0.1825    9.0  13.0   -4.0
+   10  vco1.mod_depth               0.1703   10.0  21.0  -11.0
+
+  Strongest disagreements (|rank gap|):
+    vco1.tuning                S_rk=11  V_rk=26  (S high / V low)
+    vco1.mod_depth             S_rk=10  V_rk=21  (S high / V low)
+    adsr1.attack               S_rk=22  V_rk=12  (V high / S low)
+    adsr2.attack               S_rk=22  V_rk=12  (V high / S low)
+    vco2.shape                 S_rk=20  V_rk=10  (V high / S low)
+  Pairs CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\validation_pairs_n45_K32_n45.csv
+  Figure    -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\torchsynth_rank_agreement_n45_K32_n45.png
+  [Pyo] SKIPPED — missing: perturbation_sensitivity_n45.csv, sobol_variance_K32_n45.csv
+  [figure audit] pedalboard_rank_agreement_n45_K32_n45.png: 82.0 x 100.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_rank_agreement_n45_K32_n45.png
+
+==================================================================
+  Pedalboard  (n = 56 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.9266   p = 1.359e-24
+  Spearman rho(S, V_agg)      = +0.9476   p = 2.010e-28   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  flt.mode                     1.0000    1.0   1.0   +0.0
+    2  flt.cutoff                   0.3866    2.0  13.0  -11.0
+    3  del.time                     0.3160    3.0   2.0   +1.0
+    4  cho.rate                     0.2751    4.0   4.0   +0.0
+    5  cho.depth                    0.2543    5.0   5.0   +0.0
+    6  cho.centre_delay             0.2502    6.0   6.0   +0.0
+    7  amp.release                  0.2491    7.0  14.0   -7.0
+    8  del.mix                      0.2484    8.0   3.0   +5.0
+    9  master.tune                  0.1933    9.0  17.0   -8.0
+   10  amp.sustain                  0.1920   10.0   7.0   +3.0
+
+  Strongest disagreements (|rank gap|):
+    dist.mix                   S_rk=30  V_rk=9  (V high / S low)
+    amp.alpha                  S_rk=26  V_rk=8  (V high / S low)
+    dist.drive_db              S_rk=22  V_rk=11  (V high / S low)
+    amp.attack                 S_rk=45  V_rk=34  (V high / S low)
+    flt.cutoff                 S_rk=2  V_rk=13  (S high / V low)
+  Pairs CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\validation_pairs_n45_K32_n45.csv
+  Figure    -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_rank_agreement_n45_K32_n45.png
+  [figure audit] csound_rank_agreement_n45_K32_n45.png: 82.0 x 100.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\csound_rank_agreement_n45_K32_n45.png
+
+==================================================================
+  Csound  (n = 52 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.8755   p = 2.061e-17
+  Spearman rho(S, V_agg)      = +0.9480   p = 1.617e-26   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  flt.type                     1.0000    1.0   1.0   +0.0
+    2  flt.cutoff                   0.3898    2.0   9.0   -7.0
+    3  del.mix                      0.2564    3.0   2.0   +1.0
+    4  del.time                     0.2404    4.0   3.0   +1.0
+    5  master.tune                  0.2348    5.0  13.0   -8.0
+    6  amp.attack                   0.2232    6.0   5.0   +1.0
+    7  lfo1.rate                    0.2187    7.0  12.0   -5.0
+    8  flt.env_depth                0.2015    8.0  15.0   -7.0
+    9  osc1.detune_c                0.1983    9.0  16.0   -7.0
+   10  lfo1.pitch_depth             0.1895   10.0  17.0   -7.0
+
+  Strongest disagreements (|rank gap|):
+    cho.depth                  S_rk=32  V_rk=7  (V high / S low)
+    del.feedback               S_rk=39  V_rk=19  (V high / S low)
+    lfo1.amp_depth             S_rk=42  V_rk=24  (V high / S low)
+    cho.rate                   S_rk=18  V_rk=4  (V high / S low)
+    rev.time                   S_rk=24  V_rk=11  (V high / S low)
+  Pairs CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\validation_pairs_n45_K32_n45.csv
+  Figure    -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\csound_rank_agreement_n45_K32_n45.png
+  [figure audit] fluidsynth_rank_agreement_n45_K32_n45.png: 82.0 x 100.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_rank_agreement_n45_K32_n45.png
+
+==================================================================
+  FluidSynth  (n = 48 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.9882   p = 3.997e-39
+  Spearman rho(S, V_agg)      = +0.9926   p = 8.461e-44   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  gen.mod_env_pit              0.8978    1.0   2.0   -1.0
+    2  gen.coarse_tune              0.8950    2.0   1.0   +1.0
+    3  gen.attenuation              0.7712    3.0   4.0   -1.0
+    4  gen.mod_lfo_vol              0.6586    4.0   6.0   -2.0
+    5  gen.mod_env_flt              0.5202    5.0   3.0   +2.0
+    6  cc.expression                0.4493    6.0   5.0   +1.0
+    7  gen.mod_lfo_pit              0.2741    7.0  10.0   -3.0
+    8  gen.vib_lfo_pit              0.2741    8.0   9.0   -1.0
+    9  gen.vol_release              0.2340    9.0  16.0   -7.0
+   10  gen.filter_q                 0.2275   10.0   7.0   +3.0
+
+  Strongest disagreements (|rank gap|):
+    gen.vol_release            S_rk=9  V_rk=16  (S high / V low)
+    gen.vib_lfo_dly            S_rk=29  V_rk=23  (V high / S low)
+    cc.balance                 S_rk=17  V_rk=13  (V high / S low)
+    cc.pan                     S_rk=16  V_rk=12  (V high / S low)
+    note.pitch_bend            S_rk=23  V_rk=19  (V high / S low)
+  Pairs CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\validation_pairs_n45_K32_n45.csv
+  Figure    -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_rank_agreement_n45_K32_n45.png
+
+==================================================================
+  Cross-backend validation summary  (headline | five-map aggregate)
+==================================================================
+  TorchSynth   rho = +0.9838  rho_agg = +0.9328  (p = 4.99e-57, n = 76)  [STRONG]
+  Pedalboard   rho = +0.9266  rho_agg = +0.9476  (p = 1.36e-24, n = 56)  [STRONG]
+  Csound       rho = +0.8755  rho_agg = +0.9480  (p = 2.06e-17, n = 52)  [STRONG]
+  FluidSynth   rho = +0.9882  rho_agg = +0.9926  (p = 4.00e-39, n = 48)  [STRONG]
+
+  Summary -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\validation_summary_n45_K32_n45.csv
+
+  RUN END  2026-12-02T10:18:49  (duration 0m01s)

@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20261202_090204_11_top15_tables_top15_pid14616.log
+  started  : 2026-12-02T09:02:04
+  script   : 11_top15_tables  (tag: top15)
+  argv     : 11_top15_tables.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_090204_11_top15_tables_top15_pid14616.log
+
+  [TorchSynth] 76 parameters -> top-15 on both lists
+  [Pyo] 56 parameters -> top-15 on both lists
+  [Pedalboard] 56 parameters -> top-15 on both lists
+  [Csound] 52 parameters -> top-15 on both lists
+  [FluidSynth] 48 parameters -> top-15 on both lists
+
+  Markdown -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\top15_tables.md
+  LaTeX    -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\top15_tables.tex
+  Paste the LaTeX into the supplementary, or \input the file.
+
+  RUN END  2026-12-02T09:02:04  (duration 0m00s)

@@ -1,0 +1,51 @@
+﻿======================================================================
+  RUN LOG  20261203_180142_03_correlation_validation_pedalboard_fm_K128_pid37696.log
+  started  : 2026-12-03T18:01:42
+  script   : 03_correlation_validation  (tag: pedalboard_fm_K128)
+  argv     : 03_correlation_validation.py --synth pedalboard_fm
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_180142_03_correlation_validation_pedalboard_fm_K128_pid37696.log
+  S source: perturbation_sensitivity.csv
+  V source: sobol_variance_K128.csv
+
+  [figure audit] pedalboard_fm_rank_agreement_K128.png: 82.0 x 100.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_fm_rank_agreement_K128.png
+
+==================================================================
+  Pedalboard FM  (n = 36 parameters)
+==================================================================
+  Spearman rho(S, V_log_stft) = +0.9393   p = 2.335e-17
+  Spearman rho(S, V_agg)      = +0.9385   p = 2.877e-17   (symmetric five-map aggregate)
+
+  Top-10 by S_i (with V rank):
+    #  parameter                       S_i   S_rk  V_rk    gap
+    1  fm.ratio                     1.0000    1.0   1.0   +0.0
+    2  master.tune                  0.6031    2.0   3.0   -1.0
+    3  fm.index                     0.5078    3.0   2.0   +1.0
+    4  fm.fine                      0.3416    4.0  10.0   -6.0
+    5  cho.rate                     0.3173    5.0   5.0   +0.0
+    6  del.time                     0.2986    6.0   8.0   -2.0
+    7  cho.depth                    0.2794    7.0   6.0   +1.0
+    8  fm.env_depth                 0.2686    8.0  12.0   -4.0
+    9  dist.drive_db                0.2681    9.0   4.0   +5.0
+   10  amp.release                  0.2062   10.0   9.0   +1.0
+
+  Strongest disagreements (|rank gap|):
+    lfo1.rate                  S_rk=11  V_rk=20  (S high / V low)
+    master.volume              S_rk=22  V_rk=14  (V high / S low)
+    dist.mix                   S_rk=31  V_rk=24  (V high / S low)
+    fm.fine                    S_rk=4  V_rk=10  (S high / V low)
+    lfo1.delay                 S_rk=13  V_rk=18  (S high / V low)
+  Pairs CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard_fm\validation_pairs_K128.csv
+  Figure    -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_fm_rank_agreement_K128.png
+
+==================================================================
+  Cross-backend validation summary  (headline | five-map aggregate)
+==================================================================
+  Pedalboard FM rho = +0.9393  rho_agg = +0.9385  (p = 2.33e-17, n = 36)  [STRONG]
+
+  Summary -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\validation_summary_K128_pedalboard_fm.csv
+
+  RUN END  2026-12-03T18:01:43  (duration 0m01s)

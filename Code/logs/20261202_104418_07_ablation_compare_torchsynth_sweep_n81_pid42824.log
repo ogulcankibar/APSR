@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_104418_07_ablation_compare_torchsynth_sweep_n81_pid42824.log
+  started  : 2026-12-02T10:44:18
+  script   : 07_ablation_compare  (tag: torchsynth_sweep_n81)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sweep --suffix _n81
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_104418_07_ablation_compare_torchsynth_sweep_n81_pid42824.log
+
+========================================================================
+  TorchSynth — sweep ablation '_n81' vs base 'canonical'  (n = 76)
+========================================================================
+  Spearman rho = +0.9771    Kendall tau = +0.9191
+
+   #  base top-5                         ablation top-5                    
+   1  env-1 release              0.9226  env-1 release               0.772
+   2  env-2 release              0.9226  env-2 release               0.772
+   3  LFO-1 level env release    0.7155  osc-2 tuning               0.7527
+   4  LFO-2 level env release    0.7155  LFO-1 level env release    0.5872
+   5  osc-2 tuning               0.6785  LFO-2 level env release    0.5872
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  env-1 attack                     21.5    35.5   -14.0       0.057663       0.045096
+  env-2 attack                     21.5    35.5   -14.0       0.057663       0.045096
+  LFO-1 rev-saw mix                41.5    31.5   +10.0       0.025893       0.045764
+  LFO-1 saw mix                    43.5    33.5   +10.0       0.025284       0.045143
+  LFO-2 rev-saw mix                41.5    31.5   +10.0       0.025893       0.045764
+  LFO-1 level env curve            31.5    41.5   -10.0       0.041321       0.033621
+  LFO-2 level env curve            31.5    41.5   -10.0       0.041321       0.033621
+  LFO-2 saw mix                    43.5    33.5   +10.0       0.025284       0.045143
+  LFO-1 rate env release           37.5    29.5    +8.0       0.034458       0.046499
+  LFO-2 rate env release           37.5    29.5    +8.0       0.034458       0.046499
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sweep_n81.csv
+
+  RUN END  2026-12-02T10:44:18  (duration 0m00s)

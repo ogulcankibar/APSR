@@ -1,0 +1,13 @@
+﻿======================================================================
+  RUN LOG  20261202_231133_02_sobol_variance_fluidsynth_K32_n45_pid46576.log
+  started  : 2026-12-02T23:11:33
+  script   : 02_sobol_variance  (tag: fluidsynth_K32_n45)
+  argv     : 02_sobol_variance.py --synth fluidsynth --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2 --note 45 --n-sobol 32 --no-export
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_231133_02_sobol_variance_fluidsynth_K32_n45_pid46576.log
+
+
+  RUN END  2026-12-02T23:12:39  (duration 1m06s)

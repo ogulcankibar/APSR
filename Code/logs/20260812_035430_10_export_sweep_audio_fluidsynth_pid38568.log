@@ -1,0 +1,30 @@
+﻿======================================================================
+  RUN LOG  20260812_035430_10_export_sweep_audio_fluidsynth_pid38568.log
+  started  : 2026-08-12T03:54:30
+  script   : 10_export_sweep_audio  (tag: fluidsynth)
+  argv     : 10_export_sweep_audio.py --synth fluidsynth --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260812_035430_10_export_sweep_audio_fluidsynth_pid38568.log
+
+  Initialising FluidSynth ...
+======================================================================
+  Sweep audio export — FluidSynth
+  Parameters   : 5  (gen.mod_sustain, cc.expression, cc.balance, cc.pan, note.pitch_bend)
+  Values       : 101 per parameter, 0.0 to 1.0  (includes 0.5)
+  Renders      : 505
+  Conditioning : EBU R128 (-23 LUFS)
+  Output       : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\audio_cache_sweep
+  Seeds        : 42 (torch seeded)
+======================================================================
+  [  1/5]  gen.mod_sustain              101 clips    6.8s  ETA 0m27s
+  [  2/5]  cc.expression                101 clips    6.8s  ETA 0m20s
+  [  3/5]  cc.balance                   101 clips    6.8s  ETA 0m13s
+  [  4/5]  cc.pan                       101 clips    6.8s  ETA 0m06s
+  [  5/5]  note.pitch_bend              101 clips    6.9s  ETA 0m00s
+
+  Done in 0m34s — 505 clips
+  WAVs -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\audio_cache_sweep
+
+  RUN END  2026-08-12T03:55:06  (duration 0m35s)

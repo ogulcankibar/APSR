@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_010108_07_ablation_compare_fluidsynth_sweep_offline_pid27576.log
+  started  : 2026-12-02T01:01:08
+  script   : 07_ablation_compare  (tag: fluidsynth_sweep_offline)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sweep --suffix _offline
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_010108_07_ablation_compare_fluidsynth_sweep_offline_pid27576.log
+
+========================================================================
+  FluidSynth — sweep ablation '_offline' vs base 'canonical'  (n = 48)
+========================================================================
+  Spearman rho = +0.6196    Kendall tau = +0.5670
+
+   #  base top-5                         ablation top-5                    
+   1  mod-env sustain (SF2)           1  expression (CC)                 1
+   2  expression (CC)            0.4183  pan (CC)                    0.255
+   3  stereo balance (CC)       0.08551  stereo balance (CC)        0.2394
+   4  pan (CC)                  0.07692  modulation wheel (CC)      0.2016
+   5  pitch bend                0.04676  pitch bend                 0.1705
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  mod-env sustain (SF2)             1.0    28.0   -27.0              1              0
+  brightness (CC)                   6.0    28.0   -22.0       0.028064              0
+  mod-env to filter (SF2)           9.0    28.0   -19.0        0.00863              0
+  tremolo (CC)                     11.0    28.0   -17.0       0.000392              0
+  vol-env sustain (SF2)            12.0    28.0   -16.0       0.000298              0
+  mod-env release (SF2)            13.0    28.0   -15.0       0.000232              0
+  mod-env attack (SF2)             14.0    28.0   -14.0       0.000176              0
+  mod-LFO to filter (SF2)          15.0    28.0   -13.0       0.000132              0
+  filter Q (SF2)                   16.0    28.0   -12.0       0.000127              0
+  detune (CC)                      17.0    28.0   -11.0        6.1e-05              0
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sweep_offline.csv
+
+  RUN END  2026-12-02T01:01:08  (duration 0m00s)

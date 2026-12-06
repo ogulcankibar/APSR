@@ -1,0 +1,25 @@
+﻿======================================================================
+  RUN LOG  20260720_192829_05_review_ablations_all_K128_pid31856.log
+  started  : 2026-07-20T19:28:29
+  script   : 05_review_ablations  (tag: all_K128)
+  argv     : 05_review_ablations.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260720_192829_05_review_ablations_all_K128_pid31856.log
+  V source: sobol_variance_K128.csv
+Traceback (most recent call last):
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\05_review_ablations.py", line 221, in <module>
+    main()
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\05_review_ablations.py", line 178, in main
+    res = ablate_synth(s, args.v_suffix)
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\05_review_ablations.py", line 101, in ablate_synth
+    Stab = load_table(s_path, s_cols)
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\05_review_ablations.py", line 71, in load_table
+    table[row["param_name"]] = {c: float(row[c]) for c in cols}
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\05_review_ablations.py", line 71, in <dictcomp>
+    table[row["param_name"]] = {c: float(row[c]) for c in cols}
+KeyError: 'nm_rms_env'
+
+  RUN END  2026-07-20T19:28:30  (duration 0m01s)

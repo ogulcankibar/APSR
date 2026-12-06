@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20260720_173857_02_sobol_variance_pyo_refinalize_pid20740.log
+  started  : 2026-07-20T17:38:57
+  script   : 02_sobol_variance  (tag: pyo_refinalize)
+  argv     : 02_sobol_variance.py --synth pyo --refinalize
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260720_173857_02_sobol_variance_pyo_refinalize_pid20740.log
+
+  Refinalized 56 parameters (no rendering). Top-5 by V:
+    1. flt.type                     V=1.5287e+06
+    2. amp.release                  V=1.2447e+06
+    3. flt.resonance                V=2.9258e+05
+    4. del.mix                      V=1.4546e+05
+    5. master.volume                V=75207
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\sobol_variance_K128.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pyo_sobol_variance_top15_K128.png
+
+  RUN END  2026-07-20T17:38:58  (duration 0m00s)

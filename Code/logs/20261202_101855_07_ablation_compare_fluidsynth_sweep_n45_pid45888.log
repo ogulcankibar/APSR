@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_101855_07_ablation_compare_fluidsynth_sweep_n45_pid45888.log
+  started  : 2026-12-02T10:18:55
+  script   : 07_ablation_compare  (tag: fluidsynth_sweep_n45)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sweep --suffix _n45
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_101855_07_ablation_compare_fluidsynth_sweep_n45_pid45888.log
+
+========================================================================
+  FluidSynth — sweep ablation '_n45' vs base 'canonical'  (n = 48)
+========================================================================
+  Spearman rho = +0.9825    Kendall tau = +0.9446
+
+   #  base top-5                         ablation top-5                    
+   1  coarse tune (SF2)          0.9167  mod-env to pitch (SF2)     0.8978
+   2  mod-env to pitch (SF2)     0.9115  coarse tune (SF2)           0.895
+   3  attenuation (SF2)          0.7579  attenuation (SF2)          0.7712
+   4  mod-LFO to volume (SF2)    0.7063  mod-LFO to volume (SF2)    0.6586
+   5  mod-env to filter (SF2)    0.5472  mod-env to filter (SF2)    0.5202
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  vol-env decay (SF2)              39.5    24.0   +15.5              0       0.057468
+  vol-env release (SF2)            13.0     9.0    +4.0        0.14915        0.23397
+  mod-env decay (SF2)              16.0    19.0    -3.0        0.11625        0.09164
+  mod-env hold (SF2)               25.0    28.0    -3.0       0.052787       0.038812
+  reverb send (CC)                 23.0    21.0    +2.0       0.076748        0.07488
+  sample start (SF2)                9.0    11.0    -2.0        0.24839        0.18123
+  stereo balance (CC)              19.0    17.0    +2.0        0.10392        0.10045
+  chorus send (CC)                 24.0    26.0    -2.0       0.060425       0.048158
+  coarse tune (SF2)                 1.0     2.0    -1.0        0.91673        0.89496
+  filter cutoff (SF2)              11.0    12.0    -1.0        0.16768        0.14394
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sweep_n45.csv
+
+  RUN END  2026-12-02T10:18:56  (duration 0m00s)

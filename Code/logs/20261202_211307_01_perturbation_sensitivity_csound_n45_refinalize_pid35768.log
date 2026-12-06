@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_211307_01_perturbation_sensitivity_csound_n45_refinalize_pid35768.log
+  started  : 2026-12-02T21:13:07
+  script   : 01_perturbation_sensitivity  (tag: csound_n45_refinalize)
+  argv     : 01_perturbation_sensitivity.py --refinalize --synth csound --note 45
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_211307_01_perturbation_sensitivity_csound_n45_refinalize_pid35768.log
+
+  Excluded (not analysed, see conditioning.py): amp.alpha, lfo2.flt_depth, mod.depth, rev.damp
+
+======================================================================
+  Csound — top-15 by S_i (magnitude)
+======================================================================
+    #  parameter                        S_i  S_shape     nm_rms  nm_log_stft  nm_log_mel    nm_mfcc  nm_centroid
+    1  flt.type                      1.0000   0.5000     1.0000     1.0000     1.0000     1.0000     1.0000
+    2  flt.cutoff                    0.3898   0.3314     0.0765     0.1466     0.7489     0.7518     0.2252
+    3  del.mix                       0.2564   0.1843     0.1761     0.2364     0.4385     0.4217     0.0093
+    4  del.time                      0.2404   0.2710     0.0330     0.2786     0.4764     0.4020     0.0120
+    5  master.tune                   0.2348   0.3720     0.0065     0.1319     0.5452     0.4761     0.0142
+    6  amp.attack                    0.2232   0.3397     0.1694     0.1769     0.3777     0.3749     0.0170
+    7  lfo1.rate                     0.2187   0.3801     0.0185     0.1636     0.4750     0.4141     0.0221
+    8  flt.env_depth                 0.2015   0.2961     0.0564     0.0788     0.3891     0.3841     0.0989
+    9  osc1.detune_c                 0.1983   0.3380     0.0039     0.1098     0.4650     0.4032     0.0098
+   10  lfo1.pitch_depth              0.1895   0.4764     0.0022     0.1073     0.4445     0.3862     0.0070
+   11  osc1.detune_f                 0.1889   0.2841     0.0023     0.1070     0.4437     0.3841     0.0073
+   12  cho.mix                       0.1736   0.5737     0.0052     0.1914     0.3190     0.2637     0.0887
+   13  osc2.detune_c                 0.1691   0.3041     0.0036     0.0969     0.3967     0.3423     0.0060
+   14  mix.noise                     0.1674   0.1881     0.0573     0.0897     0.3022     0.2800     0.1081
+   15  lfo2.rate                     0.1654   0.3903     0.0188     0.0989     0.3676     0.3192     0.0222
+
+  Refinalized 48 parameters (no rendering).
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\perturbation_sensitivity_n45.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\csound_perturbation_top15_n45.png
+
+  RUN END  2026-12-02T21:13:08  (duration 0m00s)

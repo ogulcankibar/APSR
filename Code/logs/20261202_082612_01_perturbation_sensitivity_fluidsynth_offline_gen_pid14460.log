@@ -1,0 +1,13 @@
+﻿======================================================================
+  RUN LOG  20261202_082612_01_perturbation_sensitivity_fluidsynth_offline_gen_pid14460.log
+  started  : 2026-12-02T08:26:12
+  script   : 01_perturbation_sensitivity  (tag: fluidsynth_offline_gen)
+  argv     : 01_perturbation_sensitivity.py --synth fluidsynth --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2 --fs-offline --fs-generators
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_082612_01_perturbation_sensitivity_fluidsynth_offline_gen_pid14460.log
+
+
+  RUN END  2026-12-02T08:29:31  (duration 3m18s)

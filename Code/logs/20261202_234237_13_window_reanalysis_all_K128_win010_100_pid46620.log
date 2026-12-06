@@ -1,0 +1,511 @@
+﻿======================================================================
+  RUN LOG  20261202_234237_13_window_reanalysis_all_K128_win010_100_pid46620.log
+  started  : 2026-12-02T23:42:37
+  script   : 13_window_reanalysis  (tag: all_K128_win010_100)
+  argv     : 13_window_reanalysis.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_234237_13_window_reanalysis_all_K128_win010_100_pid46620.log
+  Loudness : EBU R128 (-23 LUFS)
+  Cache    : audio_cache_K128  (no rendering)
+  Window   : 0.10-1.00 s = samples 4800-48000 (165 STFT frames; full clip 559)
+  Segment  : re-normalised to -23 LUFS (gate -70 LUFS)
+  Suffix   : _K128_win010_100
+
+========================================================================
+  TorchSynth: 76 parameters from D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\audio_cache_K128
+========================================================================
+  [  1/76]  adsr1.attack                   K=128  V_full=      32829  V_win=      10784   5.6s  ETA 7m03s
+  [  2/76]  adsr1.decay                    K=128  V_full=     4289.1  V_win=     1220.9   5.5s  ETA 6m51s
+  [  3/76]  adsr1.sustain                  K=128  V_full=     7219.7  V_win=     1522.1   5.6s  ETA 6m46s
+  [  4/76]  adsr1.release                  K=128  V_full= 2.0686e+05  V_win=     1353.4   5.6s  ETA 6m41s
+  [  5/76]  adsr1.alpha                    K=128  V_full=      19305  V_win=       5579   5.7s  ETA 6m38s
+  [  6/76]  adsr2.attack                   K=128  V_full=      32829  V_win=      10784   5.5s  ETA 6m31s
+  [  7/76]  adsr2.decay                    K=128  V_full=     4289.1  V_win=     1220.9   5.7s  ETA 6m26s
+  [  8/76]  adsr2.sustain                  K=128  V_full=     7219.7  V_win=     1522.1   5.7s  ETA 6m21s
+  [  9/76]  adsr2.release                  K=128  V_full= 2.0686e+05  V_win=     1353.4   5.5s  ETA 6m14s
+  [ 10/76]  adsr2.alpha                    K=128  V_full=      19305  V_win=       5579   5.7s  ETA 6m09s
+  [ 11/76]  lfo1.frequency                 K=128  V_full=      10854  V_win=     3890.5   5.9s  ETA 6m05s
+  [ 12/76]  lfo1.mod_depth                 K=128  V_full=     8929.2  V_win=     3136.4   5.6s  ETA 5m59s
+  [ 13/76]  lfo1.initial_phase             K=128  V_full=       9166  V_win=     3165.1   5.5s  ETA 5m53s
+  [ 14/76]  lfo1.sin                       K=128  V_full=     5390.2  V_win=     1428.8   5.6s  ETA 5m48s
+  [ 15/76]  lfo1.tri                       K=128  V_full=     5151.2  V_win=     1370.4   5.6s  ETA 5m42s
+  [ 16/76]  lfo1.saw                       K=128  V_full=     6556.9  V_win=     2012.2   5.6s  ETA 5m36s
+  [ 17/76]  lfo1.rsaw                      K=128  V_full=     6629.5  V_win=     2027.4   5.7s  ETA 5m31s
+  [ 18/76]  lfo1.sqr                       K=128  V_full=     6745.5  V_win=     2120.8   5.4s  ETA 5m24s
+  [ 19/76]  lfo1_amp.attack                K=128  V_full=      17603  V_win=     5736.3   5.2s  ETA 5m18s
+  [ 20/76]  lfo1_amp.decay                 K=128  V_full=     4159.3  V_win=     1137.4   5.3s  ETA 5m11s
+  [ 21/76]  lfo1_amp.sustain               K=128  V_full=     6008.6  V_win=     1438.7   5.3s  ETA 5m05s
+  [ 22/76]  lfo1_amp.release               K=128  V_full= 1.5339e+05  V_win=     1345.9   5.4s  ETA 4m59s
+  [ 23/76]  lfo1_amp.alpha                 K=128  V_full=      10854  V_win=     3057.3   5.5s  ETA 4m53s
+  [ 24/76]  lfo1_rate.attack               K=128  V_full=     8049.1  V_win=       2645   5.7s  ETA 4m48s
+  [ 25/76]  lfo1_rate.decay                K=128  V_full=     5710.7  V_win=     1617.1   5.6s  ETA 4m42s
+  [ 26/76]  lfo1_rate.sustain              K=128  V_full=     7164.3  V_win=       1698   5.6s  ETA 4m37s
+  [ 27/76]  lfo1_rate.release              K=128  V_full=     5666.4  V_win=     1132.3   5.5s  ETA 4m31s
+  [ 28/76]  lfo1_rate.alpha                K=128  V_full=     8349.1  V_win=     3031.8   5.7s  ETA 4m26s
+  [ 29/76]  lfo2.frequency                 K=128  V_full=      10854  V_win=     3890.6   5.5s  ETA 4m20s
+  [ 30/76]  lfo2.mod_depth                 K=128  V_full=     8929.3  V_win=     3136.4   5.6s  ETA 4m15s
+  [ 31/76]  lfo2.initial_phase             K=128  V_full=     9165.8  V_win=       3165   5.5s  ETA 4m09s
+  [ 32/76]  lfo2.sin                       K=128  V_full=     5390.3  V_win=     1428.8   5.5s  ETA 4m04s
+  [ 33/76]  lfo2.tri                       K=128  V_full=     5151.2  V_win=     1370.4   5.6s  ETA 3m58s
+  [ 34/76]  lfo2.saw                       K=128  V_full=     6556.8  V_win=     2012.1   5.9s  ETA 3m53s
+  [ 35/76]  lfo2.rsaw                      K=128  V_full=     6629.4  V_win=     2027.5   5.6s  ETA 3m48s
+  [ 36/76]  lfo2.sqr                       K=128  V_full=     6745.5  V_win=     2120.8   5.6s  ETA 3m42s
+  [ 37/76]  lfo2_amp.attack                K=128  V_full=      17602  V_win=     5736.2   5.7s  ETA 3m37s
+  [ 38/76]  lfo2_amp.decay                 K=128  V_full=     4159.2  V_win=     1137.3   5.6s  ETA 3m31s
+  [ 39/76]  lfo2_amp.sustain               K=128  V_full=     6008.6  V_win=     1438.6   5.5s  ETA 3m26s
+  [ 40/76]  lfo2_amp.release               K=128  V_full= 1.5339e+05  V_win=     1345.9   5.7s  ETA 3m20s
+  [ 41/76]  lfo2_amp.alpha                 K=128  V_full=      10854  V_win=     3057.3   5.6s  ETA 3m15s
+  [ 42/76]  lfo2_rate.attack               K=128  V_full=     8049.2  V_win=     2645.2   5.6s  ETA 3m09s
+  [ 43/76]  lfo2_rate.decay                K=128  V_full=     5710.8  V_win=       1617   5.5s  ETA 3m03s
+  [ 44/76]  lfo2_rate.sustain              K=128  V_full=     7164.3  V_win=       1698   5.7s  ETA 2m58s
+  [ 45/76]  lfo2_rate.release              K=128  V_full=     5666.3  V_win=     1132.3   5.6s  ETA 2m52s
+  [ 46/76]  lfo2_rate.alpha                K=128  V_full=       8349  V_win=     3031.8   5.6s  ETA 2m47s
+  [ 47/76]  mixer.vco1                     K=128  V_full=      11575  V_win=       3838   5.6s  ETA 2m41s
+  [ 48/76]  mixer.vco2                     K=128  V_full=      69572  V_win=      27790   5.7s  ETA 2m36s
+  [ 49/76]  mixer.noise                    K=128  V_full= 2.0824e+05  V_win=      84038   5.6s  ETA 2m30s
+  [ 50/76]  mm.adsr1_vco1p                 K=128  V_full=          0  V_win=          0   5.7s  ETA 2m25s
+  [ 51/76]  mm.adsr1_vco1a                 K=128  V_full=     8959.8  V_win=     2781.7   5.8s  ETA 2m19s
+  [ 52/76]  mm.adsr1_vco2p                 K=128  V_full=          0  V_win=          0   5.7s  ETA 2m14s
+  [ 53/76]  mm.adsr1_vco2a                 K=128  V_full=     8709.7  V_win=     2649.1   5.7s  ETA 2m08s
+  [ 54/76]  mm.adsr1_noisea                K=128  V_full=          0  V_win=          0   5.8s  ETA 2m03s
+  [ 55/76]  mm.adsr2_vco1p                 K=128  V_full=          0  V_win=          0   5.6s  ETA 1m57s
+  [ 56/76]  mm.adsr2_vco1a                 K=128  V_full=     8959.9  V_win=     2781.6   5.7s  ETA 1m51s
+  [ 57/76]  mm.adsr2_vco2p                 K=128  V_full=          0  V_win=          0   5.9s  ETA 1m46s
+  [ 58/76]  mm.adsr2_vco2a                 K=128  V_full=     8709.8  V_win=     2649.2   5.7s  ETA 1m40s
+  [ 59/76]  mm.adsr2_noisea                K=128  V_full=          0  V_win=          0   5.6s  ETA 1m35s
+  [ 60/76]  mm.lfo1_vco1p                  K=128  V_full=          0  V_win=          0   5.7s  ETA 1m29s
+  [ 61/76]  mm.lfo1_vco1a                  K=128  V_full=       6582  V_win=     1860.7   5.6s  ETA 1m24s
+  [ 62/76]  mm.lfo1_vco2p                  K=128  V_full=          0  V_win=          0   5.6s  ETA 1m18s
+  [ 63/76]  mm.lfo1_vco2a                  K=128  V_full=     7223.5  V_win=     2245.2   5.7s  ETA 1m12s
+  [ 64/76]  mm.lfo1_noisea                 K=128  V_full=          0  V_win=          0   5.8s  ETA 1m07s
+  [ 65/76]  mm.lfo2_vco1p                  K=128  V_full=          0  V_win=          0   5.8s  ETA 1m01s
+  [ 66/76]  mm.lfo2_vco1a                  K=128  V_full=     6581.9  V_win=     1860.6   5.7s  ETA 0m56s
+  [ 67/76]  mm.lfo2_vco2p                  K=128  V_full=          0  V_win=          0   5.7s  ETA 0m50s
+  [ 68/76]  mm.lfo2_vco2a                  K=128  V_full=     7223.5  V_win=     2245.2   5.7s  ETA 0m44s
+  [ 69/76]  mm.lfo2_noisea                 K=128  V_full=          0  V_win=          0   5.5s  ETA 0m39s
+  [ 70/76]  vco1.tuning                    K=128  V_full=      26811  V_win=     9692.2   5.5s  ETA 0m33s
+  [ 71/76]  vco1.mod_depth                 K=128  V_full=      21915  V_win=      10281   5.5s  ETA 0m28s
+  [ 72/76]  vco1.initial_phase             K=128  V_full=      24035  V_win=     8852.9   5.4s  ETA 0m22s
+  [ 73/76]  vco2.tuning                    K=128  V_full= 6.8162e+05  V_win=  2.794e+05   5.5s  ETA 0m16s
+  [ 74/76]  vco2.mod_depth                 K=128  V_full= 5.6234e+05  V_win= 2.3778e+05   5.4s  ETA 0m11s
+  [ 75/76]  vco2.initial_phase             K=128  V_full=      31143  V_win=      11568   6.1s  ETA 0m05s
+  [ 76/76]  vco2.shape                     K=128  V_full=      36211  V_win=      13851   5.6s  ETA 0m00s
+
+  Clips read: 76 x 128   segments below about -60 dBFS: 0
+  rho(V_full_cache, V_canonical) = +0.9873   (cache fidelity)
+  rho(V_window, V_full_cache)    = +0.8327   (five-map aggregate: +0.7481)
+  rho(S, V): canonical +0.9217   full cache +0.9472   window +0.7663
+  rho(S, V_agg): full cache +0.8606   window +0.6929
+
+   #  top-5, full clip (cache)           top-5, window                     
+   1  osc-2 tuning                       osc-2 tuning                      
+   2  osc-2 mod depth                    osc-2 mod depth                   
+   3  mixer noise level                  mixer noise level                 
+   4  env-1 release                      mixer osc-2 level                 
+   5  env-2 release                      osc-2 shape                       
+  Shared by both top-5 lists: 3 of 5
+  Window CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\sobol_variance_K128_win010_100.csv
+  Full   CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\sobol_variance_K128_cachefull.csv
+
+========================================================================
+  Pyo: 51 parameters from D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\audio_cache_K128
+========================================================================
+  Not in the canonical CSV, skipped: p17_amp.alpha, p27_flt.lfo2_depth, p41_rev.pre_delay, p42_cho.rate, p49_del.filter
+  [  1/51]  osc1.wave                      K=128  V_full= 1.0735e+05  V_win=      42271   5.7s  ETA 4m44s
+  [  2/51]  osc1.amplitude                 K=128  V_full= 1.0543e+05  V_win=      40223   5.6s  ETA 4m35s
+  [  3/51]  osc1.detune_c                  K=128  V_full= 1.1188e+05  V_win=      46378   5.6s  ETA 4m29s
+  [  4/51]  osc1.detune_f                  K=128  V_full= 1.1023e+05  V_win=      45294   5.8s  ETA 4m25s
+  [  5/51]  osc1.octave                    K=128  V_full= 1.0689e+05  V_win=      42067   5.7s  ETA 4m20s
+  [  6/51]  osc2.wave                      K=128  V_full= 1.0505e+05  V_win=      40133   5.5s  ETA 4m14s
+  [  7/51]  osc2.amplitude                 K=128  V_full= 1.0624e+05  V_win=      41083   5.7s  ETA 4m08s
+  [  8/51]  osc2.detune_c                  K=128  V_full= 1.1088e+05  V_win=      45408   5.5s  ETA 4m02s
+  [  9/51]  osc2.detune_f                  K=128  V_full= 1.1069e+05  V_win=      45901   5.5s  ETA 3m55s
+  [ 10/51]  osc2.octave                    K=128  V_full= 1.0699e+05  V_win=      41778   5.6s  ETA 3m50s
+  [ 11/51]  mix.osc1                       K=128  V_full= 1.0525e+05  V_win=      40068   5.6s  ETA 3m44s
+  [ 12/51]  mix.osc2                       K=128  V_full= 1.0716e+05  V_win=      42361   5.6s  ETA 3m38s
+  [ 13/51]  mix.noise                      K=128  V_full= 1.3149e+05  V_win=      61078   5.6s  ETA 3m33s
+  [ 14/51]  amp.attack                     K=128  V_full= 1.6095e+05  V_win=      62592   5.5s  ETA 3m27s
+  [ 15/51]  amp.decay                      K=128  V_full= 1.0177e+05  V_win=      37475   5.5s  ETA 3m21s
+  [ 16/51]  amp.sustain                    K=128  V_full=  1.011e+05  V_win=      36657   5.6s  ETA 3m15s
+  [ 17/51]  amp.release                    K=128  V_full= 1.3507e+06  V_win= 3.0407e+05   5.5s  ETA 3m09s
+  [ 18/51]  mod.attack                     K=128  V_full= 1.2986e+05  V_win=      52051   5.5s  ETA 3m04s
+  [ 19/51]  mod.decay                      K=128  V_full= 1.0195e+05  V_win=      37629   5.5s  ETA 2m58s
+  [ 20/51]  mod.sustain                    K=128  V_full= 1.0195e+05  V_win=      37505   5.5s  ETA 2m52s
+  [ 21/51]  mod.release                    K=128  V_full= 1.0183e+05  V_win=      37354   5.6s  ETA 2m47s
+  [ 22/51]  mod.depth                      K=128  V_full= 1.2514e+05  V_win=      51392   5.7s  ETA 2m41s
+  [ 23/51]  flt.cutoff                     K=128  V_full= 1.4024e+05  V_win=      58168   5.5s  ETA 2m36s
+  [ 24/51]  flt.resonance                  K=128  V_full= 3.9845e+05  V_win= 1.3989e+05   5.6s  ETA 2m30s
+  [ 25/51]  flt.type                       K=128  V_full= 1.5862e+06  V_win= 5.0342e+05   5.6s  ETA 2m25s
+  [ 26/51]  flt.env_depth                  K=128  V_full= 1.2653e+05  V_win=      51139   5.5s  ETA 2m19s
+  [ 27/51]  flt.key_follow                 K=128  V_full= 1.0116e+05  V_win=      36642   5.9s  ETA 2m14s
+  [ 28/51]  lfo1.rate                      K=128  V_full= 1.0148e+05  V_win=      36990   5.6s  ETA 2m08s
+  [ 29/51]  lfo1.pitch_depth               K=128  V_full=   1.02e+05  V_win=      37304   5.7s  ETA 2m03s
+  [ 30/51]  lfo1.amp_depth                 K=128  V_full= 1.0239e+05  V_win=      37595   5.6s  ETA 1m57s
+  [ 31/51]  lfo1.wave                      K=128  V_full= 1.0129e+05  V_win=      36655   5.8s  ETA 1m52s
+  [ 32/51]  lfo1.delay                     K=128  V_full= 1.0137e+05  V_win=      36931   5.5s  ETA 1m46s
+  [ 33/51]  lfo2.rate                      K=128  V_full= 1.0277e+05  V_win=      37766   5.7s  ETA 1m40s
+  [ 34/51]  lfo2.flt_depth                 K=128  V_full=  1.036e+05  V_win=      37317   6.0s  ETA 1m35s
+  [ 35/51]  lfo2.wave                      K=128  V_full= 1.0262e+05  V_win=      37720   5.7s  ETA 1m29s
+  [ 36/51]  lfo2.delay                     K=128  V_full= 1.0477e+05  V_win=      37790   5.6s  ETA 1m24s
+  [ 37/51]  rev.size                       K=128  V_full= 1.0176e+05  V_win=      37076   5.6s  ETA 1m18s
+  [ 38/51]  rev.level                      K=128  V_full= 1.0635e+05  V_win=      40926   5.6s  ETA 1m12s
+  [ 39/51]  rev.damp                       K=128  V_full= 1.0137e+05  V_win=      36727   5.5s  ETA 1m07s
+  [ 40/51]  cho.depth                      K=128  V_full= 1.0566e+05  V_win=      40788   5.6s  ETA 1m01s
+  [ 41/51]  cho.mix                        K=128  V_full= 1.0668e+05  V_win=      38860   5.6s  ETA 0m56s
+  [ 42/51]  cho.feedback                   K=128  V_full= 1.0198e+05  V_win=      37026   5.7s  ETA 0m50s
+  [ 43/51]  del.time                       K=128  V_full= 1.0388e+05  V_win=      38115   5.6s  ETA 0m44s
+  [ 44/51]  del.feedback                   K=128  V_full= 1.0307e+05  V_win=      38191   5.5s  ETA 0m39s
+  [ 45/51]  del.mix                        K=128  V_full= 2.4979e+05  V_win= 1.6031e+05   5.6s  ETA 0m33s
+  [ 46/51]  dist.drive                     K=128  V_full=   1.06e+05  V_win=      37063   5.7s  ETA 0m28s
+  [ 47/51]  dist.slope                     K=128  V_full= 1.0937e+05  V_win=      41721   5.6s  ETA 0m22s
+  [ 48/51]  dist.mix                       K=128  V_full= 1.5915e+05  V_win=      72891   5.6s  ETA 0m16s
+  [ 49/51]  dist.input_gain                K=128  V_full= 1.0754e+05  V_win=      40768   5.8s  ETA 0m11s
+  [ 50/51]  master.volume                  K=128  V_full= 1.8113e+05  V_win= 1.0086e+05   5.8s  ETA 0m05s
+  [ 51/51]  master.tune                    K=128  V_full= 1.1903e+05  V_win=      47942   5.5s  ETA 0m00s
+
+  Clips read: 51 x 128   segments below about -60 dBFS: 0
+  rho(V_full_cache, V_canonical) = +0.9393   (cache fidelity)
+  rho(V_window, V_full_cache)    = +0.9705   (five-map aggregate: +0.9780)
+  rho(S, V): canonical +0.8141   full cache +0.7945   window +0.7877
+  rho(S, V_agg): full cache +0.8182   window +0.7947
+
+   #  top-5, full clip (cache)           top-5, window                     
+   1  filter type                        filter type                       
+   2  amp env release                    amp env release                   
+   3  filter resonance                   delay mix                         
+   4  delay mix                          filter resonance                  
+   5  master volume                      master volume                     
+  Shared by both top-5 lists: 5 of 5
+  Window CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\sobol_variance_K128_win010_100.csv
+  Full   CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\sobol_variance_K128_cachefull.csv
+
+========================================================================
+  Pedalboard: 55 parameters from D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\audio_cache_K128
+========================================================================
+  Not in the canonical CSV, skipped: p35_lfo2.flt_depth
+  [  1/55]  osc1.wave                      K=128  V_full=     4828.1  V_win=       1615   5.6s  ETA 5m00s
+  [  2/55]  osc1.amplitude                 K=128  V_full=     4305.3  V_win=     1215.3   5.7s  ETA 4m57s
+  [  3/55]  osc1.detune_c                  K=128  V_full=      12141  V_win=     3369.8   5.5s  ETA 4m49s
+  [  4/55]  osc1.detune_f                  K=128  V_full=      10665  V_win=     3071.7   5.6s  ETA 4m43s
+  [  5/55]  osc1.octave                    K=128  V_full=     6925.2  V_win=     1954.5   5.6s  ETA 4m38s
+  [  6/55]  osc2.wave                      K=128  V_full=     4790.3  V_win=     1614.7   5.5s  ETA 4m32s
+  [  7/55]  osc2.amplitude                 K=128  V_full=       4015  V_win=     1215.3   5.7s  ETA 4m27s
+  [  8/55]  osc2.detune_c                  K=128  V_full=      10848  V_win=     3369.7   5.7s  ETA 4m22s
+  [  9/55]  osc2.detune_f                  K=128  V_full=      10130  V_win=       3071   5.5s  ETA 4m16s
+  [ 10/55]  osc2.octave                    K=128  V_full=       5707  V_win=     1954.2   5.7s  ETA 4m11s
+  [ 11/55]  mix.osc1                       K=128  V_full=     4305.3  V_win=     1215.3   5.6s  ETA 4m05s
+  [ 12/55]  mix.osc2                       K=128  V_full=       4015  V_win=     1215.3   5.6s  ETA 4m00s
+  [ 13/55]  mix.noise                      K=128  V_full=      53800  V_win=      14589   5.6s  ETA 3m54s
+  [ 14/55]  amp.attack                     K=128  V_full=     1896.3  V_win=     1040.7   5.6s  ETA 3m49s
+  [ 15/55]  amp.decay                      K=128  V_full=          0  V_win=          0   5.6s  ETA 3m43s
+  [ 16/55]  amp.sustain                    K=128  V_full=      48585  V_win=     4716.9   5.6s  ETA 3m38s
+  [ 17/55]  amp.release                    K=128  V_full=      34035  V_win=     3335.1   5.5s  ETA 3m32s
+  [ 18/55]  amp.alpha                      K=128  V_full=      37604  V_win=      13408   5.7s  ETA 3m26s
+  [ 19/55]  mod.attack                     K=128  V_full=     96.055  V_win=     21.894   5.7s  ETA 3m21s
+  [ 20/55]  mod.decay                      K=128  V_full=          0  V_win=          0   5.7s  ETA 3m16s
+  [ 21/55]  mod.sustain                    K=128  V_full=     5772.2  V_win=     1713.9   5.7s  ETA 3m10s
+  [ 22/55]  mod.release                    K=128  V_full=     2510.1  V_win=     732.67   5.9s  ETA 3m05s
+  [ 23/55]  mod.depth                      K=128  V_full=     2991.5  V_win=     889.23   5.6s  ETA 2m59s
+  [ 24/55]  flt.cutoff                     K=128  V_full=      38642  V_win=      11521   5.7s  ETA 2m54s
+  [ 25/55]  flt.resonance                  K=128  V_full=      17434  V_win=     4415.2   5.6s  ETA 2m48s
+  [ 26/55]  flt.mode                       K=128  V_full= 8.1127e+05  V_win= 2.5395e+05   5.8s  ETA 2m43s
+  [ 27/55]  flt.env_depth                  K=128  V_full=     2991.5  V_win=     889.23   5.6s  ETA 2m37s
+  [ 28/55]  flt.lfo2_depth                 K=128  V_full=     88.768  V_win=     9.1558   5.5s  ETA 2m31s
+  [ 29/55]  flt.key_follow                 K=128  V_full=          0  V_win=          0   5.5s  ETA 2m26s
+  [ 30/55]  lfo1.rate                      K=128  V_full=       5074  V_win=     9.2141   5.5s  ETA 2m20s
+  [ 31/55]  lfo1.pitch_depth               K=128  V_full=     450.01  V_win=     3.5394   5.4s  ETA 2m14s
+  [ 32/55]  lfo1.amp_depth                 K=128  V_full=     1511.2  V_win=     8.9693   5.5s  ETA 2m08s
+  [ 33/55]  lfo1.wave                      K=128  V_full=     4843.3  V_win=     7.4791   5.6s  ETA 2m03s
+  [ 34/55]  lfo1.delay                     K=128  V_full=     2087.5  V_win=     432.37   5.5s  ETA 1m57s
+  [ 35/55]  lfo2.rate                      K=128  V_full=      139.8  V_win=     23.134   5.4s  ETA 1m52s
+  [ 36/55]  lfo2.wave                      K=128  V_full=     65.436  V_win=     6.8436   5.4s  ETA 1m46s
+  [ 37/55]  lfo2.delay                     K=128  V_full=     91.699  V_win=     9.4242   5.4s  ETA 1m40s
+  [ 38/55]  rev.room_size                  K=128  V_full=     2090.2  V_win=     301.21   5.6s  ETA 1m35s
+  [ 39/55]  rev.wet                        K=128  V_full=      12906  V_win=     3529.6   5.5s  ETA 1m29s
+  [ 40/55]  rev.damp                       K=128  V_full=       1914  V_win=     396.39   5.5s  ETA 1m23s
+  [ 41/55]  rev.width                      K=128  V_full=     1114.5  V_win=     276.39   5.5s  ETA 1m18s
+  [ 42/55]  cho.rate                       K=128  V_full=      76929  V_win=      22735   5.4s  ETA 1m12s
+  [ 43/55]  cho.depth                      K=128  V_full=      71870  V_win=      21123   5.4s  ETA 1m06s
+  [ 44/55]  cho.mix                        K=128  V_full=      44466  V_win=      12978   5.4s  ETA 1m01s
+  [ 45/55]  cho.centre_delay               K=128  V_full=      67987  V_win=      19950   5.8s  ETA 0m55s
+  [ 46/55]  del.time                       K=128  V_full=      95389  V_win=      17652   5.5s  ETA 0m50s
+  [ 47/55]  del.feedback                   K=128  V_full=      27362  V_win=     10.437   5.5s  ETA 0m44s
+  [ 48/55]  del.mix                        K=128  V_full=      82778  V_win=      33269   5.5s  ETA 0m38s
+  [ 49/55]  del.filter_hz                  K=128  V_full=      19105  V_win=     5534.7   5.6s  ETA 0m33s
+  [ 50/55]  dist.drive_db                  K=128  V_full=      38004  V_win=      12110   5.7s  ETA 0m27s
+  [ 51/55]  dist.tone                      K=128  V_full=     9419.8  V_win=     2796.7   5.5s  ETA 0m22s
+  [ 52/55]  dist.mix                       K=128  V_full=      46509  V_win=      13979   5.7s  ETA 0m16s
+  [ 53/55]  master.volume                  K=128  V_full=     308.94  V_win=     138.84   5.3s  ETA 0m11s
+  [ 54/55]  master.tune                    K=128  V_full=      27145  V_win=     8192.9   5.2s  ETA 0m05s
+  [ 55/55]  master.phaser_mix              K=128  V_full=     8922.8  V_win=     2704.9   5.3s  ETA 0m00s
+
+  Clips read: 55 x 128   segments below about -60 dBFS: 0
+  rho(V_full_cache, V_canonical) = +0.9997   (cache fidelity)
+  rho(V_window, V_full_cache)    = +0.9230   (five-map aggregate: +0.9173)
+  rho(S, V): canonical +0.9187   full cache +0.9184   window +0.8557
+  rho(S, V_agg): full cache +0.9479   window +0.8890
+
+   #  top-5, full clip (cache)           top-5, window                     
+   1  filter mode                        filter mode                       
+   2  delay time                         delay mix                         
+   3  delay mix                          chorus rate                       
+   4  chorus rate                        chorus depth                      
+   5  chorus depth                       chorus centre delay               
+  Shared by both top-5 lists: 4 of 5
+  Window CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\sobol_variance_K128_win010_100.csv
+  Full   CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\sobol_variance_K128_cachefull.csv
+
+========================================================================
+  Csound: 48 parameters from D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\audio_cache_K128
+========================================================================
+  Not in the canonical CSV, skipped: p17_amp.alpha, p22_mod.depth, p34_lfo2.flt_depth, p39_rev.damp
+  [  1/48]  osc1.wave                      K=128  V_full=     4720.4  V_win=     1492.4   5.2s  ETA 4m03s
+  [  2/48]  osc1.amplitude                 K=128  V_full=     5043.6  V_win=     1601.2   5.2s  ETA 3m59s
+  [  3/48]  osc1.detune_c                  K=128  V_full=      18430  V_win=     5528.8   5.2s  ETA 3m54s
+  [  4/48]  osc1.detune_f                  K=128  V_full=      14531  V_win=     4218.5   5.3s  ETA 3m49s
+  [  5/48]  osc1.octave                    K=128  V_full=      11377  V_win=     4277.5   5.6s  ETA 3m48s
+  [  6/48]  osc2.wave                      K=128  V_full=     2257.5  V_win=     699.92   6.6s  ETA 3m52s
+  [  7/48]  osc2.amplitude                 K=128  V_full=     2700.3  V_win=     862.96   5.9s  ETA 3m49s
+  [  8/48]  osc2.detune_c                  K=128  V_full=      12145  V_win=     3769.6   5.9s  ETA 3m45s
+  [  9/48]  osc2.detune_f                  K=128  V_full=     9137.8  V_win=     2715.8   5.7s  ETA 3m39s
+  [ 10/48]  osc2.octave                    K=128  V_full=     6511.7  V_win=       2006   5.7s  ETA 3m34s
+  [ 11/48]  mix.osc1                       K=128  V_full=     5043.6  V_win=     1601.2   5.9s  ETA 3m29s
+  [ 12/48]  mix.osc2                       K=128  V_full=     2700.3  V_win=     862.96   5.8s  ETA 3m24s
+  [ 13/48]  mix.noise                      K=128  V_full=      29854  V_win=     9188.9   5.8s  ETA 3m18s
+  [ 14/48]  amp.attack                     K=128  V_full=      48785  V_win=       5375   5.8s  ETA 3m13s
+  [ 15/48]  amp.decay                      K=128  V_full=     3923.1  V_win=     25.846   5.9s  ETA 3m08s
+  [ 16/48]  amp.sustain                    K=128  V_full=      11559  V_win=     27.798   5.7s  ETA 3m02s
+  [ 17/48]  amp.release                    K=128  V_full=          0  V_win=          0   5.8s  ETA 2m57s
+  [ 18/48]  mod.attack                     K=128  V_full=     3810.1  V_win=     1096.9   5.8s  ETA 2m51s
+  [ 19/48]  mod.decay                      K=128  V_full=     1252.1  V_win=     25.433   5.9s  ETA 2m46s
+  [ 20/48]  mod.sustain                    K=128  V_full=     2925.5  V_win=      25.17   5.8s  ETA 2m40s
+  [ 21/48]  mod.release                    K=128  V_full=          0  V_win=          0   5.8s  ETA 2m34s
+  [ 22/48]  flt.cutoff                     K=128  V_full=      30808  V_win=     8798.1   5.7s  ETA 2m29s
+  [ 23/48]  flt.resonance                  K=128  V_full=          0  V_win=          0   5.6s  ETA 2m23s
+  [ 24/48]  flt.type                       K=128  V_full= 1.4804e+06  V_win= 4.9617e+05   5.6s  ETA 2m17s
+  [ 25/48]  flt.env_depth                  K=128  V_full=     9132.5  V_win=     1233.7   5.7s  ETA 2m11s
+  [ 26/48]  flt.lfo2_depth                 K=128  V_full=     3914.4  V_win=     21.537   5.6s  ETA 2m05s
+  [ 27/48]  flt.key_follow                 K=128  V_full=          0  V_win=          0   5.6s  ETA 1m59s
+  [ 28/48]  lfo1.rate                      K=128  V_full=      23392  V_win=     6731.1   5.4s  ETA 1m53s
+  [ 29/48]  lfo1.pitch_depth               K=128  V_full=      14258  V_win=     4220.9   5.5s  ETA 1m48s
+  [ 30/48]  lfo1.amp_depth                 K=128  V_full=     5351.2  V_win=     1542.7   5.4s  ETA 1m42s
+  [ 31/48]  lfo1.wave                      K=128  V_full=     7411.9  V_win=     2107.3   5.5s  ETA 1m36s
+  [ 32/48]  lfo2.rate                      K=128  V_full=     6921.3  V_win=     23.979   5.5s  ETA 1m30s
+  [ 33/48]  lfo2.wave                      K=128  V_full=     273.49  V_win=     8.4426   5.5s  ETA 1m25s
+  [ 34/48]  lfo2.delay                     K=128  V_full=     3378.6  V_win=     938.29   5.6s  ETA 1m19s
+  [ 35/48]  rev.time                       K=128  V_full=      23182  V_win=     3393.2   5.5s  ETA 1m13s
+  [ 36/48]  rev.level                      K=128  V_full=      36431  V_win=      10634   5.8s  ETA 1m07s
+  [ 37/48]  cho.rate                       K=128  V_full=      52195  V_win=      14698   5.5s  ETA 1m02s
+  [ 38/48]  cho.depth                      K=128  V_full=      38685  V_win=      11164   5.6s  ETA 0m56s
+  [ 39/48]  cho.mix                        K=128  V_full=      40768  V_win=      11666   5.5s  ETA 0m50s
+  [ 40/48]  del.time                       K=128  V_full=      58647  V_win=     7560.1   5.4s  ETA 0m45s
+  [ 41/48]  del.feedback                   K=128  V_full=     7628.3  V_win=     26.998   5.5s  ETA 0m39s
+  [ 42/48]  del.mix                        K=128  V_full=      84138  V_win=      17607   5.4s  ETA 0m33s
+  [ 43/48]  dist.drive                     K=128  V_full=     3480.3  V_win=     1068.7   5.6s  ETA 0m28s
+  [ 44/48]  dist.tone                      K=128  V_full=     1548.1  V_win=     465.57   5.6s  ETA 0m22s
+  [ 45/48]  dist.mix                       K=128  V_full=     3469.7  V_win=     1070.4   5.5s  ETA 0m16s
+  [ 46/48]  master.volume                  K=128  V_full=  0.0015903  V_win=          0   5.5s  ETA 0m11s
+  [ 47/48]  master.tune                    K=128  V_full=      27592  V_win=     8363.3   5.6s  ETA 0m05s
+  [ 48/48]  master.lfo3_rate               K=128  V_full=     3163.8  V_win=     812.83   5.6s  ETA 0m00s
+
+  Clips read: 48 x 128   segments below about -60 dBFS: 0
+  rho(V_full_cache, V_canonical) = +0.9999   (cache fidelity)
+  rho(V_window, V_full_cache)    = +0.9106   (five-map aggregate: +0.8449)
+  rho(S, V): canonical +0.8399   full cache +0.8383   window +0.7897
+  rho(S, V_agg): full cache +0.9482   window +0.8885
+
+   #  top-5, full clip (cache)           top-5, window                     
+   1  filter type                        filter type                       
+   2  delay mix                          delay mix                         
+   3  delay time                         chorus rate                       
+   4  chorus rate                        chorus mix                        
+   5  amp env attack                     chorus depth                      
+  Shared by both top-5 lists: 3 of 5
+  Window CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\sobol_variance_K128_win010_100.csv
+  Full   CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\sobol_variance_K128_cachefull.csv
+
+========================================================================
+  FluidSynth: 48 parameters from D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\audio_cache_K128
+========================================================================
+  NOTE: no render-noise floor is subtracted here (the baseline renders
+        are not cached); canonical FluidSynth V subtracts it.
+  [  1/48]  note.pitch_bend                K=128  V_full=      65148  V_win=      35519   5.5s  ETA 4m18s
+  [  2/48]  cc.modulation                  K=128  V_full=      37813  V_win=      18023   5.6s  ETA 4m16s
+  [  3/48]  cc.breath                      K=128  V_full=          0  V_win=          0   5.6s  ETA 4m11s
+  [  4/48]  cc.expression                  K=128  V_full=  9.963e+05  V_win= 3.2863e+05   5.6s  ETA 4m05s
+  [  5/48]  cc.balance                     K=128  V_full=      46380  V_win=      23909   5.6s  ETA 3m59s
+  [  6/48]  cc.pan                         K=128  V_full=      49012  V_win=      27359   6.0s  ETA 3m56s
+  [  7/48]  cc.brightness                  K=128  V_full=          0  V_win=          0   5.7s  ETA 3m51s
+  [  8/48]  cc.resonance                   K=128  V_full=          0  V_win=          0   5.5s  ETA 3m45s
+  [  9/48]  cc.attack_time                 K=128  V_full=          0  V_win=          0   5.7s  ETA 3m40s
+  [ 10/48]  cc.release_time                K=128  V_full=          0  V_win=          0   5.6s  ETA 3m34s
+  [ 11/48]  cc.vib_rate                    K=128  V_full=          0  V_win=          0   5.9s  ETA 3m29s
+  [ 12/48]  cc.vib_depth                   K=128  V_full=          0  V_win=          0   5.6s  ETA 3m23s
+  [ 13/48]  cc.vib_delay                   K=128  V_full=          0  V_win=          0   5.7s  ETA 3m17s
+  [ 14/48]  cc.portamento                  K=128  V_full=          0  V_win=          0   5.7s  ETA 3m12s
+  [ 15/48]  cc.reverb                      K=128  V_full=      30061  V_win=      16370   5.7s  ETA 3m06s
+  [ 16/48]  cc.chorus                      K=128  V_full=      21614  V_win=      15814   5.6s  ETA 3m00s
+  [ 17/48]  cc.tremolo                     K=128  V_full=          0  V_win=          0   5.7s  ETA 2m55s
+  [ 18/48]  cc.phaser                      K=128  V_full=          0  V_win=          0   5.7s  ETA 2m49s
+  [ 19/48]  cc.detune                      K=128  V_full=          0  V_win=          0   5.6s  ETA 2m44s
+  [ 20/48]  gen.vol_attack                 K=128  V_full=      11241  V_win=     7471.5   5.5s  ETA 2m38s
+  [ 21/48]  gen.vol_hold                   K=128  V_full=      19076  V_win=      10927   5.6s  ETA 2m32s
+  [ 22/48]  gen.vol_decay                  K=128  V_full=          0  V_win=          0   5.5s  ETA 2m26s
+  [ 23/48]  gen.vol_sustain                K=128  V_full=          0  V_win=          0   5.5s  ETA 2m20s
+  [ 24/48]  gen.vol_release                K=128  V_full=      35007  V_win=          0   5.5s  ETA 2m14s
+  [ 25/48]  gen.attenuation                K=128  V_full= 1.0393e+06  V_win= 3.5415e+05   5.6s  ETA 2m09s
+  [ 26/48]  gen.mod_attack                 K=128  V_full=      10113  V_win=     7335.2   5.5s  ETA 2m03s
+  [ 27/48]  gen.mod_hold                   K=128  V_full=      16235  V_win=      11226   5.5s  ETA 1m57s
+  [ 28/48]  gen.mod_decay                  K=128  V_full=      29714  V_win=      16506   5.4s  ETA 1m52s
+  [ 29/48]  gen.mod_sustain                K=128  V_full=          0  V_win=          0   5.5s  ETA 1m46s
+  [ 30/48]  gen.mod_release                K=128  V_full=     7872.7  V_win=          0   5.5s  ETA 1m40s
+  [ 31/48]  gen.filter_fc                  K=128  V_full=      56874  V_win=      30376   5.5s  ETA 1m35s
+  [ 32/48]  gen.filter_q                   K=128  V_full= 4.1887e+05  V_win= 1.3783e+05   5.6s  ETA 1m29s
+  [ 33/48]  gen.mod_env_flt                K=128  V_full= 1.4126e+06  V_win= 4.9204e+05   5.8s  ETA 1m24s
+  [ 34/48]  gen.mod_lfo_flt                K=128  V_full=      46316  V_win=      23258   5.8s  ETA 1m18s
+  [ 35/48]  gen.mod_lfo_freq               K=128  V_full=          0  V_win=          0   5.6s  ETA 1m12s
+  [ 36/48]  gen.mod_lfo_dly                K=128  V_full=          0  V_win=          0   5.5s  ETA 1m07s
+  [ 37/48]  gen.vib_lfo_freq               K=128  V_full=      38131  V_win=      18252   5.6s  ETA 1m01s
+  [ 38/48]  gen.vib_lfo_dly                K=128  V_full=      24425  V_win=      12525   5.5s  ETA 0m55s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 39/48]  gen.mod_lfo_pit                K=128  V_full= 6.1594e+05  V_win= 2.4889e+05   5.6s  ETA 0m50s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 40/48]  gen.vib_lfo_pit                K=128  V_full= 6.1579e+05  V_win=  2.489e+05   5.5s  ETA 0m44s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 41/48]  gen.mod_env_pit                K=128  V_full= 1.5293e+06  V_win= 5.3263e+05   5.6s  ETA 0m39s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 42/48]  gen.coarse_tune                K=128  V_full= 1.5353e+06  V_win= 5.3253e+05   5.5s  ETA 0m33s
+  [ 43/48]  gen.fine_tune                  K=128  V_full=      56328  V_win=      29062   5.8s  ETA 0m27s
+  [ 44/48]  gen.scale_tuning               K=128  V_full=          0  V_win=          0   5.6s  ETA 0m22s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  [ 45/48]  gen.mod_lfo_vol                K=128  V_full= 6.4252e+05  V_win= 1.8611e+05   5.6s  ETA 0m16s
+  [ 46/48]  gen.reverb_send                K=128  V_full=      36922  V_win=      17136   5.5s  ETA 0m11s
+  [ 47/48]  gen.chorus_send                K=128  V_full=      27080  V_win=      15228   5.5s  ETA 0m05s
+  [ 48/48]  gen.sample_start               K=128  V_full= 7.3309e+05  V_win= 2.1904e+05   5.5s  ETA 0m00s
+
+  Clips read: 48 x 128   segments below about -60 dBFS: 304
+  rho(V_full_cache, V_canonical) = +0.9998   (cache fidelity)
+  rho(V_window, V_full_cache)    = +0.9728   (five-map aggregate: +0.9526)
+  rho(S, V): canonical +0.9909   full cache +0.9905   window +0.9482
+  rho(S, V_agg): full cache +0.9944   window +0.9482
+
+   #  top-5, full clip (cache)           top-5, window                     
+   1  coarse tune (SF2)                  mod-env to pitch (SF2)            
+   2  mod-env to pitch (SF2)             coarse tune (SF2)                 
+   3  mod-env to filter (SF2)            mod-env to filter (SF2)           
+   4  attenuation (SF2)                  attenuation (SF2)                 
+   5  expression (CC)                    expression (CC)                   
+  Shared by both top-5 lists: 5 of 5
+  Window CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\sobol_variance_K128_win010_100.csv
+  Full   CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\sobol_variance_K128_cachefull.csv
+
+========================================================================
+  Summary, window 0.10-1.00 s (re-normalised)
+========================================================================
+  backend       n  fidelity  win/full  S/V full  S/V win  top-5
+  TorchSynth   76   +0.9873   +0.8327   +0.9472  +0.7663    3/5
+  Pyo          51   +0.9393   +0.9705   +0.7945  +0.7877    5/5
+  Pedalboard   55   +0.9997   +0.9230   +0.9184  +0.8557    4/5
+  Csound       48   +0.9999   +0.9106   +0.8383  +0.7897    3/5
+  FluidSynth   48   +0.9998   +0.9728   +0.9905  +0.9482    5/5
+
+  Summary CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\window_reanalysis_K128_win010_100.csv
+
+  RUN END  2026-12-03T00:08:35  (duration 25m57s)

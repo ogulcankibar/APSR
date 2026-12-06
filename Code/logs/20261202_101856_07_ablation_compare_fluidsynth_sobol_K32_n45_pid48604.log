@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_101856_07_ablation_compare_fluidsynth_sobol_K32_n45_pid48604.log
+  started  : 2026-12-02T10:18:56
+  script   : 07_ablation_compare  (tag: fluidsynth_sobol_K32_n45)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sobol --suffix _K32_n45 --base _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_101856_07_ablation_compare_fluidsynth_sobol_K32_n45_pid48604.log
+
+========================================================================
+  FluidSynth — sobol ablation '_K32_n45' vs base '_K32'  (n = 48)
+========================================================================
+  Spearman rho = +0.9855    Kendall tau = +0.9406
+
+   #  base top-5                         ablation top-5                    
+   1  coarse tune (SF2)        1.104e+06  coarse tune (SF2)        1.154e+06
+   2  mod-env to pitch (SF2)   1.084e+06  mod-env to pitch (SF2)   1.15e+06
+   3  mod-env to filter (SF2)  1.022e+06  mod-env to filter (SF2)  1.064e+06
+   4  attenuation (SF2)        7.962e+05  attenuation (SF2)        8.781e+05
+   5  expression (CC)          7.621e+05  expression (CC)          8.337e+05
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  vol-env decay (SF2)              39.5    27.0   +12.5     8.1436e-25          16114
+  vol-env release (SF2)            20.0    16.0    +4.0          34400          50016
+  pitch bend                       15.0    19.0    -4.0          45049          39104
+  fine tune (SF2)                  12.0    15.0    -3.0          54643          50402
+  chorus send (SF2)                21.0    24.0    -3.0          30326          22472
+  filter Q (SF2)                   10.0     7.0    +3.0     4.0878e+05     4.3542e+05
+  mod-env attack (SF2)             29.0    31.0    -2.0          10038         9084.1
+  modulation wheel (CC)            18.0    20.0    -2.0          36976          39038
+  vib-LFO delay (SF2)              25.0    23.0    +2.0          22349          23753
+  mod-LFO to filter (SF2)          16.0    14.0    +2.0          43876          55262
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sobol_K32_n45.csv
+
+  RUN END  2026-12-02T10:18:56  (duration 0m00s)

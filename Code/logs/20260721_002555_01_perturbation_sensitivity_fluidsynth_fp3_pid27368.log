@@ -1,0 +1,13 @@
+﻿======================================================================
+  RUN LOG  20260721_002555_01_perturbation_sensitivity_fluidsynth_fp3_pid27368.log
+  started  : 2026-07-21T00:25:55
+  script   : 01_perturbation_sensitivity  (tag: fluidsynth_fp3)
+  argv     : 01_perturbation_sensitivity.py --synth fluidsynth --floor-pairs 3 --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260721_002555_01_perturbation_sensitivity_fluidsynth_fp3_pid27368.log
+
+
+  RUN END  2026-07-21T00:30:08  (duration 4m13s)

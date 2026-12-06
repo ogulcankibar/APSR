@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000848_07_ablation_compare_torchsynth_sweep_nocond_pid49088.log
+  started  : 2026-12-03T00:08:48
+  script   : 07_ablation_compare  (tag: torchsynth_sweep_nocond)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sweep --suffix _nocond
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000848_07_ablation_compare_torchsynth_sweep_nocond_pid49088.log
+
+========================================================================
+  TorchSynth — sweep ablation '_nocond' vs base 'canonical'  (n = 76)
+========================================================================
+  Spearman rho = +0.9801    Kendall tau = +0.9137
+
+   #  base top-5                         ablation top-5                    
+   1  osc-2 tuning               0.8764  osc-2 tuning               0.6849
+   2  osc-2 mod depth            0.7939  osc-2 mod depth            0.6641
+   3  env-1 release              0.6351  env-1 release              0.5626
+   4  env-2 release              0.6351  env-2 release              0.5626
+   5  LFO-1 level env release     0.501  LFO-1 level env release    0.4948
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  env-1 sustain                    43.5    27.5   +16.0        0.03212        0.07038
+  env-2 sustain                    43.5    27.5   +16.0        0.03212        0.07038
+  LFO-1 level env sustain          55.5    43.5   +12.0       0.012578       0.037719
+  LFO-2 level env sustain          55.5    43.5   +12.0       0.012578       0.037719
+  env-1 decay                      57.5    49.5    +8.0        0.00736        0.02468
+  env-2 decay                      57.5    49.5    +8.0        0.00736        0.02468
+  LFO-2 rev-saw mix                47.5    53.5    -6.0       0.022407       0.024039
+  LFO-1 initial phase              33.5    39.5    -6.0       0.042465       0.046457
+  LFO-2 initial phase              33.5    39.5    -6.0       0.042465       0.046457
+  LFO-1 rev-saw mix                47.5    53.5    -6.0       0.022407       0.024039
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sweep_nocond.csv
+
+  RUN END  2026-12-03T00:08:48  (duration 0m00s)

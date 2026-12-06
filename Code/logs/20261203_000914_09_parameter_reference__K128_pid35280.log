@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20261203_000914_09_parameter_reference__K128_pid35280.log
+  started  : 2026-12-03T00:09:14
+  script   : 09_parameter_reference  (tag: _K128)
+  argv     : 09_parameter_reference.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000914_09_parameter_reference__K128_pid35280.log
+
+  [TorchSynth] 76 parameters (12 inert, 0 with a mute transition)
+  [Pyo] 51 parameters (25 inert, 0 with a mute transition)
+  [Pedalboard] 55 parameters (3 inert, 0 with a mute transition)
+  [Csound] 48 parameters (4 inert, 0 with a mute transition)
+  [FluidSynth] 48 parameters (18 inert, 6 with a mute transition)
+
+  278 parameters across 5 backends
+  CSV      -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\parameter_reference.csv
+  Markdown -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\PARAMETERS.md
+
+  RUN END  2026-12-03T00:09:14  (duration 0m00s)

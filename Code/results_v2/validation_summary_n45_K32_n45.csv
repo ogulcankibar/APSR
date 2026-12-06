@@ -1,0 +1,5 @@
+synth,n_params,spearman_rho,p_value,spearman_rho_agg,p_value_agg
+torchsynth,76,0.985310,1.484204e-58,0.924584,9.673571e-33
+pedalboard,55,0.922500,1.446839e-23,0.944653,2.557773e-27
+csound,48,0.842683,5.890374e-14,0.934673,2.725040e-22
+fluidsynth,48,0.987960,6.180307e-39,0.993412,6.207080e-45

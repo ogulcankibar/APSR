@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000853_07_ablation_compare_pyo_sobol_K32_rep2_pid43380.log
+  started  : 2026-12-03T00:08:53
+  script   : 07_ablation_compare  (tag: pyo_sobol_K32_rep2)
+  argv     : 07_ablation_compare.py --synth pyo --kind sobol --suffix _K32_rep2 --base _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000853_07_ablation_compare_pyo_sobol_K32_rep2_pid43380.log
+
+========================================================================
+  Pyo — sobol ablation '_K32_rep2' vs base '_K32'  (n = 51)
+========================================================================
+  Spearman rho = +0.8817    Kendall tau = +0.7286
+
+   #  base top-5                         ablation top-5                    
+   1  filter type              1.667e+06  filter type              1.673e+06
+   2  amp env release          1.413e+06  amp env release          1.421e+06
+   3  filter resonance         4.091e+05  filter resonance         4.088e+05
+   4  delay mix                2.447e+05  delay mix                2.466e+05
+   5  master volume            1.921e+05  master volume            1.901e+05
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  mod env sustain                  51.0    31.0   +20.0          97392     1.0206e+05
+  distortion input gain            27.0    46.0   -19.0     1.0537e+05          98881
+  delay time                       43.0    28.0   +15.0     1.0038e+05     1.0415e+05
+  LFO-1 waveform                   37.0    50.0   -13.0     1.0207e+05          96936
+  reverb damping                   35.0    47.0   -12.0     1.0256e+05          97866
+  LFO-2 flt depth                  32.0    44.0   -12.0     1.0462e+05          99202
+  distortion slope                 29.0    19.0   +10.0     1.0505e+05     1.0792e+05
+  distortion drive                 26.0    36.0   -10.0     1.0549e+05     1.0116e+05
+  filter key follow                47.0    37.0   +10.0          99805     1.0105e+05
+  chorus feedback                  45.0    35.0   +10.0     1.0017e+05     1.0131e+05
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\ablation_compare_sobol_K32_rep2.csv
+
+  RUN END  2026-12-03T00:08:53  (duration 0m00s)

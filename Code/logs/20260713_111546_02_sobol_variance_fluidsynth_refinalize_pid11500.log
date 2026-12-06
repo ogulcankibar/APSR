@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20260713_111546_02_sobol_variance_fluidsynth_refinalize_pid11500.log
+  started  : 2026-07-13T11:15:46
+  script   : 02_sobol_variance  (tag: fluidsynth_refinalize)
+  argv     : 02_sobol_variance.py --refinalize --synth fluidsynth
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_111546_02_sobol_variance_fluidsynth_refinalize_pid11500.log
+
+  Refinalized 48 parameters (no rendering). Top-5 by V:
+    1. cc.expression                V=7.201e+05
+    2. cc.pan                       V=53584
+    3. cc.balance                   V=50598
+    4. note.pitch_bend              V=44111
+    5. gen.sample_start             V=37710
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\sobol_variance.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_sobol_variance_top15.png
+
+  RUN END  2026-07-13T11:15:46  (duration 0m00s)

@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_104419_07_ablation_compare_torchsynth_sobol_K32_n81_pid47880.log
+  started  : 2026-12-02T10:44:19
+  script   : 07_ablation_compare  (tag: torchsynth_sobol_K32_n81)
+  argv     : 07_ablation_compare.py --synth torchsynth --kind sobol --suffix _K32_n81 --base _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_104419_07_ablation_compare_torchsynth_sobol_K32_n81_pid47880.log
+
+========================================================================
+  TorchSynth — sobol ablation '_K32_n81' vs base '_K32'  (n = 76)
+========================================================================
+  Spearman rho = +0.9830    Kendall tau = +0.9203
+
+   #  base top-5                         ablation top-5                    
+   1  osc-2 tuning             4.917e+05  osc-2 tuning             5.491e+05
+   2  osc-2 mod depth          4.457e+05  osc-2 mod depth          4.459e+05
+   3  env-1 release            4.388e+05  env-1 release            2.914e+05
+   4  env-2 release            4.388e+05  env-2 release            2.914e+05
+   5  LFO-1 level env release  3.082e+05  LFO-1 level env release  2.019e+05
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  LFO-1 level env curve            29.5    43.5   -14.0         2555.3         1791.7
+  LFO-2 level env curve            29.5    43.5   -14.0         2555.3         1791.7
+  LFO-2 level env attack           20.5    29.5    -9.0         4439.3         3007.7
+  LFO-1 level env attack           20.5    29.5    -9.0         4439.3         3007.7
+  LFO-1 rate env release           35.5    27.5    +8.0         1843.8         3119.6
+  LFO-2 rate env release           35.5    27.5    +8.0         1843.8         3119.6
+  LFO-1 rate env attack            37.5    31.5    +6.0         1638.4         2566.1
+  env-1 curve                      16.5    22.5    -6.0         8271.8         5618.6
+  LFO-2 rate env attack            37.5    31.5    +6.0         1638.4         2566.1
+  env-2 curve                      16.5    22.5    -6.0         8271.8         5618.6
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\ablation_compare_sobol_K32_n81.csv
+
+  RUN END  2026-12-02T10:44:19  (duration 0m00s)

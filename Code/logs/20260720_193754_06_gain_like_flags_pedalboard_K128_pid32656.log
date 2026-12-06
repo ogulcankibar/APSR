@@ -1,0 +1,25 @@
+﻿======================================================================
+  RUN LOG  20260720_193754_06_gain_like_flags_pedalboard_K128_pid32656.log
+  started  : 2026-07-20T19:37:54
+  script   : 06_gain_like_flags  (tag: pedalboard_K128)
+  argv     : 06_gain_like_flags.py --synth pedalboard
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260720_193754_06_gain_like_flags_pedalboard_K128_pid32656.log
+  Cache   : audio_cache_K128   silence peak < 0.001   spread tol 0.001
+
+======================================================================
+  Pedalboard  (56 parameters, 7168 clips scanned in 112s)
+======================================================================
+  Parameters with >=1 silent clip: 0
+  parameter              n_silent       spread     S_i  S_rk  flag
+
+  Gain-like excluded: none
+  Timbre-only top-5 : flt.mode=1.000 | flt.cutoff=0.420 | del.time=0.370 | del.mix=0.309 | master.tune=0.307
+  rho(timbre-only, full restricted to kept) = +1.0000
+  Flags  CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\gain_like_flags.csv
+  Timbre CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\timbre_only_ranking.csv
+
+  RUN END  2026-07-20T19:39:49  (duration 1m54s)

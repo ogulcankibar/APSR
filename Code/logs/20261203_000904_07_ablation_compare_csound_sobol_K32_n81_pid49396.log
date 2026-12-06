@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000904_07_ablation_compare_csound_sobol_K32_n81_pid49396.log
+  started  : 2026-12-03T00:09:04
+  script   : 07_ablation_compare  (tag: csound_sobol_K32_n81)
+  argv     : 07_ablation_compare.py --synth csound --kind sobol --suffix _K32_n81 --base _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000904_07_ablation_compare_csound_sobol_K32_n81_pid49396.log
+
+========================================================================
+  Csound — sobol ablation '_K32_n81' vs base '_K32'  (n = 48)
+========================================================================
+  Spearman rho = +0.9948    Kendall tau = +0.9541
+
+   #  base top-5                         ablation top-5                    
+   1  filter type              1.574e+06  filter type              1.38e+06
+   2  delay mix                7.64e+04  delay mix                7.592e+04
+   3  delay time               5.946e+04  delay time               5.963e+04
+   4  chorus rate              5.246e+04  chorus rate              5.255e+04
+   5  amp env attack           5.174e+04  amp env attack           5.181e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  filter key follow                46.5    43.0    +3.5     1.1664e-25         293.33
+  LFO-1 amp depth                  26.0    29.0    -3.0         5452.9         5603.1
+  osc-1 octave                     18.0    15.0    +3.0          11561          20214
+  mod env sustain                  37.0    40.0    -3.0         3033.4         2494.5
+  mixer noise level                 9.0     7.0    +2.0          34466          41035
+  LFO-1 waveform                   23.0    21.0    +2.0         7547.1         8830.4
+  filter env depth                 20.0    22.0    -2.0         9571.6         8619.7
+  amp env sustain                  17.0    19.0    -2.0          11986          12077
+  reverb time                      12.0    14.0    -2.0          25218          25134
+  osc-1 detune (fine)              15.0    17.0    -2.0          14449          17843
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\ablation_compare_sobol_K32_n81.csv
+
+  RUN END  2026-12-03T00:09:04  (duration 0m00s)

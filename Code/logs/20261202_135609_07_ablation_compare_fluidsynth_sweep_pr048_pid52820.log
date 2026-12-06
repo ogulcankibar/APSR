@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_135609_07_ablation_compare_fluidsynth_sweep_pr048_pid52820.log
+  started  : 2026-12-02T13:56:09
+  script   : 07_ablation_compare  (tag: fluidsynth_sweep_pr048)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sweep --suffix _pr048
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_135609_07_ablation_compare_fluidsynth_sweep_pr048_pid52820.log
+
+========================================================================
+  FluidSynth — sweep ablation '_pr048' vs base 'canonical'  (n = 48)
+========================================================================
+  Spearman rho = +0.8657    Kendall tau = +0.7850
+
+   #  base top-5                         ablation top-5                    
+   1  coarse tune (SF2)          0.9167  attenuation (SF2)          0.9053
+   2  mod-env to pitch (SF2)     0.9115  coarse tune (SF2)          0.8754
+   3  attenuation (SF2)          0.7579  mod-env to pitch (SF2)     0.8683
+   4  mod-LFO to volume (SF2)    0.7063  mod-LFO to volume (SF2)    0.6656
+   5  mod-env to filter (SF2)    0.5472  mod-env to filter (SF2)    0.6335
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  vol-env sustain (SF2)            39.5    10.0   +29.5              0         0.2844
+  mod-env decay (SF2)              16.0    40.0   -24.0        0.11625              0
+  sample start (SF2)                9.0    24.0   -15.0        0.24839       0.078749
+  mod-env hold (SF2)               25.0    40.0   -15.0       0.052787              0
+  mod-env sustain (SF2)            39.5    26.0   +13.5              0       0.064849
+  vol-env decay (SF2)              39.5    28.0   +11.5              0       0.029815
+  vol-env release (SF2)            13.0     7.0    +6.0        0.14915        0.48128
+  vol-env hold (SF2)               26.0    31.0    -5.0       0.044497       0.007489
+  pitch bend                       22.0    17.0    +5.0       0.082292        0.13354
+  mod-env release (SF2)            27.0    23.0    +4.0       0.038665       0.096285
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sweep_pr048.csv
+
+  RUN END  2026-12-02T13:56:09  (duration 0m00s)

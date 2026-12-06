@@ -1,0 +1,37 @@
+﻿======================================================================
+  RUN LOG  20260720_173854_01_perturbation_sensitivity_pyo_refinalize_pid20988.log
+  started  : 2026-07-20T17:38:54
+  script   : 01_perturbation_sensitivity  (tag: pyo_refinalize)
+  argv     : 01_perturbation_sensitivity.py --synth pyo --refinalize
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260720_173854_01_perturbation_sensitivity_pyo_refinalize_pid20988.log
+
+
+======================================================================
+  Pyo — top-15 by S_i (magnitude)
+======================================================================
+    #  parameter                        S_i  S_shape     nm_rms  nm_log_stft  nm_log_mel    nm_mfcc  nm_centroid
+    1  amp.release                   0.9544   0.4077     0.9692     0.9132     1.0000     1.0000     0.8894
+    2  flt.type                      0.6000   0.2951     1.0000     1.0000     0.0000     0.0000     1.0000
+    3  flt.resonance                 0.4307   0.3326     0.0728     0.4905     0.5987     0.5780     0.4135
+    4  del.mix                       0.2863   0.2004     0.0741     0.4013     0.4518     0.4190     0.0854
+    5  del.time                      0.2231   0.0154     0.0494     0.3311     0.3726     0.3313     0.0313
+    6  dist.mix                      0.0346   0.0556     0.0185     0.0000     0.0000     0.0000     0.1544
+    7  master.volume                 0.0311   0.1040     0.0331     0.0000     0.0000     0.0000     0.1226
+    8  flt.cutoff                    0.0259   0.1574     0.0453     0.0000     0.0000     0.0000     0.0842
+    9  amp.attack                    0.0253   0.1758     0.0413     0.0000     0.0000     0.0000     0.0852
+   10  mod.attack                    0.0193   0.1794     0.0450     0.0000     0.0000     0.0000     0.0516
+   11  mix.noise                     0.0165   0.1444     0.0222     0.0000     0.0000     0.0000     0.0602
+   12  flt.env_depth                 0.0128   0.1201     0.0317     0.0000     0.0000     0.0000     0.0322
+   13  mod.depth                     0.0123   0.1133     0.0286     0.0000     0.0000     0.0000     0.0331
+   14  osc2.detune_c                 0.0113   0.1897     0.0272     0.0000     0.0000     0.0000     0.0292
+   15  osc1.detune_f                 0.0087   0.1470     0.0261     0.0000     0.0000     0.0000     0.0175
+
+  Refinalized 56 parameters (no rendering).
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\perturbation_sensitivity.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pyo_perturbation_top15.png
+
+  RUN END  2026-07-20T17:38:55  (duration 0m00s)

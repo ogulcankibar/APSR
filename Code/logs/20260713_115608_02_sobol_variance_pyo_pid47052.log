@@ -1,0 +1,48 @@
+﻿======================================================================
+  RUN LOG  20260713_115608_02_sobol_variance_pyo_pid47052.log
+  started  : 2026-07-13T11:56:08
+  script   : 02_sobol_variance  (tag: pyo)
+  argv     : 02_sobol_variance.py --synth pyo
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_115608_02_sobol_variance_pyo_pid47052.log
+
+  [INFO] Existing checkpoint deleted (fresh run; use --resume to keep it).
+
+WxPython is not found for the current python version.
+Pyo will use a minimal GUI toolkit written with Tkinter (if available).
+This toolkit has limited functionnalities and is no more
+maintained or updated. If you want to use all of pyo's
+GUI features, you should install WxPython, available here:
+http://www.wxpython.org/
+
+======================================================================
+  Test 2 — Sobol Output-Variance Validation (V_i)
+  Synth        : Pyo  (56 analysed / 56 total parameters)
+  Sobol K      : 128 deterministic quasi-uniform values (same set for every parameter)
+  Conditioning : EBU R128 (-23 LUFS)
+  V_i maps     : log_stft, log_mel, mfcc, rms_env, centroid  (headline: log_stft)
+  Audio cache  : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\audio_cache
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the variance floor)...
+Traceback (most recent call last):
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\pyo_synth.py", line 257, in render
+    s = pyo.Server(sr=self.sample_rate, nchnls=1,
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyo\lib\server.py", line 177, in __init__
+    host_default_in, host_default_out = pa_get_default_devices_from_host(winhost)
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyo\lib\_core.py", line 775, in pa_get_default_devices_from_host
+    os.remove(tempfile)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Ogulcan\\pa_retrieve_host_apis'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\02_sobol_variance.py", line 531, in <module>
+    main()
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\02_sobol_variance.py", line 460, in main
+    base_a = C.condition_clip(np.asarray(synth.render(baseline)))
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\pyo_synth.py", line 334, in render
+    raise RuntimeError(f"Pyo rendering failed: {exc}") from exc
+RuntimeError: Pyo rendering failed: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Ogulcan\\pa_retrieve_host_apis'

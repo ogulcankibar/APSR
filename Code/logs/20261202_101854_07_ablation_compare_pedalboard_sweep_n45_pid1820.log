@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_101854_07_ablation_compare_pedalboard_sweep_n45_pid1820.log
+  started  : 2026-12-02T10:18:54
+  script   : 07_ablation_compare  (tag: pedalboard_sweep_n45)
+  argv     : 07_ablation_compare.py --synth pedalboard --kind sweep --suffix _n45
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_101854_07_ablation_compare_pedalboard_sweep_n45_pid1820.log
+
+========================================================================
+  Pedalboard — sweep ablation '_n45' vs base 'canonical'  (n = 56)
+========================================================================
+  Spearman rho = +0.9691    Kendall tau = +0.8620
+
+   #  base top-5                         ablation top-5                    
+   1  filter mode                     1  filter mode                     1
+   2  filter cutoff              0.4195  filter cutoff              0.3866
+   3  delay time                   0.37  delay time                  0.316
+   4  delay mix                  0.3086  chorus rate                0.2751
+   5  master tune                0.3065  chorus depth               0.2543
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  filter key follow                54.5    42.0   +12.5              0       0.031989
+  osc-1 octave                     21.0    31.0   -10.0        0.15249       0.083619
+  mod env release                  37.0    27.0   +10.0       0.084475       0.092147
+  mod env sustain                  19.0    12.0    +7.0         0.1659        0.15467
+  osc-2 detune (coarse)            12.0    19.0    -7.0        0.20889        0.13541
+  chorus mix                       17.0    11.0    +6.0        0.17224        0.15688
+  LFO-1 pitch depth                42.0    48.0    -6.0       0.042333       0.009316
+  delay feedback                   20.0    14.0    +6.0        0.16406         0.1426
+  osc-1 detune (coarse)            11.0    17.0    -6.0        0.23786        0.13639
+  reverb wet mix                   35.0    29.0    +6.0       0.089507        0.08461
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\ablation_compare_sweep_n45.csv
+
+  RUN END  2026-12-02T10:18:54  (duration 0m00s)

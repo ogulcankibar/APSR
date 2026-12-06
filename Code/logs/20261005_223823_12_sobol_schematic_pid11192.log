@@ -1,0 +1,14 @@
+﻿======================================================================
+  RUN LOG  20261005_223823_12_sobol_schematic_pid11192.log
+  started  : 2026-10-05T22:38:23
+  script   : 12_sobol_schematic
+  argv     : 12_sobol_schematic.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261005_223823_12_sobol_schematic_pid11192.log
+
+  [figure audit] sobol_variance_schematic.png: 82.0 x 60.0 mm, smallest text 8.0 pt -> PASS
+  -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\sobol_variance_schematic.png
+
+  RUN END  2026-10-05T22:38:24  (duration 0m01s)

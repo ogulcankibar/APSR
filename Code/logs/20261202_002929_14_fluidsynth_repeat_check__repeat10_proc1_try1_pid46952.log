@@ -1,0 +1,23 @@
+﻿======================================================================
+  RUN LOG  20261202_002929_14_fluidsynth_repeat_check__repeat10_proc1_try1_pid46952.log
+  started  : 2026-12-02T00:29:29
+  script   : 14_fluidsynth_repeat_check  (tag: _repeat10_proc1_try1)
+  argv     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\14_fluidsynth_repeat_check.py --worker --process-id 1 --attempt 1 --suffix _repeat10 --floor-pairs 3 --baseline-repeats 20 --save-max 10 --params gen.mod_hold gen.mod_decay gen.mod_sustain --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_002929_14_fluidsynth_repeat_check__repeat10_proc1_try1_pid46952.log
+  Normalisation: EBU R128 (-23 LUFS)
+  Process 1 (attempt 1); C-library log silenced
+  Controls     : gen.mod_hold, gen.mod_decay, gen.mod_sustain
+  Floor pairs (log-STFT): 0, 191.8, 190.4;  baseline renders distinct: 8 of 27
+  gen.mod_hold       raw log-STFT mean      121.1   distinct renders  15   abnormal  53   reference abnormal: no     8.8s
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\pyloudnorm\normalize.py:62: UserWarning: Possible clipped samples in output.
+  warnings.warn("Possible clipped samples in output.")
+  gen.mod_decay      raw log-STFT mean      166.3   distinct renders  17   abnormal  47   reference abnormal: yes     8.9s
+  gen.mod_sustain    raw log-STFT mean      90.91   distinct renders  18   abnormal  43   reference abnormal: no     8.8s
+  Process 1 done: 330 renders in 29s -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\repeat_check_renders_repeat10_proc1.csv
+
+  RUN END  2026-12-02T00:30:19  (duration 0m49s)

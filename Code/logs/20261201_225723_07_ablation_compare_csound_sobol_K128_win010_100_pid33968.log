@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261201_225723_07_ablation_compare_csound_sobol_K128_win010_100_pid33968.log
+  started  : 2026-12-01T22:57:23
+  script   : 07_ablation_compare  (tag: csound_sobol_K128_win010_100)
+  argv     : 07_ablation_compare.py --synth csound --kind sobol --suffix _K128_win010_100 --base _K128_cachefull
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261201_225723_07_ablation_compare_csound_sobol_K128_win010_100_pid33968.log
+
+========================================================================
+  Csound — sobol ablation '_K128_win010_100' vs base '_K128_cachefull'  (n = 52)
+========================================================================
+  Spearman rho = +0.9289    Kendall tau = +0.8251
+
+   #  base top-5                         ablation top-5                    
+   1  filter type              1.48e+06  filter type              4.962e+05
+   2  delay mix                8.414e+04  delay mix                1.761e+04
+   3  delay time               5.865e+04  chorus rate              1.47e+04
+   4  chorus rate              5.22e+04  chorus mix               1.167e+04
+   5  amp env attack           4.879e+04  chorus depth             1.116e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  amp env sustain                  18.0    36.0   -18.0          11559         27.798
+  LFO-2 rate                       24.0    41.0   -17.0         6921.3         23.979
+  delay feedback                   22.0    37.0   -15.0         7628.4         26.998
+  filter LFO-2 depth               31.0    42.0   -11.0         3914.4         21.537
+  amp env decay                    30.0    38.0    -8.0         3923.1         25.846
+  amp env attack                    5.0    13.0    -8.0          48786           5375
+  delay time                        3.0    10.0    -7.0          58648         7560.1
+  mixer osc2                       38.5    31.5    +7.0         2700.3         862.96
+  osc-2 level                      38.5    31.5    +7.0         2700.3         862.96
+  osc-2 waveform                   40.0    34.0    +6.0         2257.5         699.92
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\ablation_compare_sobol_K128_win010_100.csv
+
+  RUN END  2026-12-01T22:57:23  (duration 0m00s)

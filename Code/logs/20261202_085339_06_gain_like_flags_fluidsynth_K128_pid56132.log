@@ -1,0 +1,24 @@
+﻿======================================================================
+  RUN LOG  20261202_085339_06_gain_like_flags_fluidsynth_K128_pid56132.log
+  started  : 2026-12-02T08:53:39
+  script   : 06_gain_like_flags  (tag: fluidsynth_K128)
+  argv     : 06_gain_like_flags.py --synth fluidsynth
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_085339_06_gain_like_flags_fluidsynth_K128_pid56132.log
+  Cache   : audio_cache_K128   silence peak < 0.001   close tol 0.05   min frac 0.8
+Traceback (most recent call last):
+  File "D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\06_gain_like_flags.py", line 264, in <module>
+    main()
+  File "D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\06_gain_like_flags.py", line 259, in main
+    analyse_synth(s, args.cache_suffix, args.silence_peak,
+  File "D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\06_gain_like_flags.py", line 155, in analyse_synth
+    n_clips, n_silent, frac_close, spread = scan_parameter(
+  File "D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\06_gain_like_flags.py", line 98, in scan_parameter
+    _, data = wavfile.read(str(wav), mmap=True)
+  File "D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\.venv_parameter\lib\site-packages\scipy\io\wavfile.py", line 647, in read
+    fid = open(filename, 'rb')
+KeyboardInterrupt
+
+  RUN END  2026-12-02T08:54:08  (duration 0m29s)

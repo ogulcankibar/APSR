@@ -1,0 +1,27 @@
+﻿======================================================================
+  RUN LOG  20260714_003316_02_sobol_variance_fluidsynth_worker_pid44808.log
+  started  : 2026-07-14T00:33:16
+  script   : 02_sobol_variance  (tag: fluidsynth_worker)
+  argv     : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\02_sobol_variance.py --worker --synth fluidsynth --n-sobol 64 --device cpu --sf2 <your sf2> --no-export --out-suffix _K64 --resume
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260714_003316_02_sobol_variance_fluidsynth_worker_pid44808.log
+
+Traceback (most recent call last):
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\02_sobol_variance.py", line 544, in <module>
+    main()
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\02_sobol_variance.py", line 438, in main
+    synth = make_synth(args.synth, args.device, args.sf2)
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\02_sobol_variance.py", line 188, in make_synth
+    return FluidSynth(**kw)
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\fluidsynth_synth.py", line 190, in __init__
+    self._sf2    = _resolve_sf2(soundfont_path)
+  File "C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\fluidsynth_synth.py", line 331, in _resolve_sf2
+    raise FileNotFoundError(
+FileNotFoundError: No SoundFont (.sf2) file found.
+  Option 1: FluidSynth(midi_file, soundfont_path='path/to/file.sf2')
+  Option 2: set env var FLUIDSYNTH_SF2=path/to/file.sf2
+
+  RUN END  2026-07-14T00:33:16  (duration 0m00s)

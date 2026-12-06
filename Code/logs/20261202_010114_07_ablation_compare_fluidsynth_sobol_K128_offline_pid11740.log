@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_010114_07_ablation_compare_fluidsynth_sobol_K128_offline_pid11740.log
+  started  : 2026-12-02T01:01:14
+  script   : 07_ablation_compare  (tag: fluidsynth_sobol_K128_offline)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sobol --suffix _K128_offline
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_010114_07_ablation_compare_fluidsynth_sobol_K128_offline_pid11740.log
+
+========================================================================
+  FluidSynth — sobol ablation '_K128_offline' vs base '_K128'  (n = 48)
+========================================================================
+  Spearman rho = +0.6821    Kendall tau = +0.6404
+
+   #  base top-5                         ablation top-5                    
+   1  expression (CC)          7.201e+05  expression (CC)          7.201e+05
+   2  pan (CC)                 5.358e+04  pan (CC)                 5.31e+04
+   3  stereo balance (CC)      5.06e+04  stereo balance (CC)      5.053e+04
+   4  pitch bend               4.411e+04  pitch bend               4.406e+04
+   5  sample start (SF2)       3.771e+04  modulation wheel (CC)    3.673e+04
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  sample start (SF2)                5.0    28.0   -23.0          37710     1.2363e-23
+  scale tuning (SF2)                9.0    28.0   -19.0         1082.3     1.2363e-23
+  mod-LFO rate (SF2)               10.0    28.0   -18.0          634.1     1.2363e-23
+  vibrato delay (CC)               11.0    28.0   -17.0         593.18     1.2363e-23
+  release time (CC)                12.0    28.0   -16.0         563.94     1.2363e-23
+  coarse tune (SF2)                13.0    28.0   -15.0         550.14     1.2363e-23
+  mod-env release (SF2)            14.0    28.0   -14.0         546.53     1.2363e-23
+  vibrato depth (CC)               15.0    28.0   -13.0         540.32     1.2363e-23
+  portamento (CC)                  16.0    28.0   -12.0         530.36     1.2363e-23
+  mod-env hold (SF2)               17.0    28.0   -11.0          294.7     1.2363e-23
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sobol_K128_offline.csv
+
+  RUN END  2026-12-02T01:01:14  (duration 0m00s)

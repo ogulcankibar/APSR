@@ -1,0 +1,27 @@
+﻿======================================================================
+  RUN LOG  20260720_194137_06_gain_like_flags_fluidsynth_K128_pid32016.log
+  started  : 2026-07-20T19:41:37
+  script   : 06_gain_like_flags  (tag: fluidsynth_K128)
+  argv     : 06_gain_like_flags.py --synth fluidsynth
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260720_194137_06_gain_like_flags_fluidsynth_K128_pid32016.log
+  Cache   : audio_cache_K128   silence peak < 0.001   spread tol 0.001
+
+======================================================================
+  FluidSynth  (49 parameters, 6208 clips scanned in 91s)
+======================================================================
+  Parameters with >=1 silent clip: 2
+  parameter              n_silent       spread     S_i  S_rk  flag
+  cc.expression             30/128    3.817e-01   0.418     2  -
+  cc.volume                 15/64     3.817e-01     nan   nan  -
+
+  Gain-like excluded: none
+  Timbre-only top-5 : gen.mod_sustain=1.000 | cc.expression=0.418 | cc.balance=0.104 | cc.pan=0.103 | cc.modulation=0.075
+  rho(timbre-only, full restricted to kept) = +0.8700
+  Flags  CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\gain_like_flags.csv
+  Timbre CSV -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\timbre_only_ranking.csv
+
+  RUN END  2026-07-20T19:43:10  (duration 1m33s)

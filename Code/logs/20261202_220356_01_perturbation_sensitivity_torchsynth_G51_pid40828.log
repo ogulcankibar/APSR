@@ -1,0 +1,126 @@
+﻿======================================================================
+  RUN LOG  20261202_220356_01_perturbation_sensitivity_torchsynth_G51_pid40828.log
+  started  : 2026-12-02T22:03:56
+  script   : 01_perturbation_sensitivity  (tag: torchsynth_G51)
+  argv     : 01_perturbation_sensitivity.py --synth torchsynth --device cuda --n-sweep 51
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_220356_01_perturbation_sensitivity_torchsynth_G51_pid40828.log
+
+  TorchSynth   : keyboard note 69.000, note length 1.0000 s (decoded back from the synth's own parameter ranges)
+======================================================================
+  Perturbation Sensitivity Sweep  (S_i, new_beginning.md §2.1)
+  Synth        : TorchSynth  (76 analysed / 76 total parameters)
+  Trigger      : note 69 (440 Hz), 1.0s, velocity 64  |  clip 3.0s @ 48000 Hz  |  A_note_440Hz.mid
+  Sweep G      : 51  (step = 0.0200)
+  Reference    : in-sweep clip at p_i = 0.5 (background anchor 0.5)
+  Conditioning : EBU R128 (-23 LUFS)
+  Metrics      : rms, log_stft, log_mel, mfcc, centroid  (noise gate: 3.0x render-to-render floor, 1 pair(s))
+  Ablation     : outputs suffixed '_G51'
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the noise floor)...
+  Noise floor  : rms=9e-09, log_stft=0.582, log_mel=0.0953, mfcc=0.0699, centroid=0.0029
+  [  1/76]  adsr1.attack                      rawSTFT=    164.7    1.3s  ETA 1m36s
+  [  2/76]  adsr1.decay                       rawSTFT=    12.29    1.3s  ETA 1m34s
+  [  3/76]  adsr1.sustain                     rawSTFT=    37.48    1.2s  ETA 1m30s
+  [  4/76]  adsr1.release                     rawSTFT=    448.3    1.1s  ETA 1m26s
+  [  5/76]  adsr1.alpha                       rawSTFT=    96.74    1.3s  ETA 1m26s
+  [  6/76]  adsr2.attack                      rawSTFT=    164.7    1.1s  ETA 1m24s
+  [  7/76]  adsr2.decay                       rawSTFT=    12.29    1.2s  ETA 1m23s
+  [  8/76]  adsr2.sustain                     rawSTFT=    37.48    1.1s  ETA 1m21s
+  [  9/76]  adsr2.release                     rawSTFT=    448.3    1.2s  ETA 1m20s
+  [ 10/76]  adsr2.alpha                       rawSTFT=    96.74    1.1s  ETA 1m18s
+  [ 11/76]  lfo1.frequency                    rawSTFT=    96.56    1.2s  ETA 1m17s
+  [ 12/76]  lfo1.mod_depth                    rawSTFT=    81.82    1.3s  ETA 1m17s
+  [ 13/76]  lfo1.initial_phase                rawSTFT=    85.95    1.3s  ETA 1m16s
+  [ 14/76]  lfo1.sin                          rawSTFT=    11.87    1.1s  ETA 1m14s
+  [ 15/76]  lfo1.tri                          rawSTFT=     11.5    1.2s  ETA 1m13s
+  [ 16/76]  lfo1.saw                          rawSTFT=    47.84    1.2s  ETA 1m12s
+  [ 17/76]  lfo1.rsaw                         rawSTFT=    47.53    1.3s  ETA 1m11s
+  [ 18/76]  lfo1.sqr                          rawSTFT=    37.59    1.2s  ETA 1m10s
+  [ 19/76]  lfo1_amp.attack                   rawSTFT=    108.5    1.1s  ETA 1m08s
+  [ 20/76]  lfo1_amp.decay                    rawSTFT=    7.806    1.2s  ETA 1m07s
+  [ 21/76]  lfo1_amp.sustain                  rawSTFT=    21.93    1.3s  ETA 1m06s
+  [ 22/76]  lfo1_amp.release                  rawSTFT=    367.9    1.1s  ETA 1m04s
+  [ 23/76]  lfo1_amp.alpha                    rawSTFT=     55.8    1.1s  ETA 1m03s
+  [ 24/76]  lfo1_rate.attack                  rawSTFT=    85.57    1.1s  ETA 1m02s
+  [ 25/76]  lfo1_rate.decay                   rawSTFT=    36.65    1.2s  ETA 1m00s
+  [ 26/76]  lfo1_rate.sustain                 rawSTFT=    67.06    1.2s  ETA 0m59s
+  [ 27/76]  lfo1_rate.release                 rawSTFT=    46.99    1.2s  ETA 0m58s
+  [ 28/76]  lfo1_rate.alpha                   rawSTFT=       78    1.3s  ETA 0m57s
+  [ 29/76]  lfo2.frequency                    rawSTFT=    96.56    1.1s  ETA 0m56s
+  [ 30/76]  lfo2.mod_depth                    rawSTFT=    81.82    1.3s  ETA 0m55s
+  [ 31/76]  lfo2.initial_phase                rawSTFT=    85.95    1.4s  ETA 0m54s
+  [ 32/76]  lfo2.sin                          rawSTFT=    11.87    1.6s  ETA 0m53s
+  [ 33/76]  lfo2.tri                          rawSTFT=     11.5    1.2s  ETA 0m52s
+  [ 34/76]  lfo2.saw                          rawSTFT=    47.84    1.2s  ETA 0m51s
+  [ 35/76]  lfo2.rsaw                         rawSTFT=    47.53    1.3s  ETA 0m50s
+  [ 36/76]  lfo2.sqr                          rawSTFT=    37.59    1.2s  ETA 0m48s
+  [ 37/76]  lfo2_amp.attack                   rawSTFT=    108.5    1.2s  ETA 0m47s
+  [ 38/76]  lfo2_amp.decay                    rawSTFT=    7.806    1.3s  ETA 0m46s
+  [ 39/76]  lfo2_amp.sustain                  rawSTFT=    21.93    1.5s  ETA 0m45s
+  [ 40/76]  lfo2_amp.release                  rawSTFT=    367.9    1.1s  ETA 0m44s
+  [ 41/76]  lfo2_amp.alpha                    rawSTFT=     55.8    1.2s  ETA 0m42s
+  [ 42/76]  lfo2_rate.attack                  rawSTFT=    85.57    1.3s  ETA 0m41s
+  [ 43/76]  lfo2_rate.decay                   rawSTFT=    36.65    1.1s  ETA 0m40s
+  [ 44/76]  lfo2_rate.sustain                 rawSTFT=    67.06    1.2s  ETA 0m39s
+  [ 45/76]  lfo2_rate.release                 rawSTFT=    46.99    1.2s  ETA 0m37s
+  [ 46/76]  lfo2_rate.alpha                   rawSTFT=       78    1.5s  ETA 0m36s
+  [ 47/76]  mixer.vco1                        rawSTFT=    72.82    1.2s  ETA 0m35s
+  [ 48/76]  mixer.vco2                        rawSTFT=    167.1    1.2s  ETA 0m34s
+  [ 49/76]  mixer.noise                       rawSTFT=      214    1.3s  ETA 0m33s
+  [ 50/76]  mm.adsr1_vco1p                    rawSTFT=        0    1.2s  ETA 0m31s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 51/76]  mm.adsr1_vco1a                    rawSTFT=     51.8    1.2s  ETA 0m30s
+  [ 52/76]  mm.adsr1_vco2p                    rawSTFT=        0    1.2s  ETA 0m29s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 53/76]  mm.adsr1_vco2a                    rawSTFT=    53.67    1.3s  ETA 0m28s
+  [ 54/76]  mm.adsr1_noisea                   rawSTFT=2.357e-09    1.4s  ETA 0m27s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 55/76]  mm.adsr2_vco1p                    rawSTFT=        0    1.2s  ETA 0m25s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 56/76]  mm.adsr2_vco1a                    rawSTFT=     51.8    1.2s  ETA 0m24s
+  [ 57/76]  mm.adsr2_vco2p                    rawSTFT=        0    1.3s  ETA 0m23s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 58/76]  mm.adsr2_vco2a                    rawSTFT=    53.67    1.2s  ETA 0m22s
+  [ 59/76]  mm.adsr2_noisea                   rawSTFT=2.357e-09    1.2s  ETA 0m20s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 60/76]  mm.lfo1_vco1p                     rawSTFT=        0    1.1s  ETA 0m19s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 61/76]  mm.lfo1_vco1a                     rawSTFT=    29.31    1.2s  ETA 0m18s
+  [ 62/76]  mm.lfo1_vco2p                     rawSTFT=        0    1.4s  ETA 0m17s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 63/76]  mm.lfo1_vco2a                     rawSTFT=    39.94    1.1s  ETA 0m15s
+  [ 64/76]  mm.lfo1_noisea                    rawSTFT=        0    1.2s  ETA 0m14s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 65/76]  mm.lfo2_vco1p                     rawSTFT=        0    1.3s  ETA 0m13s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 66/76]  mm.lfo2_vco1a                     rawSTFT=    29.31    1.3s  ETA 0m12s
+  [ 67/76]  mm.lfo2_vco2p                     rawSTFT=        0    1.3s  ETA 0m11s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 68/76]  mm.lfo2_vco2a                     rawSTFT=    39.94    1.3s  ETA 0m09s
+  [ 69/76]  mm.lfo2_noisea                    rawSTFT=        0    1.1s  ETA 0m08s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 70/76]  vco1.tuning                       rawSTFT=    156.1    1.2s  ETA 0m07s
+  [ 71/76]  vco1.mod_depth                    rawSTFT=    115.5    1.2s  ETA 0m06s
+  [ 72/76]  vco1.initial_phase                rawSTFT=    123.3    1.2s  ETA 0m04s
+  [ 73/76]  vco2.tuning                       rawSTFT=     1169    1.2s  ETA 0m03s
+  [ 74/76]  vco2.mod_depth                    rawSTFT=    893.4    1.4s  ETA 0m02s
+  [ 75/76]  vco2.initial_phase                rawSTFT=    188.6    1.1s  ETA 0m01s
+  [ 76/76]  vco2.shape                        rawSTFT=    141.6    1.2s  ETA 0m00s
+
+======================================================================
+  TorchSynth — top-15 by S_i (magnitude)
+======================================================================
+    #  parameter                        S_i  S_shape     nm_rms  nm_log_stft  nm_log_mel    nm_mfcc  nm_centroid
+    1  vco2.tuning                   0.8745   0.3843     1.0000     1.0000     1.0000     1.0000     0.3725
+    2  vco2.mod_depth                0.8054   0.3440     0.9081     0.7643     0.6865     0.6705     0.9975
+    3  adsr1.release                 0.6317   0.4442     0.7864     0.3836     0.6257     0.6973     0.6658
+    4  adsr2.release                 0.6317   0.4442     0.7864     0.3836     0.6257     0.6973     0.6658
+    5  lfo2_amp.release              0.4996   0.4747     0.3866     0.3148     0.5362     0.5946     0.6656
+    6  lfo1_amp.release              0.4996   0.4747     0.3866     0.3148     0.5362     0.5946     0.6656
+    7  vco2.initial_phase            0.4273   0.2913     0.9542     0.1614     0.1355     0.1459     0.7398
+    8  vco1.initial_phase            0.4103   0.2779     0.9543     0.1055     0.1202     0.1326     0.7388
+    9  vco1.tuning                   0.3771   0.5065     0.6530     0.1336     0.3450     0.3598     0.3941
+   10  vco1.mod_depth                0.3679   0.3159     0.9945     0.0988     0.2032     0.2118     0.3312
+   11  mixer.vco2                    0.3203   0.1717     0.3948     0.1430     0.1557     0.1764     0.7317
+   12  mixer.noise                   0.2942   0.0692     0.1636     0.1831     0.0634     0.0610     1.0000
+   13  mixer.vco1                    0.1920   0.4837     0.3614     0.0623     0.0635     0.0715     0.4011
+   14  mm.adsr1_vco1a                0.1328   0.3587     0.2302     0.0443     0.0455     0.0511     0.2927
+   15  mm.adsr2_vco1a                0.1328   0.3587     0.2302     0.0443     0.0455     0.0511     0.2927
+
+  Completed in 1m34s  (76 parameters x 51 renders)
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\perturbation_sensitivity_G51.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\torchsynth_perturbation_top15_G51.png
+
+  RUN END  2026-12-02T22:05:31  (duration 1m34s)

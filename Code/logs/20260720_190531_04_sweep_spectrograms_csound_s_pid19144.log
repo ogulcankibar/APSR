@@ -1,0 +1,39 @@
+﻿======================================================================
+  RUN LOG  20260720_190531_04_sweep_spectrograms_csound_s_pid19144.log
+  started  : 2026-07-20T19:05:31
+  script   : 04_sweep_spectrograms  (tag: csound_s)
+  argv     : 04_sweep_spectrograms.py --synth csound
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260720_190531_04_sweep_spectrograms_csound_s_pid19144.log
+============================================================
+  Sweep Spectrogram Grids
+  Rank-1 by    : S_i
+  Sweep values : [0.0, 0.25, 0.5, 0.75, 1.0]
+  Synthesizers : ['csound']
+============================================================
+
+============================================================
+  Csound  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): flt.type   S_i=1
+  Initialising Csound ...
+  CsoundSynth(n_parameters=52, sr=48000, midi_note=69, duration=1.00s)
+  Rendering 5 audio clips (param_idx=25) ...
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+    p=0.00  RMS=0.06268
+    p=0.25  RMS=0.06268
+    p=0.50  RMS=0.04527
+    p=0.75  RMS=0.04527
+    p=1.00  RMS=0.04527
+  Saved: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\csound_sweep_spectrograms.png
+
+============================================================
+  Done.
+============================================================
+
+
+  RUN END  2026-07-20T19:05:32  (duration 0m01s)

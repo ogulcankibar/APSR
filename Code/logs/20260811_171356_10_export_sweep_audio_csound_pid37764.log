@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20260811_171356_10_export_sweep_audio_csound_pid37764.log
+  started  : 2026-08-11T17:13:56
+  script   : 10_export_sweep_audio  (tag: csound)
+  argv     : 10_export_sweep_audio.py --synth csound --reference
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260811_171356_10_export_sweep_audio_csound_pid37764.log
+
+  Initialising Csound ...
+======================================================================
+  Reference clip — Csound
+  Every analysed parameter at 0.5
+  Conditioning : EBU R128 (-23 LUFS)
+======================================================================
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  Reference -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\audio_cache_sweep\reference_v0.5000.wav
+
+  RUN END  2026-08-11T17:13:58  (duration 0m01s)

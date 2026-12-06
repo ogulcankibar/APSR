@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20260713_111534_02_sobol_variance_torchsynth_refinalize_pid40160.log
+  started  : 2026-07-13T11:15:34
+  script   : 02_sobol_variance  (tag: torchsynth_refinalize)
+  argv     : 02_sobol_variance.py --refinalize --synth torchsynth
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_111534_02_sobol_variance_torchsynth_refinalize_pid40160.log
+
+  Refinalized 76 parameters (no rendering). Top-5 by V:
+    1. vco2.tuning                  V=4.9181e+05
+    2. adsr1.release                V=4.3689e+05
+    3. adsr2.release                V=4.3689e+05
+    4. vco2.mod_depth               V=4.3684e+05
+    5. lfo1_amp.release             V=3.0769e+05
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\torchsynth\sobol_variance.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\torchsynth_sobol_variance_top15.png
+
+  RUN END  2026-07-13T11:15:34  (duration 0m00s)

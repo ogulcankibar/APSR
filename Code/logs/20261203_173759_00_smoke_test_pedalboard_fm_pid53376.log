@@ -1,0 +1,31 @@
+﻿======================================================================
+  RUN LOG  20261203_173759_00_smoke_test_pedalboard_fm_pid53376.log
+  started  : 2026-12-03T17:37:59
+  script   : 00_smoke_test  (tag: pedalboard_fm)
+  argv     : 00_smoke_test.py --synth pedalboard_fm
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_173759_00_smoke_test_pedalboard_fm_pid53376.log
+  Trigger : note 69, velocity 64, clip 3.0s @ 48000 Hz | EBU R128 (-23 LUFS)
+
+==================================================================
+  Pedalboard FM
+==================================================================
+  create        : ok (29.2s)
+  parameters    : 36 analysed / 36 total
+  render/clip   : 0.05s
+  deterministic : True
+  mini sweep    : ok — 'amp.attack' rawSTFT dev at 0.0/1.0 = 226.9 / 0
+  mini variance : ok — V(log_stft) over 3 clips = 1.716e+04
+  projected     : Test 1 ≈ 3m   Test 2 ≈ 4m   (36×101 / 36×128 renders)
+
+==================================================================
+  SUMMARY
+==================================================================
+  synth        status params  s/clip  determ.  ~Test1  ~Test2
+  pedalboard_fm PASS       36    0.05      yes      3m      4m
+
+  ALL CLEAR — safe to start the real runs.
+
+  RUN END  2026-12-03T17:38:29  (duration 0m29s)

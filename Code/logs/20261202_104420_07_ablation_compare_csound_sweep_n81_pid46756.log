@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_104420_07_ablation_compare_csound_sweep_n81_pid46756.log
+  started  : 2026-12-02T10:44:20
+  script   : 07_ablation_compare  (tag: csound_sweep_n81)
+  argv     : 07_ablation_compare.py --synth csound --kind sweep --suffix _n81
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_104420_07_ablation_compare_csound_sweep_n81_pid46756.log
+
+========================================================================
+  Csound — sweep ablation '_n81' vs base 'canonical'  (n = 52)
+========================================================================
+  Spearman rho = +0.9892    Kendall tau = +0.9342
+
+   #  base top-5                         ablation top-5                    
+   1  filter type                     1  filter type                     1
+   2  master tune                0.3658  master tune                0.4319
+   3  filter cutoff               0.365  filter cutoff              0.3698
+   4  osc-1 detune (coarse)      0.2727  osc-1 detune (coarse)      0.3528
+   5  delay mix                  0.2606  delay mix                  0.2968
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  amp env decay                    40.0    34.0    +6.0       0.058926       0.069829
+  filter key follow                48.5    43.0    +5.5              0       0.035424
+  osc-1 waveform                   33.0    38.0    -5.0       0.078869       0.064697
+  mixer osc2                       35.5    40.5    -5.0       0.071769       0.055856
+  osc-2 level                      35.5    40.5    -5.0       0.071769       0.055856
+  LFO-2 onset delay                27.0    31.0    -4.0       0.091655       0.092187
+  LFO-1 amp depth                  41.0    37.0    +4.0       0.058265       0.067493
+  master LFO-3 rate                39.0    35.0    +4.0       0.060707       0.069509
+  osc-1 octave                     13.0     9.0    +4.0        0.18728        0.25189
+  mod env attack                   21.0    23.0    -2.0        0.11727        0.11296
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\ablation_compare_sweep_n81.csv
+
+  RUN END  2026-12-02T10:44:20  (duration 0m00s)

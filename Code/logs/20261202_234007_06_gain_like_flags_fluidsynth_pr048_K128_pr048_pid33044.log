@@ -1,0 +1,31 @@
+﻿======================================================================
+  RUN LOG  20261202_234007_06_gain_like_flags_fluidsynth_pr048_K128_pr048_pid33044.log
+  started  : 2026-12-02T23:40:07
+  script   : 06_gain_like_flags  (tag: fluidsynth_pr048_K128_pr048)
+  argv     : 06_gain_like_flags.py --synth fluidsynth --s-suffix _pr048 --cache-suffix _K128_pr048
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_234007_06_gain_like_flags_fluidsynth_pr048_K128_pr048_pid33044.log
+  Sweep   : perturbation_sensitivity_pr048.csv   outputs suffixed '_pr048_K128_pr048'
+  Cache   : audio_cache_K128_pr048   silence peak < 0.001   close tol 0.05   min frac 0.8
+
+======================================================================
+  FluidSynth  (48 parameters, 6144 clips scanned in 149s)
+======================================================================
+  Parameters with >=1 silent clip: 5
+  parameter              n_silent frac_close  spread_max     S_i  S_rk  flag
+  cc.expression             26/128     0.912   1.199e-01   0.526     6  GAIN-LIKE
+  gen.attenuation           41/128     0.862   1.893e-01   0.898     1  GAIN-LIKE
+  gen.mod_env_flt           33/128     0.032   1.796e+00   0.621     5  MUTE-TRANSITION
+  gen.mod_env_pit           28/128     0.010   1.780e+00   0.871     3  MUTE-TRANSITION
+  gen.coarse_tune           28/128     0.010   1.776e+00   0.886     2  MUTE-TRANSITION
+  Sobol-inert (ALL clips bit-identical): cc.breath, cc.brightness, cc.resonance, cc.attack_time, cc.release_time, cc.vib_rate, cc.vib_depth, cc.vib_delay, cc.portamento, cc.tremolo, cc.phaser, cc.detune, gen.mod_hold, gen.mod_decay, gen.mod_lfo_freq, gen.mod_lfo_dly, gen.scale_tuning
+
+  Mute-transition excluded from timbre-only ranking: ['cc.expression', 'gen.attenuation', 'gen.coarse_tune', 'gen.mod_env_flt', 'gen.mod_env_pit']
+  Timbre-only top-5 : gen.mod_lfo_vol=0.845 | gen.vol_release=0.678 | gen.mod_lfo_pit=0.550 | gen.vib_lfo_pit=0.548 | gen.vol_sustain=0.380
+  rho(timbre-only, full restricted to kept) = +1.0000
+  Flags  CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\gain_like_flags_pr048_K128_pr048.csv
+  Timbre CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\timbre_only_ranking_pr048_K128_pr048.csv
+
+  RUN END  2026-12-02T23:42:36  (duration 2m28s)

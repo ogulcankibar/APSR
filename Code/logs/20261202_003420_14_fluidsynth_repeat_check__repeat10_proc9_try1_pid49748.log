@@ -1,0 +1,19 @@
+﻿======================================================================
+  RUN LOG  20261202_003420_14_fluidsynth_repeat_check__repeat10_proc9_try1_pid49748.log
+  started  : 2026-12-02T00:34:20
+  script   : 14_fluidsynth_repeat_check  (tag: _repeat10_proc9_try1)
+  argv     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\14_fluidsynth_repeat_check.py --worker --process-id 9 --attempt 1 --suffix _repeat10 --floor-pairs 3 --baseline-repeats 20 --save-max 10 --params gen.mod_hold gen.mod_decay gen.mod_sustain --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file     : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_003420_14_fluidsynth_repeat_check__repeat10_proc9_try1_pid49748.log
+  Normalisation: EBU R128 (-23 LUFS)
+  Process 9 (attempt 1); C-library log silenced
+  Controls     : gen.mod_hold, gen.mod_decay, gen.mod_sustain
+  Floor pairs (log-STFT): 190.4, 191.8, 191.8;  baseline renders distinct: 9 of 27
+  gen.mod_hold       raw log-STFT mean      45.28   distinct renders  15   abnormal  20   reference abnormal: no     8.1s
+  gen.mod_decay      raw log-STFT mean      42.79   distinct renders  16   abnormal  19   reference abnormal: no     8.3s
+  gen.mod_sustain    raw log-STFT mean       28.4   distinct renders  14   abnormal  14   reference abnormal: no     8.3s
+  Process 9 done: 330 renders in 27s -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\repeat_check_renders_repeat10_proc9.csv
+
+  RUN END  2026-12-02T00:34:48  (duration 0m28s)

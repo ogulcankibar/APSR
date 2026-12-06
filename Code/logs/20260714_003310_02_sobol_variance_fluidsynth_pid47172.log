@@ -1,0 +1,21 @@
+﻿======================================================================
+  RUN LOG  20260714_003310_02_sobol_variance_fluidsynth_pid47172.log
+  started  : 2026-07-14T00:33:10
+  script   : 02_sobol_variance  (tag: fluidsynth)
+  argv     : 02_sobol_variance.py --synth fluidsynth --n-sobol 64 --no-export --sf2 <your sf2>
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260714_003310_02_sobol_variance_fluidsynth_pid47172.log
+
+
+  [SUPERVISOR] Worker crashed (exit 1); 0 parameters in checkpoint. Restarting (attempt 1)...
+
+
+  [SUPERVISOR] Worker crashed (exit 1); 0 parameters in checkpoint. Restarting (attempt 2)...
+
+
+  [SUPERVISOR] No progress in 3 attempts — deterministic failure. Giving up.
+
+  RUN END  2026-07-14T00:33:16  (duration 0m06s)

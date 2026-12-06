@@ -1,0 +1,116 @@
+﻿======================================================================
+  RUN LOG  20261202_211200_18_archive_before_p014_apply_pid30148.log
+  started  : 2026-12-02T21:12:00
+  script   : 18_archive_before_p014  (tag: apply)
+  argv     : 18_archive_before_p014.py --apply
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_211200_18_archive_before_p014_apply_pid30148.log
+  Archive : D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\_archive\pre_P0-14_20261202
+  Plan    : 98 move, 227 copy
+    move    Code\results_v2\torchsynth\ablation_compare_sobol_K128_nocond.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sobol_K128_nocond.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sobol_K128_win010_100.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sobol_K128_win010_100.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sobol_K32_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sobol_K32_n45.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sobol_K32_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sobol_K32_n81.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sweep_a25.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sweep_a25.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sweep_a75.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sweep_a75.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sweep_G26.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sweep_G26.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sweep_G51.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sweep_G51.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sweep_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sweep_n45.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sweep_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sweep_n81.csv
+    move    Code\results_v2\torchsynth\ablation_compare_sweep_nocond.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\ablation_compare_sweep_nocond.csv
+    move    Code\results_v2\torchsynth\audio_cache_K128  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\audio_cache_K128
+    move    Code\results_v2\torchsynth\audio_cache_sweep  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\audio_cache_sweep
+    move    Code\results_v2\torchsynth\gain_like_flags.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\gain_like_flags.csv
+    move    Code\results_v2\torchsynth\perturbation_checkpoint.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_checkpoint.csv
+    move    Code\results_v2\torchsynth\perturbation_checkpoint_a25.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_checkpoint_a25.csv
+    move    Code\results_v2\torchsynth\perturbation_checkpoint_a75.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_checkpoint_a75.csv
+    move    Code\results_v2\torchsynth\perturbation_checkpoint_G26.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_checkpoint_G26.csv
+    move    Code\results_v2\torchsynth\perturbation_checkpoint_G51.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_checkpoint_G51.csv
+    move    Code\results_v2\torchsynth\perturbation_checkpoint_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_checkpoint_n45.csv
+    move    Code\results_v2\torchsynth\perturbation_checkpoint_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_checkpoint_n81.csv
+    move    Code\results_v2\torchsynth\perturbation_checkpoint_nocond.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_checkpoint_nocond.csv
+    move    Code\results_v2\torchsynth\perturbation_sensitivity.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_sensitivity.csv
+    move    Code\results_v2\torchsynth\perturbation_sensitivity_a25.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_sensitivity_a25.csv
+    move    Code\results_v2\torchsynth\perturbation_sensitivity_a75.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_sensitivity_a75.csv
+    move    Code\results_v2\torchsynth\perturbation_sensitivity_G26.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_sensitivity_G26.csv
+    move    Code\results_v2\torchsynth\perturbation_sensitivity_G51.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_sensitivity_G51.csv
+    move    Code\results_v2\torchsynth\perturbation_sensitivity_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_sensitivity_n45.csv
+    move    Code\results_v2\torchsynth\perturbation_sensitivity_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_sensitivity_n81.csv
+    move    Code\results_v2\torchsynth\perturbation_sensitivity_nocond.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\perturbation_sensitivity_nocond.csv
+    move    Code\results_v2\torchsynth\sobol_variance_checkpoint_K128.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_checkpoint_K128.csv
+    move    Code\results_v2\torchsynth\sobol_variance_checkpoint_K128_nocond.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_checkpoint_K128_nocond.csv
+    move    Code\results_v2\torchsynth\sobol_variance_checkpoint_K32.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_checkpoint_K32.csv
+    move    Code\results_v2\torchsynth\sobol_variance_checkpoint_K32_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_checkpoint_K32_n45.csv
+    move    Code\results_v2\torchsynth\sobol_variance_checkpoint_K32_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_checkpoint_K32_n81.csv
+    move    Code\results_v2\torchsynth\sobol_variance_checkpoint_K64.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_checkpoint_K64.csv
+    move    Code\results_v2\torchsynth\sobol_variance_K128.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_K128.csv
+    move    Code\results_v2\torchsynth\sobol_variance_K128_cachefull.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_K128_cachefull.csv
+    move    Code\results_v2\torchsynth\sobol_variance_K128_nocond.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_K128_nocond.csv
+    move    Code\results_v2\torchsynth\sobol_variance_K128_win010_100.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_K128_win010_100.csv
+    move    Code\results_v2\torchsynth\sobol_variance_K32.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_K32.csv
+    move    Code\results_v2\torchsynth\sobol_variance_K32_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_K32_n45.csv
+    move    Code\results_v2\torchsynth\sobol_variance_K32_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_K32_n81.csv
+    move    Code\results_v2\torchsynth\sobol_variance_K64.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\sobol_variance_K64.csv
+    move    Code\results_v2\torchsynth\timbre_only_ranking.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\timbre_only_ranking.csv
+    move    Code\results_v2\torchsynth\validation_pairs_K128.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\validation_pairs_K128.csv
+    move    Code\results_v2\torchsynth\validation_pairs_K128_win010_100.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\validation_pairs_K128_win010_100.csv
+    move    Code\results_v2\torchsynth\validation_pairs_K32.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\validation_pairs_K32.csv
+    move    Code\results_v2\torchsynth\validation_pairs_K64.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\validation_pairs_K64.csv
+    move    Code\results_v2\torchsynth\validation_pairs_n45_K32_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\validation_pairs_n45_K32_n45.csv
+    move    Code\results_v2\torchsynth\validation_pairs_n81_K32_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\torchsynth\validation_pairs_n81_K32_n81.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sobol_K128_offline_gen.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\ablation_compare_sobol_K128_offline_gen.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sobol_K128_pr048.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\ablation_compare_sobol_K128_pr048.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sobol_K32_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\ablation_compare_sobol_K32_n45.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sobol_K32_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\ablation_compare_sobol_K32_n81.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sweep_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\ablation_compare_sweep_n45.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sweep_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\ablation_compare_sweep_n81.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sweep_offline_gen.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\ablation_compare_sweep_offline_gen.csv
+    move    Code\results_v2\fluidsynth\ablation_compare_sweep_pr048.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\ablation_compare_sweep_pr048.csv
+    move    Code\results_v2\fluidsynth\audio_cache_K128  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\audio_cache_K128
+    move    Code\results_v2\fluidsynth\audio_cache_K128_pr048  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\audio_cache_K128_pr048
+    move    Code\results_v2\fluidsynth\audio_cache_sweep  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\audio_cache_sweep
+    move    Code\results_v2\fluidsynth\gain_like_flags.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\gain_like_flags.csv
+    move    Code\results_v2\fluidsynth\gain_like_flags_pr048_K128_pr048.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\gain_like_flags_pr048_K128_pr048.csv
+    move    Code\results_v2\fluidsynth\generator_check.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\generator_check.csv
+    move    Code\results_v2\fluidsynth\generator_check_recheck.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\generator_check_recheck.csv
+    move    Code\results_v2\fluidsynth\perturbation_checkpoint.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\perturbation_checkpoint.csv
+    move    Code\results_v2\fluidsynth\perturbation_checkpoint_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\perturbation_checkpoint_n45.csv
+    move    Code\results_v2\fluidsynth\perturbation_checkpoint_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\perturbation_checkpoint_n81.csv
+    move    Code\results_v2\fluidsynth\perturbation_checkpoint_pr048.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\perturbation_checkpoint_pr048.csv
+    move    Code\results_v2\fluidsynth\perturbation_sensitivity.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\perturbation_sensitivity.csv
+    move    Code\results_v2\fluidsynth\perturbation_sensitivity_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\perturbation_sensitivity_n45.csv
+    move    Code\results_v2\fluidsynth\perturbation_sensitivity_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\perturbation_sensitivity_n81.csv
+    move    Code\results_v2\fluidsynth\perturbation_sensitivity_pr048.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\perturbation_sensitivity_pr048.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K128.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_checkpoint_K128.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K128_pr048.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_checkpoint_K128_pr048.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K32.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_checkpoint_K32.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K32_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_checkpoint_K32_n45.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K32_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_checkpoint_K32_n81.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_checkpoint_K64.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_checkpoint_K64.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K128.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_K128.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K128_cachefull.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_K128_cachefull.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K128_pr048.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_K128_pr048.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K128_win010_100.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_K128_win010_100.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K32.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_K32.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K32_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_K32_n45.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K32_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_K32_n81.csv
+    move    Code\results_v2\fluidsynth\sobol_variance_K64.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\sobol_variance_K64.csv
+    move    Code\results_v2\fluidsynth\timbre_only_ranking.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\timbre_only_ranking.csv
+    move    Code\results_v2\fluidsynth\timbre_only_ranking_pr048_K128_pr048.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\timbre_only_ranking_pr048_K128_pr048.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_K128.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\validation_pairs_K128.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_K128_win010_100.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\validation_pairs_K128_win010_100.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_K32.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\validation_pairs_K32.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_K64.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\validation_pairs_K64.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_n45_K32_n45.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\validation_pairs_n45_K32_n45.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_n81_K32_n81.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\validation_pairs_n81_K32_n81.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_offline_gen_K128_offline_gen.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\validation_pairs_offline_gen_K128_offline_gen.csv
+    move    Code\results_v2\fluidsynth\validation_pairs_pr048_K128_pr048.csv  ->  Code\results_v2\_archive\pre_P0-14_20261202\fluidsynth\validation_pairs_pr048_K128_pr048.csv
+    copy    227 CSV, summary, reference-audio and figure files
+  Kept in place (E5): repeat_check_renders_repeat10.csv, repeat_check_renders_repeat3_nodriver.csv, repeat_check_repeat10, repeat_check_repeat3_nodriver, repeat_check_summary_repeat10.csv, repeat_check_summary_repeat3_nodriver.csv
+
+  Done: 325 actions. Manifest -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\_archive\pre_P0-14_20261202\MANIFEST.csv
+  Next: re-finalise Pyo, Pedalboard and Csound; re-render TorchSynth and FluidSynth (TODO P0-14, run list).
+
+  RUN END  2026-12-02T21:12:04  (duration 0m04s)

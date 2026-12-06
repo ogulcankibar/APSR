@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_084510_07_ablation_compare_fluidsynth_sobol_K128_offline_gen_pid56084.log
+  started  : 2026-12-02T08:45:10
+  script   : 07_ablation_compare  (tag: fluidsynth_sobol_K128_offline_gen)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sobol --suffix _K128_offline_gen
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_084510_07_ablation_compare_fluidsynth_sobol_K128_offline_gen_pid56084.log
+
+========================================================================
+  FluidSynth — sobol ablation '_K128_offline_gen' vs base '_K128'  (n = 48)
+========================================================================
+  Spearman rho = +0.0795    Kendall tau = +0.0787
+
+   #  base top-5                         ablation top-5                    
+   1  expression (CC)          7.201e+05  coarse tune (SF2)        1.074e+06
+   2  pan (CC)                 5.358e+04  mod-env to pitch (SF2)   1.069e+06
+   3  stereo balance (CC)      5.06e+04  mod-env to filter (SF2)  9.862e+05
+   4  pitch bend               4.411e+04  attenuation (SF2)        7.891e+05
+   5  sample start (SF2)       3.771e+04  expression (CC)          7.201e+05
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  mod-env to pitch (SF2)           34.0     2.0   +32.0     1.2425e-23     1.0687e+06
+  mod-env to filter (SF2)          34.0     3.0   +31.0     1.2425e-23     9.8622e+05
+  scale tuning (SF2)                9.0    39.5   -30.5         1082.3     1.2363e-23
+  attenuation (SF2)                34.0     4.0   +30.0     1.2425e-23     7.8906e+05
+  mod-LFO rate (SF2)               10.0    39.5   -29.5          634.1     1.2363e-23
+  vibrato delay (CC)               11.0    39.5   -28.5         593.18     1.2363e-23
+  mod-LFO to volume (SF2)          34.0     6.0   +28.0     1.2425e-23     6.9214e+05
+  release time (CC)                12.0    39.5   -27.5         563.94     1.2363e-23
+  mod-LFO to pitch (SF2)           34.0     8.0   +26.0     1.2425e-23     5.3506e+05
+  vib-LFO to pitch (SF2)           34.0     9.0   +25.0     1.2425e-23     5.3506e+05
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sobol_K128_offline_gen.csv
+
+  RUN END  2026-12-02T08:45:10  (duration 0m00s)

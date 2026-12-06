@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261203_000910_07_ablation_compare_fluidsynth_sobol_K128_win010_100_pid3572.log
+  started  : 2026-12-03T00:09:10
+  script   : 07_ablation_compare  (tag: fluidsynth_sobol_K128_win010_100)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sobol --suffix _K128_win010_100 --base _K128_cachefull
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261203_000910_07_ablation_compare_fluidsynth_sobol_K128_win010_100_pid3572.log
+
+========================================================================
+  FluidSynth — sobol ablation '_K128_win010_100' vs base '_K128_cachefull'  (n = 48)
+========================================================================
+  Spearman rho = +0.9728    Kendall tau = +0.9411
+
+   #  base top-5                         ablation top-5                    
+   1  coarse tune (SF2)        1.535e+06  mod-env to pitch (SF2)   5.326e+05
+   2  mod-env to pitch (SF2)   1.529e+06  coarse tune (SF2)        5.325e+05
+   3  mod-env to filter (SF2)  1.413e+06  mod-env to filter (SF2)  4.92e+05
+   4  attenuation (SF2)        1.039e+06  attenuation (SF2)        3.542e+05
+   5  expression (CC)          9.963e+05  expression (CC)          3.286e+05
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift base V_log_stft abl V_log_stft
+  vol-env release (SF2)            20.0    38.5   -18.5          35007              0
+  mod-env release (SF2)            30.0    38.5    -8.5         7872.7              0
+  chorus send (CC)                 25.0    22.0    +3.0          21614          15814
+  vib-LFO to pitch (SF2)            9.0     6.0    +3.0     6.1579e+05      2.489e+05
+  mod-LFO to volume (SF2)           7.0     9.0    -2.0     6.4252e+05     1.8611e+05
+  mod-env hold (SF2)               27.0    25.0    +2.0          16235          11226
+  mod-env decay (SF2)              22.0    20.0    +2.0          29714          16506
+  sample start (SF2)                6.0     8.0    -2.0     7.3309e+05     2.1904e+05
+  vibrato delay (CC)               39.5    38.5    +1.0              0              0
+  tremolo (CC)                     39.5    38.5    +1.0              0              0
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sobol_K128_win010_100.csv
+
+  RUN END  2026-12-03T00:09:10  (duration 0m00s)

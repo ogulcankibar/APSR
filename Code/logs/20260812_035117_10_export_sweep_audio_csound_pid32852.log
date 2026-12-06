@@ -1,0 +1,40 @@
+﻿======================================================================
+  RUN LOG  20260812_035117_10_export_sweep_audio_csound_pid32852.log
+  started  : 2026-08-12T03:51:17
+  script   : 10_export_sweep_audio  (tag: csound)
+  argv     : 10_export_sweep_audio.py --synth csound
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260812_035117_10_export_sweep_audio_csound_pid32852.log
+
+  Initialising Csound ...
+======================================================================
+  Sweep audio export — Csound
+  Parameters   : 5  (flt.type, master.tune, flt.cutoff, osc1.detune_c, del.mix)
+  Values       : 101 per parameter, 0.0 to 1.0  (includes 0.5)
+  Renders      : 505
+  Conditioning : EBU R128 (-23 LUFS)
+  Output       : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\audio_cache_sweep
+  Seeds        : 42 (torch seeded)
+======================================================================
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  1/5]  flt.type                     101 clips    9.1s  ETA 0m36s
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  2/5]  master.tune                  101 clips    8.9s  ETA 0m26s
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  3/5]  flt.cutoff                   101 clips    9.1s  ETA 0m18s
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  4/5]  osc1.detune_c                101 clips    9.2s  ETA 0m09s
+C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\synths\csound_synth.py:437: WavFileWarning: Chunk (non-data) not understood, skipping it.
+  _, data = wavfile.read(path)
+  [  5/5]  del.mix                      101 clips    9.3s  ETA 0m00s
+
+  Done in 0m45s — 505 clips
+  WAVs -> C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\audio_cache_sweep
+
+  RUN END  2026-08-12T03:52:04  (duration 0m47s)

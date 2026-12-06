@@ -1,0 +1,95 @@
+﻿======================================================================
+  RUN LOG  20261202_232521_05_review_ablations_all_K128_pid55748.log
+  started  : 2026-12-02T23:25:21
+  script   : 05_review_ablations  (tag: all_K128)
+  argv     : 05_review_ablations.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_232521_05_review_ablations_all_K128_pid55748.log
+  V source: sobol_variance_K128.csv
+
+======================================================================
+  TorchSynth  (n = 76)
+======================================================================
+  A2 leave-one-out       rho(S,S-)   rho(V,V-)   rho(S-,V-)
+    - log_stft             +0.9958     +0.9984     +0.8301
+    - log_mel              +0.9975     +0.9976     +0.8244
+    - mfcc                 +0.9972     +0.9974     +0.8247
+    - rms                  +0.9960     +0.9229     +0.9728
+    - centroid             +0.9940     +0.9967     +0.8685
+    WORST CASE             +0.9940     +0.9229     +0.8244
+  A3 normalisation       rho         tau
+    percentile (5-95)    +0.9978     +0.9759
+    rank scaling         +0.9728     +0.8950
+
+======================================================================
+  Pyo  (n = 51)
+======================================================================
+  A2 leave-one-out       rho(S,S-)   rho(V,V-)   rho(S-,V-)
+    - log_stft             +1.0000     +0.9968     +0.8255
+    - log_mel              +1.0000     +0.9993     +0.8216
+    - mfcc                 +1.0000     +0.9979     +0.8129
+    - rms                  +0.9687     +0.9438     +0.8140
+    - centroid             +0.8739     +0.9998     +0.7136
+    WORST CASE             +0.8739     +0.9438     +0.7136
+  A3 normalisation       rho         tau
+    percentile (5-95)    +0.8298     +0.6967
+    rank scaling         +0.8466     +0.7182
+
+======================================================================
+  Pedalboard  (n = 55)
+======================================================================
+  A2 leave-one-out       rho(S,S-)   rho(V,V-)   rho(S-,V-)
+    - log_stft             +0.9933     +0.9974     +0.9332
+    - log_mel              +0.9931     +0.9932     +0.9283
+    - mfcc                 +0.9942     +0.9973     +0.9395
+    - rms                  +0.9908     +0.9870     +0.9588
+    - centroid             +0.9920     +0.9894     +0.9573
+    WORST CASE             +0.9908     +0.9870     +0.9283
+  A3 normalisation       rho         tau
+    percentile (5-95)    +0.9905     +0.9405
+    rank scaling         +0.9819     +0.9131
+
+======================================================================
+  Csound  (n = 48)
+======================================================================
+  A2 leave-one-out       rho(S,S-)   rho(V,V-)   rho(S-,V-)
+    - log_stft             +0.9891     +0.9947     +0.9330
+    - log_mel              +0.9812     +0.9903     +0.9330
+    - mfcc                 +0.9878     +0.9928     +0.9286
+    - rms                  +0.9968     +0.9675     +0.9734
+    - centroid             +0.9910     +0.9930     +0.9418
+    WORST CASE             +0.9812     +0.9675     +0.9286
+  A3 normalisation       rho         tau
+    percentile (5-95)    +0.9694     +0.8786
+    rank scaling         +0.9776     +0.8906
+
+======================================================================
+  FluidSynth  (n = 48)
+======================================================================
+  A2 leave-one-out       rho(S,S-)   rho(V,V-)   rho(S-,V-)
+    - log_stft             +0.9995     +0.9987     +0.9931
+    - log_mel              +0.9997     +0.9997     +0.9950
+    - mfcc                 +0.9998     +0.9998     +0.9947
+    - rms                  +0.9983     +0.9985     +0.9947
+    - centroid             +0.9968     +0.9974     +0.9915
+    WORST CASE             +0.9968     +0.9974     +0.9915
+  A3 normalisation       rho         tau
+    percentile (5-95)    +0.9995     +0.9918
+    rank scaling         +0.9977     +0.9784
+
+======================================================================
+  SUMMARY  (worst-case leave-one-out | normalisation alternatives)
+======================================================================
+  backend         S-loo    V-loo    X-loo  rho_pctl  rho_rank
+  torchsynth     +0.994   +0.923   +0.824    +0.998    +0.973
+  pyo            +0.874   +0.944   +0.714    +0.830    +0.847
+  pedalboard     +0.991   +0.987   +0.928    +0.990    +0.982
+  csound         +0.981   +0.968   +0.929    +0.969    +0.978
+  fluidsynth     +0.997   +0.997   +0.992    +1.000    +0.998
+
+  Leave-one-out CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\ablation_leave_one_out.csv
+  Normalisation CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\ablation_normalisation.csv
+
+  RUN END  2026-12-02T23:25:21  (duration 0m00s)

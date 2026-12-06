@@ -1,0 +1,98 @@
+﻿======================================================================
+  RUN LOG  20260716_130258_02_sobol_variance_fluidsynth_worker_pid24220.log
+  started  : 2026-07-16T13:02:58
+  script   : 02_sobol_variance  (tag: fluidsynth_worker)
+  argv     : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\02_sobol_variance.py --worker --synth fluidsynth --n-sobol 32 --device cpu --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2 --no-export --out-suffix _K32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260716_130258_02_sobol_variance_fluidsynth_worker_pid24220.log
+
+  C-library log: silenced
+======================================================================
+  Test 2 — Sobol Output-Variance Validation (V_i)
+  Synth        : FluidSynth  (48 analysed / 50 total parameters)
+  Sobol K      : 32 deterministic quasi-uniform values (same set for every parameter)
+  Conditioning : EBU R128 (-23 LUFS)
+  V_i maps     : log_stft, log_mel, mfcc, rms_env, centroid  (headline: log_stft)
+  Audio cache  : DISABLED (--no-export)
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the variance floor)...
+  Var floor    : log_stft=0, log_mel=0, mfcc=0, rms_env=0, centroid=0
+  NOTE: FluidSynth renders sequentially — 1536 renders ahead.
+
+  [  1/48]  note.pitch_bend                   V=       45858    1.6s  ETA 1m13s
+  [  2/48]  cc.modulation                     V=       37003    1.5s  ETA 1m11s
+  [  3/48]  cc.breath                         V=  8.1362e-25    1.5s  ETA 1m09s
+  [  4/48]  cc.expression                     V=   7.622e+05    1.6s  ETA 1m08s
+  [  5/48]  cc.balance                        V=       50208    1.5s  ETA 1m06s
+  [  6/48]  cc.pan                            V=       52786    1.6s  ETA 1m05s
+  [  7/48]  cc.brightness                     V=  8.1362e-25    1.5s  ETA 1m03s
+  [  8/48]  cc.resonance                      V=  8.1362e-25    1.5s  ETA 1m01s
+  [  9/48]  cc.attack_time                    V=  8.1362e-25    1.5s  ETA 0m59s
+  [ 10/48]  cc.release_time                   V=  8.1362e-25    1.5s  ETA 0m58s
+  [ 11/48]  cc.vib_rate                       V=  8.1362e-25    1.5s  ETA 0m56s
+  [ 12/48]  cc.vib_depth                      V=  8.1362e-25    1.5s  ETA 0m55s
+  [ 13/48]  cc.vib_delay                      V=  8.1362e-25    1.5s  ETA 0m53s
+  [ 14/48]  cc.portamento                     V=  8.1362e-25    1.5s  ETA 0m51s
+  [ 15/48]  cc.reverb                         V=       28618    1.5s  ETA 0m50s
+  [ 16/48]  cc.chorus                         V=       22554    1.5s  ETA 0m48s
+  [ 17/48]  cc.tremolo                        V=  8.1362e-25    1.5s  ETA 0m47s
+  [ 18/48]  cc.phaser                         V=  8.1362e-25    1.5s  ETA 0m45s
+  [ 19/48]  cc.detune                         V=  8.1362e-25    1.5s  ETA 0m44s
+  [ 20/48]  gen.vol_attack                    V=  8.1362e-25    1.5s  ETA 0m42s
+  [ 21/48]  gen.vol_hold                      V=  8.1362e-25    1.5s  ETA 0m41s
+  [ 22/48]  gen.vol_decay                     V=  8.1362e-25    1.5s  ETA 0m39s
+  [ 23/48]  gen.vol_sustain                   V=  8.1362e-25    1.5s  ETA 0m38s
+  [ 24/48]  gen.vol_release                   V=  8.1362e-25    1.5s  ETA 0m36s
+  [ 25/48]  gen.attenuation                   V=      1132.5    1.5s  ETA 0m35s
+  [ 26/48]  gen.mod_attack                    V=      1147.1    1.5s  ETA 0m33s
+  [ 27/48]  gen.mod_hold                      V=  8.1362e-25    1.5s  ETA 0m31s
+  [ 28/48]  gen.mod_decay                     V=  8.1362e-25    1.5s  ETA 0m30s
+  [ 29/48]  gen.mod_sustain                   V=  8.1362e-25    1.4s  ETA 0m28s
+  [ 30/48]  gen.mod_release                   V=  8.1362e-25    1.5s  ETA 0m27s
+  [ 31/48]  gen.filter_fc                     V=  8.1362e-25    1.5s  ETA 0m25s
+  [ 32/48]  gen.filter_q                      V=  8.1362e-25    1.5s  ETA 0m24s
+  [ 33/48]  gen.mod_env_flt                   V=  8.1362e-25    1.5s  ETA 0m22s
+  [ 34/48]  gen.mod_lfo_flt                   V=  8.1362e-25    1.4s  ETA 0m21s
+  [ 35/48]  gen.mod_lfo_freq                  V=  8.1362e-25    1.5s  ETA 0m19s
+  [ 36/48]  gen.mod_lfo_dly                   V=  8.1362e-25    1.4s  ETA 0m18s
+  [ 37/48]  gen.vib_lfo_freq                  V=  8.1362e-25    1.4s  ETA 0m16s
+  [ 38/48]  gen.vib_lfo_dly                   V=  8.1362e-25    1.5s  ETA 0m15s
+  [ 39/48]  gen.mod_lfo_pit                   V=  8.1362e-25    1.5s  ETA 0m13s
+  [ 40/48]  gen.vib_lfo_pit                   V=  8.1362e-25    1.5s  ETA 0m11s
+  [ 41/48]  gen.mod_env_pit                   V=  8.1362e-25    1.4s  ETA 0m10s
+  [ 42/48]  gen.coarse_tune                   V=  8.1362e-25    1.4s  ETA 0m08s
+  [ 43/48]  gen.fine_tune                     V=  8.1362e-25    1.5s  ETA 0m07s
+  [ 44/48]  gen.scale_tuning                  V=  8.1362e-25    1.4s  ETA 0m05s
+  [ 45/48]  gen.mod_lfo_vol                   V=  8.1362e-25    1.5s  ETA 0m04s
+  [ 46/48]  gen.reverb_send                   V=  8.1362e-25    1.5s  ETA 0m02s
+  [ 47/48]  gen.chorus_send                   V=  8.1362e-25    1.5s  ETA 0m01s
+  [ 48/48]  gen.sample_start                  V=  8.1362e-25    1.4s  ETA 0m00s
+
+======================================================================
+  FluidSynth — top-15 by V_i (log_stft map)
+======================================================================
+    #  parameter                      V_log_stft     V_log_mel        V_mfcc     V_rms_env    V_centroid
+    1  cc.expression                   7.622e+05    2.1946e+05    2.0993e+05       0.23762    3.2216e+09
+    2  cc.pan                              52786        8302.3        6796.2      0.015297     1.569e+08
+    3  cc.balance                          50208        8790.6          7447      0.029944    1.9797e+08
+    4  note.pitch_bend                     45858         18120         13561     0.0097711     4.948e+07
+    5  cc.modulation                       37003        5929.8        3454.4     0.0059862     3.878e+07
+    6  cc.reverb                           28618        3674.6        2097.4     0.0016285    1.8532e+07
+    7  cc.chorus                           22554        2117.3        1174.6     0.0011073    3.3862e+06
+    8  gen.mod_attack                     1147.1        113.69        60.572    1.8636e-07         54114
+    9  gen.attenuation                    1132.5        109.12        57.264    1.6734e-07         47421
+   10  cc.breath                      8.1362e-25    1.8509e-25    2.0337e-25    2.4232e-31    1.6287e-20
+   11  cc.brightness                  8.1362e-25    1.8509e-25    2.0337e-25    2.4232e-31    1.6287e-20
+   12  cc.resonance                   8.1362e-25    1.8509e-25    2.0337e-25    2.4232e-31    1.6287e-20
+   13  cc.attack_time                 8.1362e-25    1.8509e-25    2.0337e-25    2.4232e-31    1.6287e-20
+   14  cc.release_time                8.1362e-25    1.8509e-25    2.0337e-25    2.4232e-31    1.6287e-20
+   15  cc.vib_rate                    8.1362e-25    1.8509e-25    2.0337e-25    2.4232e-31    1.6287e-20
+
+  Completed in 1m11s  (48 parameters x 32 renders)
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\sobol_variance_K32.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_sobol_variance_top15_K32.png
+
+  RUN END  2026-07-16T13:04:21  (duration 1m22s)

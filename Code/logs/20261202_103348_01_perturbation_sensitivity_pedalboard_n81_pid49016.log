@@ -1,0 +1,105 @@
+﻿======================================================================
+  RUN LOG  20261202_103348_01_perturbation_sensitivity_pedalboard_n81_pid49016.log
+  started  : 2026-12-02T10:33:48
+  script   : 01_perturbation_sensitivity  (tag: pedalboard_n81)
+  argv     : 01_perturbation_sensitivity.py --synth pedalboard --note 81
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_103348_01_perturbation_sensitivity_pedalboard_n81_pid49016.log
+
+======================================================================
+  Perturbation Sensitivity Sweep  (S_i, new_beginning.md §2.1)
+  Synth        : Pedalboard  (56 analysed / 56 total parameters)
+  Trigger      : note 81 (880 Hz), 1.0s, velocity 64  |  clip 3.0s @ 48000 Hz  |  A5_note_880Hz.mid
+  Sweep G      : 101  (step = 0.0100)
+  Reference    : in-sweep clip at p_i = 0.5 (background anchor 0.5)
+  Conditioning : EBU R128 (-23 LUFS)
+  Metrics      : rms, log_stft, log_mel, mfcc, centroid  (noise gate: 3.0x render-to-render floor, 1 pair(s))
+  Ablation     : outputs suffixed '_n81'
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the noise floor)...
+  Noise floor  : rms=0, log_stft=0, log_mel=0, mfcc=0, centroid=0
+  [  1/56]  osc1.wave                         rawSTFT=    81.08    5.5s  ETA 5m01s
+  [  2/56]  osc1.amplitude                    rawSTFT=    73.87    5.5s  ETA 4m55s
+  [  3/56]  osc1.detune_c                     rawSTFT=    179.1    5.5s  ETA 4m49s
+  [  4/56]  osc1.detune_f                     rawSTFT=    165.2    5.5s  ETA 4m44s
+  [  5/56]  osc1.octave                       rawSTFT=    112.9    5.4s  ETA 4m38s
+  [  6/56]  osc2.wave                         rawSTFT=    77.41    5.4s  ETA 4m32s
+  [  7/56]  osc2.amplitude                    rawSTFT=     71.3    5.5s  ETA 4m27s
+  [  8/56]  osc2.detune_c                     rawSTFT=    164.5    5.5s  ETA 4m22s
+  [  9/56]  osc2.detune_f                     rawSTFT=    159.4    5.4s  ETA 4m16s
+  [ 10/56]  osc2.octave                       rawSTFT=    102.2    5.4s  ETA 4m10s
+  [ 11/56]  mix.osc1                          rawSTFT=    73.87    5.4s  ETA 4m05s
+  [ 12/56]  mix.osc2                          rawSTFT=     71.3    5.4s  ETA 3m59s
+  [ 13/56]  mix.noise                         rawSTFT=    192.8    5.6s  ETA 3m54s
+  [ 14/56]  amp.attack                        rawSTFT=    21.38    5.7s  ETA 3m49s
+  [ 15/56]  amp.decay                         rawSTFT=        0    5.5s  ETA 3m44s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 16/56]  amp.sustain                       rawSTFT=    188.6    5.5s  ETA 3m38s
+  [ 17/56]  amp.release                       rawSTFT=    215.3    6.1s  ETA 3m34s
+  [ 18/56]  amp.alpha                         rawSTFT=    111.3    5.4s  ETA 3m29s
+  [ 19/56]  mod.attack                        rawSTFT=    3.441    5.5s  ETA 3m23s
+  [ 20/56]  mod.decay                         rawSTFT=        0    5.5s  ETA 3m18s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 21/56]  mod.sustain                       rawSTFT=    69.77    5.4s  ETA 3m12s
+  [ 22/56]  mod.release                       rawSTFT=    38.62    5.4s  ETA 3m06s
+  [ 23/56]  mod.depth                         rawSTFT=    49.92    5.4s  ETA 3m01s
+  [ 24/56]  flt.cutoff                        rawSTFT=    183.8    5.4s  ETA 2m55s
+  [ 25/56]  flt.resonance                     rawSTFT=    121.8    5.4s  ETA 2m49s
+  [ 26/56]  flt.mode                          rawSTFT=     1011    5.4s  ETA 2m44s
+  [ 27/56]  flt.env_depth                     rawSTFT=    49.92    5.4s  ETA 2m38s
+  [ 28/56]  flt.lfo2_depth                    rawSTFT=   0.5672    5.4s  ETA 2m33s
+  [ 29/56]  flt.key_follow                    rawSTFT=    21.28    5.4s  ETA 2m27s
+  [ 30/56]  lfo1.rate                         rawSTFT=    101.7    5.4s  ETA 2m22s
+  [ 31/56]  lfo1.pitch_depth                  rawSTFT=    38.24    5.4s  ETA 2m16s
+  [ 32/56]  lfo1.amp_depth                    rawSTFT=    36.68    5.4s  ETA 2m11s
+  [ 33/56]  lfo1.wave                         rawSTFT=    88.84    5.4s  ETA 2m05s
+  [ 34/56]  lfo1.delay                        rawSTFT=    59.94    5.4s  ETA 2m00s
+  [ 35/56]  lfo2.rate                         rawSTFT=    2.536    5.4s  ETA 1m54s
+  [ 36/56]  lfo2.flt_depth                    rawSTFT=        0    5.5s  ETA 1m49s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 37/56]  lfo2.wave                         rawSTFT=   0.8691    5.3s  ETA 1m43s
+  [ 38/56]  lfo2.delay                        rawSTFT=    1.117    5.4s  ETA 1m38s
+  [ 39/56]  rev.room_size                     rawSTFT=    42.49    5.4s  ETA 1m32s
+  [ 40/56]  rev.wet                           rawSTFT=    115.2    5.4s  ETA 1m27s
+  [ 41/56]  rev.damp                          rawSTFT=    41.77    5.4s  ETA 1m21s
+  [ 42/56]  rev.width                         rawSTFT=    31.11    5.4s  ETA 1m16s
+  [ 43/56]  cho.rate                          rawSTFT=      391    5.5s  ETA 1m10s
+  [ 44/56]  cho.depth                         rawSTFT=    375.7    5.4s  ETA 1m05s
+  [ 45/56]  cho.mix                           rawSTFT=    235.2    5.4s  ETA 0m59s
+  [ 46/56]  cho.centre_delay                  rawSTFT=    365.4    5.4s  ETA 0m54s
+  [ 47/56]  del.time                          rawSTFT=    415.1    5.4s  ETA 0m49s
+  [ 48/56]  del.feedback                      rawSTFT=    178.1    5.4s  ETA 0m43s
+  [ 49/56]  del.mix                           rawSTFT=    291.4    5.4s  ETA 0m38s
+  [ 50/56]  del.filter_hz                     rawSTFT=    121.2    5.6s  ETA 0m32s
+  [ 51/56]  dist.drive_db                     rawSTFT=    184.3    5.4s  ETA 0m27s
+  [ 52/56]  dist.tone                         rawSTFT=    86.03    5.4s  ETA 0m21s
+  [ 53/56]  dist.mix                          rawSTFT=    187.9    5.4s  ETA 0m16s
+  [ 54/56]  master.volume                     rawSTFT=    16.62    5.4s  ETA 0m10s
+  [ 55/56]  master.tune                       rawSTFT=    258.9    5.4s  ETA 0m05s
+  [ 56/56]  master.phaser_mix                 rawSTFT=    109.2    5.4s  ETA 0m00s
+
+======================================================================
+  Pedalboard — top-15 by S_i (magnitude)
+======================================================================
+    #  parameter                        S_i  S_shape     nm_rms  nm_log_stft  nm_log_mel    nm_mfcc  nm_centroid
+    1  flt.mode                      1.0000   0.4663     1.0000     1.0000     1.0000     1.0000     1.0000
+    2  del.time                      0.4106   0.3163     0.4925     0.4107     0.5779     0.5115     0.0607
+    3  flt.cutoff                    0.4105   0.3852     0.4127     0.1819     0.5345     0.5453     0.3782
+    4  amp.release                   0.3598   0.4394     0.8368     0.2130     0.3611     0.3469     0.0413
+    5  master.tune                   0.3278   0.4950     0.1990     0.2561     0.5877     0.5321     0.0640
+    6  del.mix                       0.3224   0.2079     0.4424     0.2882     0.4418     0.4276     0.0120
+    7  cho.rate                      0.3146   0.3517     0.0347     0.3868     0.6062     0.5266     0.0188
+    8  amp.sustain                   0.3044   0.2556     0.7604     0.1866     0.2872     0.2800     0.0079
+    9  cho.depth                     0.2837   0.3871     0.0206     0.3717     0.5471     0.4598     0.0193
+   10  cho.centre_delay              0.2608   0.3161     0.0167     0.3615     0.4937     0.4116     0.0203
+   11  osc1.detune_c                 0.2298   0.5300     0.0736     0.1771     0.4374     0.4016     0.0594
+   12  mix.noise                     0.1934   0.2941     0.1043     0.1908     0.2666     0.2466     0.1587
+   13  del.feedback                  0.1865   0.4861     0.2828     0.1762     0.2387     0.2124     0.0226
+   14  osc1.detune_f                 0.1822   0.4303     0.0684     0.1634     0.3276     0.2808     0.0709
+   15  osc2.detune_c                 0.1798   0.4093     0.0678     0.1627     0.3209     0.2800     0.0679
+
+  Completed in 5m05s  (56 parameters x 101 renders)
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\perturbation_sensitivity_n81.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_perturbation_top15_n81.png
+
+  RUN END  2026-12-02T10:38:54  (duration 5m05s)

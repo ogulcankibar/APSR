@@ -1,0 +1,38 @@
+﻿======================================================================
+  RUN LOG  20261202_104423_07_ablation_compare_fluidsynth_sweep_n81_pid51720.log
+  started  : 2026-12-02T10:44:23
+  script   : 07_ablation_compare  (tag: fluidsynth_sweep_n81)
+  argv     : 07_ablation_compare.py --synth fluidsynth --kind sweep --suffix _n81
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_104423_07_ablation_compare_fluidsynth_sweep_n81_pid51720.log
+
+========================================================================
+  FluidSynth — sweep ablation '_n81' vs base 'canonical'  (n = 48)
+========================================================================
+  Spearman rho = +0.9985    Kendall tau = +0.9774
+
+   #  base top-5                         ablation top-5                    
+   1  coarse tune (SF2)          0.9167  coarse tune (SF2)          0.8965
+   2  mod-env to pitch (SF2)     0.9115  mod-env to pitch (SF2)     0.8948
+   3  attenuation (SF2)          0.7579  mod-LFO to volume (SF2)    0.7454
+   4  mod-LFO to volume (SF2)    0.7063  attenuation (SF2)          0.7144
+   5  mod-env to filter (SF2)    0.5472  mod-env to filter (SF2)    0.5133
+
+  Largest rank movers (ablation vs base):
+  parameter                     base rk  abl rk   shift       base S_i        abl S_i
+  mod-env decay (SF2)              16.0    18.0    -2.0        0.11625        0.12302
+  sample start (SF2)                9.0     7.0    +2.0        0.24839        0.36119
+  reverb send (CC)                 23.0    22.0    +1.0       0.076748       0.094589
+  stereo balance (CC)              19.0    20.0    -1.0        0.10392        0.10844
+  filter cutoff (SF2)              11.0    10.0    +1.0        0.16768          0.219
+  filter Q (SF2)                   10.0    11.0    -1.0        0.20663        0.18468
+  attenuation (SF2)                 3.0     4.0    -1.0        0.75789        0.71443
+  modulation wheel (CC)            20.0    19.0    +1.0       0.096585        0.11112
+  mod-LFO to filter (SF2)          12.0    13.0    -1.0        0.14925         0.1537
+  vib-LFO to pitch (SF2)            8.0     9.0    -1.0        0.40862        0.35937
+
+  Comparison CSV -> D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\ablation_compare_sweep_n81.csv
+
+  RUN END  2026-12-02T10:44:23  (duration 0m00s)

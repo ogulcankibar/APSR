@@ -1,0 +1,100 @@
+﻿======================================================================
+  RUN LOG  20260713_014133_01_perturbation_sensitivity_fluidsynth_worker_pid5628.log
+  started  : 2026-07-13T01:41:33
+  script   : 01_perturbation_sensitivity  (tag: fluidsynth_worker)
+  argv     : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\01_perturbation_sensitivity.py --worker --synth fluidsynth --n-sweep 101 --device cpu --sf2 C:\Program Files\Csound6_x64\samples\sf_GMbank.sf2
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_014133_01_perturbation_sensitivity_fluidsynth_worker_pid5628.log
+
+  [INFO] Existing checkpoint deleted (fresh run; use --resume to keep it).
+======================================================================
+  Perturbation Sensitivity Sweep  (S_i, new_beginning.md §2.1)
+  Synth        : FluidSynth  (48 analysed / 50 total parameters)
+  Trigger      : note 69, 1.0s, velocity 64  |  clip 3.0s @ 48000 Hz
+  Sweep G      : 101  (step = 0.0100)
+  Reference    : in-sweep clip at p_i = 0.5 (update_framework.md Test 1)
+  Conditioning : EBU R128 (-23 LUFS)
+  Metrics      : rms, log_stft, log_mel, mfcc, centroid  (noise gate: 3.0x render-to-render floor)
+  C-library log: silenced
+======================================================================
+  Rendering baseline twice (render-to-render noise floor)...
+  Noise floor  : rms=1.08e-06, log_stft=218, log_mel=71.1, mfcc=52, centroid=6.08
+  NOTE: FluidSynth renders sequentially — 4848 renders ahead; expect a long run.
+
+  [  1/48]  note.pitch_bend                   rawSTFT=    185.5    4.8s  ETA 3m47s  gated:log_stft
+  [  2/48]  cc.modulation                     rawSTFT=    267.9    4.4s  ETA 3m32s  gated:log_stft;log_mel;mfcc
+  [  3/48]  cc.breath                         rawSTFT=        0    4.4s  ETA 3m24s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [  4/48]  cc.expression                     rawSTFT=    769.6    4.4s  ETA 3m18s
+  [  5/48]  cc.balance                        rawSTFT=    191.1    4.1s  ETA 3m10s  gated:log_stft
+  [  6/48]  cc.pan                            rawSTFT=    276.1    4.7s  ETA 3m08s  gated:log_stft
+  [  7/48]  cc.brightness                     rawSTFT=    90.69    5.1s  ETA 3m07s
+  [  8/48]  cc.resonance                      rawSTFT=        0    4.3s  ETA 3m01s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [  9/48]  cc.attack_time                    rawSTFT=        0    4.5s  ETA 2m56s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 10/48]  cc.release_time                   rawSTFT=        0    4.6s  ETA 2m52s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 11/48]  cc.vib_rate                       rawSTFT=        0    4.6s  ETA 2m48s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 12/48]  cc.vib_depth                      rawSTFT=        0    4.5s  ETA 2m43s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 13/48]  cc.vib_delay                      rawSTFT=        0    4.6s  ETA 2m39s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 14/48]  cc.portamento                     rawSTFT=        0    4.7s  ETA 2m34s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 15/48]  cc.reverb                         rawSTFT=    231.8    4.4s  ETA 2m29s  gated:log_stft;log_mel;mfcc
+  [ 16/48]  cc.chorus                         rawSTFT=    208.3    4.9s  ETA 2m26s  gated:log_stft;log_mel;mfcc
+  [ 17/48]  cc.tremolo                        rawSTFT=    25.49    5.0s  ETA 2m22s  gated:log_stft;log_mel;mfcc
+  [ 18/48]  cc.phaser                         rawSTFT=    5.711    4.7s  ETA 2m17s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 19/48]  cc.detune                         rawSTFT=    9.021    4.6s  ETA 2m13s  gated:log_stft;log_mel;mfcc
+  [ 20/48]  gen.vol_attack                    rawSTFT=    1.968    4.7s  ETA 2m08s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 21/48]  gen.vol_hold                      rawSTFT=    12.85    4.6s  ETA 2m04s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 22/48]  gen.vol_decay                     rawSTFT=    2.078    4.6s  ETA 1m59s  gated:log_stft;log_mel;mfcc;centroid
+  [ 23/48]  gen.vol_sustain                   rawSTFT=      194    4.7s  ETA 1m55s  gated:log_stft;log_mel;mfcc
+  [ 24/48]  gen.vol_release                   rawSTFT=    13.44    4.6s  ETA 1m50s  gated:log_stft;log_mel;mfcc;centroid
+  [ 25/48]  gen.attenuation                   rawSTFT=        0    4.7s  ETA 1m46s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 26/48]  gen.mod_attack                    rawSTFT=    10.77    4.6s  ETA 1m41s  gated:log_stft;log_mel;mfcc
+  [ 27/48]  gen.mod_hold                      rawSTFT=    3.705    4.6s  ETA 1m36s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 28/48]  gen.mod_decay                     rawSTFT=        0    4.8s  ETA 1m32s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 29/48]  gen.mod_sustain                   rawSTFT=     2099    4.8s  ETA 1m27s
+  [ 30/48]  gen.mod_release                   rawSTFT=    8.812    4.7s  ETA 1m23s  gated:log_stft;log_mel;mfcc
+  [ 31/48]  gen.filter_fc                     rawSTFT=        0    5.0s  ETA 1m18s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 32/48]  gen.filter_q                      rawSTFT=    14.63    4.8s  ETA 1m14s  gated:log_stft;log_mel;mfcc
+  [ 33/48]  gen.mod_env_flt                   rawSTFT=    26.48    4.7s  ETA 1m09s
+  [ 34/48]  gen.mod_lfo_flt                   rawSTFT=     8.55    4.7s  ETA 1m05s  gated:log_stft;log_mel;mfcc
+  [ 35/48]  gen.mod_lfo_freq                  rawSTFT=    5.584    4.7s  ETA 1m00s  gated:log_stft;log_mel;mfcc
+  [ 36/48]  gen.mod_lfo_dly                   rawSTFT=        0    4.7s  ETA 0m55s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 37/48]  gen.vib_lfo_freq                  rawSTFT=    3.763    4.7s  ETA 0m51s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 38/48]  gen.vib_lfo_dly                   rawSTFT=        0    4.7s  ETA 0m46s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 39/48]  gen.mod_lfo_pit                   rawSTFT=    2.961    4.7s  ETA 0m41s  gated:log_stft;log_mel;mfcc
+  [ 40/48]  gen.vib_lfo_pit                   rawSTFT=    1.904    4.7s  ETA 0m37s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 41/48]  gen.mod_env_pit                   rawSTFT=    3.602    4.6s  ETA 0m32s  gated:log_stft;log_mel;mfcc;centroid
+  [ 42/48]  gen.coarse_tune                   rawSTFT=    1.965    4.6s  ETA 0m27s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 43/48]  gen.fine_tune                     rawSTFT=    2.185    4.6s  ETA 0m23s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 44/48]  gen.scale_tuning                  rawSTFT=    1.789    4.6s  ETA 0m18s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 45/48]  gen.mod_lfo_vol                   rawSTFT=        0    4.7s  ETA 0m13s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 46/48]  gen.reverb_send                   rawSTFT=    1.962    4.6s  ETA 0m09s  gated:rms;log_stft;log_mel;mfcc
+  [ 47/48]  gen.chorus_send                   rawSTFT=    3.576    4.6s  ETA 0m04s  gated:rms;log_stft;log_mel;mfcc;centroid
+  [ 48/48]  gen.sample_start                  rawSTFT=        0    4.7s  ETA 0m00s  gated:rms;log_stft;log_mel;mfcc;centroid
+
+======================================================================
+  FluidSynth — top-15 by S_i (magnitude)
+======================================================================
+    #  parameter                        S_i  S_shape     nm_rms  nm_log_stft  nm_log_mel    nm_mfcc  nm_centroid
+    1  gen.mod_sustain               1.0000   0.2355     1.0000     1.0000     1.0000     1.0000     1.0000
+    2  cc.expression                 0.4183   0.3021     0.5799     0.3666     0.3379     0.3286     0.4783
+    3  cc.balance                    0.0855   0.2573     0.1754     0.0000     0.0731     0.0679     0.1111
+    4  cc.pan                        0.0769   0.2122     0.1110     0.0000     0.0919     0.0793     0.1025
+    5  note.pitch_bend               0.0468   0.2181     0.0200     0.0000     0.1038     0.0901     0.0199
+    6  cc.brightness                 0.0281   0.0269     0.0054     0.0432     0.0351     0.0308     0.0258
+    7  cc.modulation                 0.0158   0.2156     0.0382     0.0000     0.0000     0.0000     0.0410
+    8  cc.reverb                     0.0103   0.1213     0.0172     0.0000     0.0000     0.0000     0.0343
+    9  gen.mod_env_flt               0.0086   0.0170     0.0053     0.0126     0.0127     0.0120     0.0005
+   10  cc.chorus                     0.0048   0.1441     0.0156     0.0000     0.0000     0.0000     0.0082
+   11  cc.tremolo                    0.0004   0.0083     0.0008     0.0000     0.0000     0.0000     0.0011
+   12  gen.vol_sustain               0.0003   0.0155     0.0000     0.0000     0.0000     0.0000     0.0015
+   13  gen.mod_release               0.0002   0.0059     0.0006     0.0000     0.0000     0.0000     0.0006
+   14  gen.mod_attack                0.0002   0.0052     0.0003     0.0000     0.0000     0.0000     0.0006
+   15  gen.mod_lfo_flt               0.0001   0.0063     0.0005     0.0000     0.0000     0.0000     0.0002
+
+  Completed in 3m43s  (48 parameters x 101 renders)
+  CSV    ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\fluidsynth\perturbation_sensitivity.csv
+  Figure ->  C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\figures\fluidsynth_perturbation_top15.png
+
+  RUN END  2026-07-13T01:45:17  (duration 3m43s)

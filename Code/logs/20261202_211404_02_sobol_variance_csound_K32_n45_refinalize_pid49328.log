@@ -1,0 +1,22 @@
+﻿======================================================================
+  RUN LOG  20261202_211404_02_sobol_variance_csound_K32_n45_refinalize_pid49328.log
+  started  : 2026-12-02T21:14:04
+  script   : 02_sobol_variance  (tag: csound_K32_n45_refinalize)
+  argv     : 02_sobol_variance.py --refinalize --synth csound --note 45 --n-sobol 32
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_211404_02_sobol_variance_csound_K32_n45_refinalize_pid49328.log
+
+  Excluded (not analysed, see conditioning.py): amp.alpha, lfo2.flt_depth, mod.depth, rev.damp
+  Refinalized 48 parameters (no rendering). Top-5 by V:
+    1. flt.type                     V=1.4868e+06
+    2. del.mix                      V=76494
+    3. del.time                     V=59399
+    4. cho.rate                     V=52322
+    5. amp.attack                   V=51471
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\csound\sobol_variance_K32_n45.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\csound_sobol_variance_top15_K32_n45.png
+
+  RUN END  2026-12-02T21:14:04  (duration 0m00s)

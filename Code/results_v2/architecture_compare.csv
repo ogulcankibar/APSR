@@ -1,0 +1,127 @@
+patch,architecture,parameter,label,block,S_i,S_rank,V_log_stft,V_rank
+pedalboard,subtractive,amp.alpha,amp env curve,shared,0.119239,26.0,37447.5,13.0
+pedalboard,subtractive,amp.attack,amp env attack,shared,0.022240,45.0,1864.48,42.0
+pedalboard,subtractive,amp.decay,amp env decay,shared,0.000000,54.0,5.8256e-24,54.0
+pedalboard,subtractive,amp.release,amp env release,shared,0.291243,7.0,33979.7,14.0
+pedalboard,subtractive,amp.sustain,amp env sustain,shared,0.237981,10.0,48518.6,8.0
+pedalboard,subtractive,cho.centre_delay,chorus centre delay,shared,0.248871,9.0,67999.2,6.0
+pedalboard,subtractive,cho.depth,chorus depth,shared,0.266642,8.0,71939,5.0
+pedalboard,subtractive,cho.mix,chorus mix,shared,0.172244,17.0,44461.7,10.0
+pedalboard,subtractive,cho.rate,chorus rate,shared,0.296497,6.0,77006.6,4.0
+pedalboard,subtractive,del.feedback,delay feedback,shared,0.164057,20.0,27316.6,15.0
+pedalboard,subtractive,del.filter_hz,delay tone filter,shared,0.165925,18.0,18982.4,17.0
+pedalboard,subtractive,del.mix,delay mix,shared,0.308643,4.0,82874.7,3.0
+pedalboard,subtractive,del.time,delay time,shared,0.370028,3.0,95440,2.0
+pedalboard,subtractive,dist.drive_db,distortion drive,shared,0.144302,22.0,37965,12.0
+pedalboard,subtractive,dist.mix,distortion mix,shared,0.097805,32.0,46677.8,9.0
+pedalboard,subtractive,dist.tone,distortion tone,shared,0.122586,25.0,9310.96,24.0
+pedalboard,subtractive,flt.cutoff,filter cutoff,source,0.419510,2.0,38552.5,11.0
+pedalboard,subtractive,flt.env_depth,filter env depth,source,0.110966,27.5,2872.7,37.5
+pedalboard,subtractive,flt.key_follow,filter key follow,source,0.000000,54.0,5.8256e-24,54.0
+pedalboard,subtractive,flt.lfo2_depth,filter LFO-2 depth,source,0.000834,52.0,0.211884,52.0
+pedalboard,subtractive,flt.mode,filter mode,source,1.000000,1.0,877757,1.0
+pedalboard,subtractive,flt.resonance,filter resonance,source,0.185788,15.0,17296.6,18.0
+pedalboard,subtractive,lfo1.amp_depth,LFO-1 amp depth,shared,0.038049,43.0,1426.01,44.0
+pedalboard,subtractive,lfo1.delay,LFO-1 onset delay,shared,0.074518,40.0,1998.04,40.0
+pedalboard,subtractive,lfo1.pitch_depth,LFO-1 pitch depth,shared,0.042333,42.0,359.78,46.0
+pedalboard,subtractive,lfo1.rate,LFO-1 rate,shared,0.110482,29.0,5000.91,29.0
+pedalboard,subtractive,lfo1.wave,LFO-1 waveform,shared,0.084495,36.0,4788.62,30.0
+pedalboard,subtractive,lfo2.delay,LFO-2 onset delay,source,0.001814,50.0,0.393538,50.0
+pedalboard,subtractive,lfo2.rate,LFO-2 rate,source,0.004556,49.0,44.291,49.0
+pedalboard,subtractive,lfo2.wave,LFO-2 waveform,source,0.001456,51.0,0.352313,51.0
+pedalboard,subtractive,master.phaser_mix,master phaser mix,shared,0.124861,24.0,8781.62,25.0
+pedalboard,subtractive,master.tune,master tune,shared,0.306538,5.0,27076.4,16.0
+pedalboard,subtractive,master.volume,master volume,shared,0.022374,44.0,214.7,47.0
+pedalboard,subtractive,mix.noise,mixer noise level,source,0.182139,16.0,53767,7.0
+pedalboard,subtractive,mix.osc1,mixer osc1,source,0.091772,33.5,4206.26,33.5
+pedalboard,subtractive,mix.osc2,mixer osc2,source,0.080829,38.5,3916.14,35.5
+pedalboard,subtractive,mod.attack,mod env attack,source,0.006991,48.0,52.6955,48.0
+pedalboard,subtractive,mod.decay,mod env decay,source,0.000000,54.0,5.8256e-24,54.0
+pedalboard,subtractive,mod.depth,mod env depth,source,0.110966,27.5,2872.7,37.5
+pedalboard,subtractive,mod.release,mod env release,source,0.084475,37.0,2414.45,39.0
+pedalboard,subtractive,mod.sustain,mod env sustain,source,0.165901,19.0,5653.8,27.0
+pedalboard,subtractive,osc1.amplitude,osc-1 level,source,0.091772,33.5,4206.26,33.5
+pedalboard,subtractive,osc1.detune_c,osc-1 detune (coarse),source,0.237862,11.0,12060.6,20.0
+pedalboard,subtractive,osc1.detune_f,osc-1 detune (fine),source,0.208075,13.0,10583.9,22.0
+pedalboard,subtractive,osc1.octave,osc-1 octave,source,0.152487,21.0,6857.46,26.0
+pedalboard,subtractive,osc1.wave,osc-1 waveform,source,0.108781,31.0,4730.98,31.0
+pedalboard,subtractive,osc2.amplitude,osc-2 level,source,0.080829,38.5,3916.14,35.5
+pedalboard,subtractive,osc2.detune_c,osc-2 detune (coarse),source,0.208895,12.0,10767,21.0
+pedalboard,subtractive,osc2.detune_f,osc-2 detune (fine),source,0.194733,14.0,10047.8,23.0
+pedalboard,subtractive,osc2.octave,osc-2 octave,source,0.131013,23.0,5642.14,28.0
+pedalboard,subtractive,osc2.wave,osc-2 waveform,source,0.110428,30.0,4692.58,32.0
+pedalboard,subtractive,rev.damp,reverb damping,shared,0.017842,47.0,1833.12,43.0
+pedalboard,subtractive,rev.room_size,reverb room size,shared,0.053830,41.0,1989.93,41.0
+pedalboard,subtractive,rev.wet,reverb wet mix,shared,0.089507,35.0,12842.9,19.0
+pedalboard,subtractive,rev.width,reverb width,shared,0.022076,46.0,1025.74,45.0
+pedalboard_fm,FM,amp.alpha,amp env curve,shared,0.073250,26.0,29170.3,22.0
+pedalboard_fm,FM,amp.attack,amp env attack,shared,0.019039,34.0,5039.56,31.0
+pedalboard_fm,FM,amp.decay,amp env decay,shared,0.000000,36.0,3.80512e-23,36.0
+pedalboard_fm,FM,amp.release,amp env release,shared,0.206177,10.0,77000.3,9.0
+pedalboard_fm,FM,amp.sustain,amp env sustain,shared,0.121522,20.0,44629.4,17.0
+pedalboard_fm,FM,cho.centre_delay,chorus centre delay,shared,0.154676,15.0,47619.1,16.0
+pedalboard_fm,FM,cho.depth,chorus depth,shared,0.279412,7.0,148927,6.0
+pedalboard_fm,FM,cho.mix,chorus mix,shared,0.148254,16.0,74565.7,11.0
+pedalboard_fm,FM,cho.rate,chorus rate,shared,0.317308,5.0,172449,5.0
+pedalboard_fm,FM,del.feedback,delay feedback,shared,0.155005,14.0,59276.2,13.0
+pedalboard_fm,FM,del.filter_hz,delay tone filter,shared,0.129087,18.0,51160.2,15.0
+pedalboard_fm,FM,del.mix,delay mix,shared,0.180502,12.0,113464,7.0
+pedalboard_fm,FM,del.time,delay time,shared,0.298642,6.0,109248,8.0
+pedalboard_fm,FM,dist.drive_db,distortion drive,shared,0.268122,9.0,321997,4.0
+pedalboard_fm,FM,dist.mix,distortion mix,shared,0.036376,31.0,18509.4,24.0
+pedalboard_fm,FM,dist.tone,distortion tone,shared,0.085571,23.0,12934.4,26.0
+pedalboard_fm,FM,fm.env_attack,FM index-env attack,source,0.066752,28.0,12540.2,27.0
+pedalboard_fm,FM,fm.env_decay,FM index-env decay,source,0.004597,35.0,778.93,35.0
+pedalboard_fm,FM,fm.env_depth,FM env depth,source,0.268587,8.0,73011,12.0
+pedalboard_fm,FM,fm.env_release,FM index-env release,source,0.073325,25.0,7959.71,28.0
+pedalboard_fm,FM,fm.env_sustain,FM index-env sustain,source,0.084848,24.0,16082.3,25.0
+pedalboard_fm,FM,fm.fine,FM fine ratio,source,0.341585,4.0,74931.8,10.0
+pedalboard_fm,FM,fm.index,FM index,source,0.507823,3.0,371721,2.0
+pedalboard_fm,FM,fm.ratio,FM ratio,source,1.000000,1.0,981640,1.0
+pedalboard_fm,FM,lfo1.amp_depth,LFO-1 amp depth,shared,0.039336,30.0,4315.46,32.0
+pedalboard_fm,FM,lfo1.delay,LFO-1 onset delay,shared,0.157034,13.0,43654.8,18.0
+pedalboard_fm,FM,lfo1.pitch_depth,LFO-1 pitch depth,shared,0.142800,17.0,29525.9,21.0
+pedalboard_fm,FM,lfo1.rate,LFO-1 rate,shared,0.185163,11.0,34666.4,20.0
+pedalboard_fm,FM,lfo1.wave,LFO-1 waveform,shared,0.123295,19.0,28904.9,23.0
+pedalboard_fm,FM,master.phaser_mix,master phaser mix,shared,0.067913,27.0,6248.76,30.0
+pedalboard_fm,FM,master.tune,master tune,shared,0.603106,2.0,322436,3.0
+pedalboard_fm,FM,master.volume,master volume,shared,0.103304,22.0,54588.8,14.0
+pedalboard_fm,FM,rev.damp,reverb damping,shared,0.020776,33.0,2436.04,33.0
+pedalboard_fm,FM,rev.room_size,reverb room size,shared,0.049510,29.0,7235.69,29.0
+pedalboard_fm,FM,rev.wet,reverb wet mix,shared,0.107862,21.0,37955.2,19.0
+pedalboard_fm,FM,rev.width,reverb width,shared,0.024736,32.0,2152.07,34.0
+pedalboard_add,additive,add.decay,additive decay,source,0.332703,11.0,57742.1,9.0
+pedalboard_add,additive,add.decay_tilt,additive decay tilt,source,0.466616,4.0,117632,3.0
+pedalboard_add,additive,add.detune,additive detune,source,0.404302,6.0,31815.8,13.0
+pedalboard_add,additive,add.even,additive even partials,source,0.134810,24.0,14955,21.0
+pedalboard_add,additive,add.inharm,additive inharmonicity,source,0.270970,14.0,48159.4,11.0
+pedalboard_add,additive,add.partials,additive partials,source,0.376438,8.0,160910,2.0
+pedalboard_add,additive,add.tilt,additive spectral tilt,source,0.545071,3.0,103168,5.0
+pedalboard_add,additive,amp.alpha,amp env curve,shared,0.149293,23.0,20668.3,18.0
+pedalboard_add,additive,amp.attack,amp env attack,shared,0.038106,31.0,4471.56,30.0
+pedalboard_add,additive,amp.decay,amp env decay,shared,0.000000,35.0,4.75399e-23,35.0
+pedalboard_add,additive,amp.release,amp env release,shared,0.277321,13.0,15708.4,20.0
+pedalboard_add,additive,amp.sustain,amp env sustain,shared,0.260068,15.0,11302.6,24.0
+pedalboard_add,additive,cho.centre_delay,chorus centre delay,shared,0.245861,17.0,28795.4,14.0
+pedalboard_add,additive,cho.depth,chorus depth,shared,0.363624,9.0,74375.6,7.0
+pedalboard_add,additive,cho.mix,chorus mix,shared,0.217734,19.0,44725,12.0
+pedalboard_add,additive,cho.rate,chorus rate,shared,0.392716,7.0,87143.4,6.0
+pedalboard_add,additive,del.feedback,delay feedback,shared,0.466044,5.0,63924.1,8.0
+pedalboard_add,additive,del.filter_hz,delay tone filter,shared,0.166507,22.0,26521.2,16.0
+pedalboard_add,additive,del.mix,delay mix,shared,0.362509,10.0,54277,10.0
+pedalboard_add,additive,del.time,delay time,shared,0.631897,2.0,113289,4.0
+pedalboard_add,additive,dist.drive_db,distortion drive,shared,0.188111,20.0,23164.7,17.0
+pedalboard_add,additive,dist.mix,distortion mix,shared,0.034187,32.0,5301.59,27.0
+pedalboard_add,additive,dist.tone,distortion tone,shared,0.131579,26.0,14813.7,22.0
+pedalboard_add,additive,lfo1.amp_depth,LFO-1 amp depth,shared,0.055607,29.0,4874.53,29.0
+pedalboard_add,additive,lfo1.delay,LFO-1 onset delay,shared,0.238095,18.0,28519.8,15.0
+pedalboard_add,additive,lfo1.pitch_depth,LFO-1 pitch depth,shared,0.319048,12.0,8302.29,26.0
+pedalboard_add,additive,lfo1.rate,LFO-1 rate,shared,0.249181,16.0,15739.2,19.0
+pedalboard_add,additive,lfo1.wave,LFO-1 waveform,shared,0.177246,21.0,11096,25.0
+pedalboard_add,additive,master.phaser_mix,master phaser mix,shared,0.103963,27.0,5193.54,28.0
+pedalboard_add,additive,master.tune,master tune,shared,0.934119,1.0,246016,1.0
+pedalboard_add,additive,master.volume,master volume,shared,0.044818,30.0,1554.25,33.0
+pedalboard_add,additive,rev.damp,reverb damping,shared,0.026358,34.0,1813.73,32.0
+pedalboard_add,additive,rev.room_size,reverb room size,shared,0.068158,28.0,4422.57,31.0
+pedalboard_add,additive,rev.wet,reverb wet mix,shared,0.133037,25.0,13362,23.0
+pedalboard_add,additive,rev.width,reverb width,shared,0.028418,33.0,977.822,34.0

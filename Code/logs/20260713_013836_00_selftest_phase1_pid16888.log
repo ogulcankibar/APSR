@@ -1,0 +1,43 @@
+﻿======================================================================
+  RUN LOG  20260713_013836_00_selftest_phase1_pid16888.log
+  started  : 2026-07-13T01:38:36
+  script   : 00_selftest_phase1
+  argv     : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\00_selftest_phase1.py
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+================================================================
+  Phase 1 self-test — conditioning.py + metrics.py
+  Loudness method: EBU R128 (-23 LUFS)
+================================================================
+
+conditioning.py
+  [PASS] MIDI trigger is A4 / 1.0 s / velocity 64  (note=69, dur=1.000, vel=64)
+  [PASS] ensure_length pads short clips
+  [PASS] ensure_length trims long clips
+  [PASS] normalise_lufs equalises gain (RMS ratio ~ 1)  (ratio=1.0000)
+  [PASS] silence passes gate unchanged
+  [PASS] baseline pins note.velocity and cc.volume to 64/127  (base=[0.5038999915122986, 0.5038999915122986, 0.5])
+  [PASS] active indices exclude note.velocity and cc.volume
+
+metrics.py
+  [PASS] log_stft shape [513, T]  (shape=(513, 559), T_expected=559)
+  [PASS] log_mel shape [128, T]
+  [PASS] mfcc shape [40, T]
+  [PASS] centroid(440) < centroid(880)  (440 Hz vs 881 Hz)
+  [PASS] deviation vs itself is 0 on all metrics
+  [PASS] 440->880 deviation positive on spectral metrics  (rms=0.00388, log_stft=506, log_mel=669, mfcc=641, centroid=441)
+  [PASS] gain-only change ~ eliminated by conditioning  (gain log_mel=6.93e-11 vs spectral 669)
+  [PASS] minmax: constant column -> 0
+  [PASS] S_i: responsive sweep >> flat sweep  (S_responsive=0.4937, S_flat=0.000000)
+  [PASS] per-metric means are in [0, 1]
+  [PASS] noise gate zeroes sub-floor metrics  (S_noise=0.0, gated=5/5)
+  [PASS] noise gate leaves real signal untouched
+  [PASS] feature_scalars returns 5 finite values  (rms=0.077, log_stft_energy=-7.64, log_mel_energy=-5.82, mfcc_norm=72, centroid=440)
+
+================================================================
+  20/20 checks passed
+================================================================
+
+  RUN END  2026-07-13T01:38:50  (duration 0m14s)

@@ -1,0 +1,7 @@
+pair,test,spearman_rho,kendall_tau
+subtractive vs FM,Sweep,0.804598,0.624339
+subtractive vs FM,Variance,0.703886,0.539683
+subtractive vs additive,Sweep,0.821018,0.671958
+subtractive vs additive,Variance,0.786535,0.619048
+FM vs additive,Sweep,0.917351,0.783069
+FM vs additive,Variance,0.840175,0.698413

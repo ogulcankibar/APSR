@@ -1,0 +1,28 @@
+﻿======================================================================
+  RUN LOG  20260812_043328_10_export_sweep_audio_pyo_pid34588.log
+  started  : 2026-08-12T04:33:28
+  script   : 10_export_sweep_audio  (tag: pyo)
+  argv     : 10_export_sweep_audio.py --synth pyo --all
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260812_043328_10_export_sweep_audio_pyo_pid34588.log
+
+  Initialising Pyo ...
+
+WxPython is not found for the current python version.
+Pyo will use a minimal GUI toolkit written with Tkinter (if available).
+This toolkit has limited functionnalities and is no more
+maintained or updated. If you want to use all of pyo's
+GUI features, you should install WxPython, available here:
+http://www.wxpython.org/
+
+======================================================================
+  Sweep audio export — Pyo
+  Parameters   : 56  (osc1.wave, osc1.amplitude, osc1.detune_c, osc1.detune_f, osc1.octave, osc2.wave ...)
+  Values       : 101 per parameter, 0.0 to 1.0  (includes 0.5)
+  Renders      : 5656
+  Conditioning : EBU R128 (-23 LUFS)
+  Output       : C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pyo\audio_cache_sweep
+  Seeds        : 42 (torch seeded)
+======================================================================

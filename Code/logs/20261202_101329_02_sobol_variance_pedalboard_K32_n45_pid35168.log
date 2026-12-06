@@ -1,0 +1,105 @@
+﻿======================================================================
+  RUN LOG  20261202_101329_02_sobol_variance_pedalboard_K32_n45_pid35168.log
+  started  : 2026-12-02T10:13:29
+  script   : 02_sobol_variance  (tag: pedalboard_K32_n45)
+  argv     : 02_sobol_variance.py --synth pedalboard --note 45 --n-sobol 32 --no-export
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20261202_101329_02_sobol_variance_pedalboard_K32_n45_pid35168.log
+
+======================================================================
+  Test 2 — Sobol Output-Variance Validation (V_i)
+  Synth        : Pedalboard  (56 analysed / 56 total parameters)
+  Trigger      : note 45 (110 Hz), 1.0s, velocity 64  |  clip 3.0s @ 48000 Hz  |  A2_note_110Hz.mid
+  Sobol K      : 32 deterministic quasi-uniform values (same set for every parameter)
+  Conditioning : EBU R128 (-23 LUFS)
+  V_i maps     : log_stft, log_mel, mfcc, rms_env, centroid  (headline: log_stft)
+  Audio cache  : DISABLED (--no-export)
+  Ablation     : outputs suffixed '_K32_n45'
+======================================================================
+  Rendering baseline (1 warm-up + 2 for the variance floor)...
+  Var floor    : log_stft=0, log_mel=0, mfcc=0, rms_env=0, centroid=0
+  [  1/56]  osc1.wave                         V=      2077.3    1.9s  ETA 1m43s
+  [  2/56]  osc1.amplitude                    V=        1945    1.8s  ETA 1m40s
+  [  3/56]  osc1.detune_c                     V=      5997.9    1.8s  ETA 1m37s
+  [  4/56]  osc1.detune_f                     V=      6081.5    1.8s  ETA 1m34s
+  [  5/56]  osc1.octave                       V=      3362.4    1.8s  ETA 1m32s
+  [  6/56]  osc2.wave                         V=        2062    1.8s  ETA 1m30s
+  [  7/56]  osc2.amplitude                    V=      1932.8    1.8s  ETA 1m28s
+  [  8/56]  osc2.detune_c                     V=      5965.4    1.8s  ETA 1m26s
+  [  9/56]  osc2.detune_f                     V=      6053.2    1.8s  ETA 1m24s
+  [ 10/56]  osc2.octave                       V=      3363.5    1.8s  ETA 1m23s
+  [ 11/56]  mix.osc1                          V=        1945    1.8s  ETA 1m21s
+  [ 12/56]  mix.osc2                          V=      1932.8    1.8s  ETA 1m19s
+  [ 13/56]  mix.noise                         V=       37849    1.8s  ETA 1m17s
+  [ 14/56]  amp.attack                        V=      2083.1    1.8s  ETA 1m15s
+  [ 15/56]  amp.decay                         V=  3.5419e-25    1.8s  ETA 1m13s
+  [ 16/56]  amp.sustain                       V=       55920    1.8s  ETA 1m12s
+  [ 17/56]  amp.release                       V=       36528    2.0s  ETA 1m10s
+  [ 18/56]  amp.alpha                         V=       52920    1.8s  ETA 1m09s
+  [ 19/56]  mod.attack                        V=      63.967    1.8s  ETA 1m07s
+  [ 20/56]  mod.decay                         V=  3.5419e-25    1.9s  ETA 1m05s
+  [ 21/56]  mod.sustain                       V=      6269.7    1.8s  ETA 1m03s
+  [ 22/56]  mod.release                       V=      2826.9    1.8s  ETA 1m01s
+  [ 23/56]  mod.depth                         V=      3181.5    1.8s  ETA 0m59s
+  [ 24/56]  flt.cutoff                        V=       37726    1.8s  ETA 0m58s
+  [ 25/56]  flt.resonance                     V=      9581.8    1.8s  ETA 0m56s
+  [ 26/56]  flt.mode                          V=   9.306e+05    1.8s  ETA 0m54s
+  [ 27/56]  flt.env_depth                     V=      3181.5    1.8s  ETA 0m52s
+  [ 28/56]  flt.lfo2_depth                    V=     0.54274    1.8s  ETA 0m50s
+  [ 29/56]  flt.key_follow                    V=      331.75    1.8s  ETA 0m48s
+  [ 30/56]  lfo1.rate                         V=        4399    1.8s  ETA 0m46s
+  [ 31/56]  lfo1.pitch_depth                  V=      28.671    1.8s  ETA 0m45s
+  [ 32/56]  lfo1.amp_depth                    V=      1426.5    1.8s  ETA 0m43s
+  [ 33/56]  lfo1.wave                         V=      4567.3    1.7s  ETA 0m41s
+  [ 34/56]  lfo1.delay                        V=      1507.9    1.8s  ETA 0m39s
+  [ 35/56]  lfo2.rate                         V=      179.59    1.8s  ETA 0m37s
+  [ 36/56]  lfo2.flt_depth                    V=  3.5419e-25    1.8s  ETA 0m36s
+  [ 37/56]  lfo2.wave                         V=     0.41747    1.8s  ETA 0m34s
+  [ 38/56]  lfo2.delay                        V=     0.51008    1.8s  ETA 0m32s
+  [ 39/56]  rev.room_size                     V=      1903.4    1.8s  ETA 0m30s
+  [ 40/56]  rev.wet                           V=       12697    1.8s  ETA 0m28s
+  [ 41/56]  rev.damp                          V=      1957.5    1.8s  ETA 0m26s
+  [ 42/56]  rev.width                         V=      1044.1    1.8s  ETA 0m25s
+  [ 43/56]  cho.rate                          V=       75587    1.8s  ETA 0m23s
+  [ 44/56]  cho.depth                         V=       71663    1.8s  ETA 0m21s
+  [ 45/56]  cho.mix                           V=       44443    1.8s  ETA 0m19s
+  [ 46/56]  cho.centre_delay                  V=       69290    1.8s  ETA 0m17s
+  [ 47/56]  del.time                          V=       96402    1.8s  ETA 0m16s
+  [ 48/56]  del.feedback                      V=       28035    1.8s  ETA 0m14s
+  [ 49/56]  del.mix                           V=       80186    2.0s  ETA 0m12s
+  [ 50/56]  del.filter_hz                     V=       18604    1.9s  ETA 0m10s
+  [ 51/56]  dist.drive_db                     V=       38105    1.9s  ETA 0m09s
+  [ 52/56]  dist.tone                         V=       10554    1.9s  ETA 0m07s
+  [ 53/56]  dist.mix                          V=       48792    1.9s  ETA 0m05s
+  [ 54/56]  master.volume                     V=      95.064    1.8s  ETA 0m03s
+  [ 55/56]  master.tune                       V=       13672    1.9s  ETA 0m01s
+  [ 56/56]  master.phaser_mix                 V=      9179.2    1.9s  ETA 0m00s
+
+======================================================================
+  Pedalboard — top-15 by V_i (log_stft map)
+======================================================================
+    #  parameter                      V_log_stft     V_log_mel        V_mfcc     V_rms_env    V_centroid
+    1  flt.mode                        9.306e+05         96906         87211      0.055912    2.3605e+09
+    2  del.time                            96402         16798         12591       0.05893    1.1557e+07
+    3  del.mix                             80186         15823         13810       0.11874    4.3745e+06
+    4  cho.rate                            75587         13348        8740.3     0.0032033    2.4763e+07
+    5  cho.depth                           71663         11774        7419.8     0.0026637    1.2269e+07
+    6  cho.centre_delay                    69290         10855        6944.4      0.003264    9.2821e+06
+    7  amp.sustain                         55920         11078        9785.8      0.057245     2.782e+06
+    8  amp.alpha                           52920         14145         13640      0.029451    1.8827e+07
+    9  dist.mix                            48792        256.93        242.07    0.00052753    2.6208e+08
+   10  cho.mix                             44443        6478.9        4112.7     0.0023273    2.2215e+07
+   11  dist.drive_db                       38105        1607.2        1160.9    0.00056243    1.3348e+08
+   12  mix.noise                           37849        6096.8        4544.8     0.0024203    1.4688e+08
+   13  flt.cutoff                          37726         35987         34574      0.017823    4.9424e+08
+   14  amp.release                         36528        9467.4        8133.6      0.033413    1.0726e+07
+   15  del.feedback                        28035        4672.7        3555.5       0.02129    1.8163e+06
+
+  Completed in 1m42s  (56 parameters x 32 renders)
+  CSV    ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\Code\results_v2\pedalboard\sobol_variance_K32_n45.csv
+  Figure ->  D:\HyDiFlow-Synth\Automated_Parameter_Selection\figures\pedalboard_sobol_variance_top15_K32_n45.png
+
+  RUN END  2026-12-02T10:15:12  (duration 1m42s)

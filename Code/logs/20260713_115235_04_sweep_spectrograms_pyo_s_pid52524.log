@@ -1,0 +1,32 @@
+﻿======================================================================
+  RUN LOG  20260713_115235_04_sweep_spectrograms_pyo_s_pid52524.log
+  started  : 2026-07-13T11:52:35
+  script   : 04_sweep_spectrograms  (tag: pyo_s)
+  argv     : 04_sweep_spectrograms.py --synth pyo
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260713_115235_04_sweep_spectrograms_pyo_s_pid52524.log
+============================================================
+  Sweep Spectrogram Grids
+  Rank-1 by    : S_i
+  Sweep values : [0.0, 0.25, 0.5, 0.75, 1.0]
+  Synthesizers : ['pyo']
+============================================================
+
+============================================================
+  Pyo  —  Sweep Spectrograms
+============================================================
+  Rank-1 parameter (S_i): del.mix   S_i=0.6939
+  Initialising Pyo ...
+
+WxPython is not found for the current python version.
+Pyo will use a minimal GUI toolkit written with Tkinter (if available).
+This toolkit has limited functionnalities and is no more
+maintained or updated. If you want to use all of pyo's
+GUI features, you should install WxPython, available here:
+http://www.wxpython.org/
+
+  PyoSynth(n_parameters=56, sr=48000, midi_note=69, duration=1.00s)
+  Rendering 5 audio clips (param_idx=48) ...

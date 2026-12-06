@@ -1,0 +1,32 @@
+﻿======================================================================
+  RUN LOG  20260708_150634_00_smoke_test_torchsynth_pid63656.log
+  started  : 2026-07-08T15:06:34
+  script   : 00_smoke_test  (tag: torchsynth)
+  argv     : 00_smoke_test.py --synth torchsynth --device cuda
+  python   : 3.9.13  (Windows-10-10.0.26200-SP0)
+  numpy    : 2.0.2
+  torch    : 2.8.0+cu128  cuda=12.8
+======================================================================
+  Log file: C:\Users\Ogulcan\Desktop\BAU_PhD\HyDiFlow-Synth\Automated_Parameter_Selection\Code\logs\20260708_150634_00_smoke_test_torchsynth_pid63656.log
+  Trigger : note 69, velocity 64, clip 3.0s @ 48000 Hz | EBU R128 (-23 LUFS)
+
+==================================================================
+  TorchSynth
+==================================================================
+  create        : ok (0.3s)
+  parameters    : 76 analysed / 76 total
+  render/clip   : 0.60s
+  deterministic : True
+  mini sweep    : ok — 'adsr1.attack' rawSTFT dev at 0.0/1.0 = 270.4 / 0
+  mini variance : ok — V(log_stft) over 3 clips = 2.438e+04
+  projected     : Test 1 ≈ 76m   Test 2 ≈ 48m   (76×101 / 76×64 renders)
+
+==================================================================
+  SUMMARY
+==================================================================
+  synth        status params  s/clip  determ.  ~Test1  ~Test2
+  torchsynth   PASS       76    0.60      yes     76m     48m
+
+  ALL CLEAR — safe to start the real runs.
+
+  RUN END  2026-07-08T15:06:36  (duration 0m02s)
