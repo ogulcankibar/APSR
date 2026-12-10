@@ -23,7 +23,7 @@ headline results). Run every script from this folder.
 | `11_top15_tables.py` | Top-15 tables per backend (Markdown + LaTeX). |
 | `12_sobol_schematic.py` | Variance Test schematic figure (pure drawing). |
 | `13_window_reanalysis.py` | Variance Test on a time window of the exported clips (no rendering). |
-| `14_fluidsynth_repeat_check.py` | FluidSynth repeatability check: Sweep Test of inert controls repeated in fresh processes, every render logged (renders audio). |
+| `14_fluidsynth_repeat_check.py` | FluidSynth repeatability check: sweeps of three controls that cannot change the sound in this setup, repeated in fresh processes, every render logged (renders audio). |
 | `16_fluidsynth_generator_check.py` | Verifies the SoundFont generator mapping, each generator at p = 0 and 1 (renders audio). |
 | `17_make_trigger_midi.py` | Writes the second-pitch trigger files (A2, A5) from the A4 file. |
 | `19_e6_patch_check.py` | FM and additive Pedalboard patches: lists controls that change nothing (renders audio). → `results_v2/<patch>/patch_check.csv` |

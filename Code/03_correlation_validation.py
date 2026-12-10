@@ -2,18 +2,19 @@
 """
 03_correlation_validation.py
 ----------------------------
-System validation via rank correlation.
+Agreement between the two scores, as a rank correlation.
 
 For each backend, loads the two per-parameter score lists:
     S list — local sweep sensitivity S_i      (01_perturbation_sensitivity.py)
     V list — Sobol output variance V_i        (02_sobol_variance.py,
                                                headline log-STFT map)
 aligns them by parameter name and computes the Spearman rank correlation
-rho(S, V). High rho = the two independent tests agree on which parameters
-matter -> the framework is validated on a variance basis.
+rho(S, V). High rho = the two scores order the parameters alike. Both tests
+move one parameter over a uniform grid around the same anchor, so this is a
+check of internal consistency, not an independent validation of the ranking.
 
 Metric symmetry: S_i aggregates five
-fingerprints while the headline V uses only the log-STFT map. This script
+descriptors while the headline V uses only the log-STFT map. This script
 therefore ALSO builds the fully symmetric aggregate
     V_agg = mean over the five V columns, each min-max normalised ACROSS
             parameters (mirroring the S_i aggregation of Eq. 2)
@@ -30,13 +31,13 @@ Output: results_v2/validation_summary_K<K>.csv          (rho per backend)
         results_v2/<synth>/validation_pairs_K<K>.csv    (aligned S,V + ranks)
         ../figures/<synth>_rank_agreement_K<K>.png      (rank slope chart)
 The K suffix defaults to _K128 (the canonical Sobol run); pass --v-suffix
-to validate against another K. No rendering — pure post-processing.
+to compare with another K. No rendering — pure post-processing.
 
 Usage:
     python 03_correlation_validation.py            # all backends, K=128 run
     python 03_correlation_validation.py --synth pyo
     python 03_correlation_validation.py --v-suffix _K64
-        # validates S_i against the K=64 Sobol side run
+        # compares S_i with the K=64 Variance Test side run
         # (sobol_variance_K64.csv) -> *_K64 outputs
 """
 
@@ -113,13 +114,13 @@ def plot_rank_agreement(names: list[str], s_rank: np.ndarray,
                         v_rank: np.ndarray, movers: list[int],
                         fig_path: Path) -> Path:
     """Rank slope chart: one line per parameter from its Sweep Test rank to
-    its Sobol Test rank.
+    its Variance Test rank.
 
     Why ranks: an S-vs-V scatter stays hard to
     read even after density colouring, because the variance axis spans ~30
     decades and most parameters collapse into one corner of the frame.
     Spearman's rho is a statement about RANKS, so the ranks are plotted
-    directly. A horizontal line means the two independent tests place that
+    directly. A horizontal line means the two tests place that
     parameter identically, and the overall flatness of the bundle is the
     visual form of rho. No log axis, no overplotting of identical values.
 
@@ -130,7 +131,7 @@ def plot_rank_agreement(names: list[str], s_rank: np.ndarray,
     Layout: the parameter names do not sit beside the plot, where they would
     take over half of the 82 mm panel and squeeze the slope into a narrow
     strip. The slope spans the panel between two labelled rank axes (Sweep Test on
-    the left, Sobol Test on the right). Each disagreement carries a number
+    the left, Variance Test on the right). Each disagreement carries a number
     on its own line, and a key below the plot names it with its two ranks.
     Line colours and styles are explained in the LaTeX caption, so the
     image has no legend."""
@@ -240,7 +241,7 @@ def plot_rank_agreement(names: list[str], s_rank: np.ndarray,
     for side in ("top", "bottom"):
         ax.spines[side].set_visible(False)
 
-    # Right-hand axis: the same rank scale, read for the Sobol Test.
+    # Right-hand axis: the same rank scale, read for the Variance Test.
     ax2 = ax.twinx()
     ax2.set_ylim(ax.get_ylim())
     ax2.set_yticks(ticks)
@@ -344,17 +345,17 @@ def main() -> None:
         sys.stdout.reconfigure(encoding="utf-8")
 
     ap = argparse.ArgumentParser(
-        description="Step 4: Spearman validation between S_i and V_i lists")
+        description="Spearman rank correlation between the S_i and V_i lists")
     ap.add_argument("--synth", default=None, choices=sorted(_DISPLAY),
                     help="Single backend (default: all with both CSVs present)")
     ap.add_argument("--v-suffix", default="_K128", metavar="SFX",
-                    help="K suffix of the Sobol run to validate against:\n"
+                    help="K suffix of the Variance Test run to compare with:\n"
                          "reads sobol_variance<SFX>.csv and writes matching\n"
                          "suffixed pairs/scatter/summary outputs.\n"
                          "Default '_K128' (the canonical run); use '_K64'\n"
                          "for the convergence side run.")
     ap.add_argument("--s-suffix", default="", metavar="SFX",
-                    help="Suffix of the Sweep run to validate (e.g. '_fp3'\n"
+                    help="Suffix of the Sweep Test run to compare (e.g. '_fp3'\n"
                          "for the pooled-floor ablation): reads\n"
                          "perturbation_sensitivity<SFX>.csv. Default: the\n"
                          "canonical unsuffixed file. Output names carry\n"
@@ -396,7 +397,7 @@ def main() -> None:
             w.writeheader()
             w.writerows(rows)
         print(f"\n{'=' * 66}")
-        print("  Cross-backend validation summary  (headline | five-map aggregate)")
+        print("  Agreement per backend  (headline | five-map aggregate)")
         print(f"{'=' * 66}")
         for r in summary:
             verdict = ("STRONG" if r["rho"] >= 0.7 else

@@ -3,14 +3,14 @@
 10_export_sweep_audio.py
 ------------------------
 Export Sweep Test audio. Script 01 renders the 101-step sweep but keeps only
-the fingerprints, so no sweep clips exist on disk; this script renders the
+the descriptors, so no sweep clips exist on disk; this script renders the
 sweep again for chosen parameters and writes the conditioned clips as WAVs.
 
 It deliberately writes NOTHING into the result CSVs. Re-running
 01_perturbation_sensitivity.py with an export flag would have been simpler,
-but it would overwrite perturbation_sensitivity.csv — and on FluidSynth, whose
-renders are not reproducible across processes, the re-run would produce
-different numbers from the ones reported in the paper. This script only ever
+but it would overwrite perturbation_sensitivity.csv — and on Pyo, whose
+renders vary from run to run, the re-run would produce different numbers
+from the ones reported in the paper. This script only ever
 creates audio.
 
 Selection (default: the five highest-ranked parameters by S_i):

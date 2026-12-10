@@ -150,7 +150,7 @@ def load_rank1(synth_name: str, rank_by: str) -> dict:
     """Return the rank-1 parameter dict from the chosen new-pipeline CSV.
 
     rank_by: 's' -> Sweep Test perturbation_sensitivity.csv (score S_i)
-             'v' -> Sobol Test sobol_variance_K128.csv      (score V_log_stft)"""
+             'v' -> Variance Test sobol_variance_K128.csv   (score V_log_stft)"""
     fname, col, label = _RANK_SOURCES[rank_by]
     csv_path = RESULTS_ROOT / synth_name / fname
     if not csv_path.exists():

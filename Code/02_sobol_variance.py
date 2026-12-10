@@ -2,7 +2,7 @@
 """
 02_sobol_variance.py
 --------------------
-Variance Test: Sobol-based output-variance validation V_i.
+Variance Test: output variance V_i of every parameter.
 
 For each analysed parameter p_i:
   1. All other parameters anchored at the conditioned baseline
@@ -330,7 +330,7 @@ def save_figure(synth_name: str, rows: list[dict], K: int, sfx: str = "") -> Pat
     sns.barplot(x=values, y=names, ax=ax, color="#6A1B9A", orient="h")
     ax.set_xscale("log")
     ax.tick_params(axis="y", labelsize=9)
-    ax.set_xlabel(f"Sobol Test output variance $V_i$ (log-STFT map, summed cell variance, "
+    ax.set_xlabel(f"Variance Test score $V_i$ (log-STFT map, summed cell variance, "
                   f"$K{{=}}{K}$ Sobol values)")
     # No figure title: the LaTeX caption carries the backend name and the
     # noise-floor note.
@@ -396,7 +396,7 @@ def supervise(args) -> int:
 
 def parse_args():
     p = argparse.ArgumentParser(
-        description="Variance Test: Sobol output-variance validation V_i",
+        description="Variance Test: output variance V_i of every parameter",
         formatter_class=argparse.RawTextHelpFormatter)
     p.add_argument("--synth", default="torchsynth", choices=sorted(_DISPLAY),
                    help="Synthesizer backend (default: torchsynth)")
@@ -583,7 +583,7 @@ def main() -> None:
               f"slightly unbalanced.")
 
     print("=" * 70)
-    print("  Variance Test — Sobol Output-Variance Validation (V_i)")
+    print("  Variance Test — Output Variance (V_i)")
     print(f"  Synth        : {_DISPLAY[args.synth]}  "
           f"({len(active)} analysed / {synth.n_parameters} total parameters)")
     normalise  = not args.no_conditioning

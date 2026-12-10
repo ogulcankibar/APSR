@@ -1,6 +1,6 @@
 # Top-15 parameters per backend
 
-Two lists per backend: the highest Sweep Test scores $S_i$, and the highest Sobol Test output variances $V_i$ (log-STFT map, $K = 128$). `Identifier` is the exact parameter name used by the backend wrapper and by every result CSV and audio folder; `Parameter` is its readable form. Ranks are average ranks, so tied parameters share a fractional rank.
+Two lists per backend: the highest Sweep Test scores $S_i$, and the highest Variance Test scores $V_i$ (log-STFT map, $K = 128$). `Identifier` is the exact parameter name used by the backend wrapper and by every result CSV and audio folder; `Parameter` is its readable form. Ranks are average ranks, so tied parameters share a fractional rank.
 
 
 ## TorchSynth
@@ -25,7 +25,7 @@ Two lists per backend: the highest Sweep Test scores $S_i$, and the highest Sobo
 | 14.5 | mod: env-1 → osc-1 amp | `mm.adsr1_vco1a` | 0.134 |
 | 14.5 | mod: env-2 → osc-1 amp | `mm.adsr2_vco1a` | 0.134 |
 
-### by Sobol Test $V_i$
+### by Variance Test $V_i$
 
 | Rank | Parameter | Identifier | $V_i$ |
 |---:|---|---|---:|
@@ -67,7 +67,7 @@ Two lists per backend: the highest Sweep Test scores $S_i$, and the highest Sobo
 | 14.0 | osc-2 detune (coarse) | `osc2.detune_c` | 0.011 |
 | 15.0 | osc-1 detune (fine) | `osc1.detune_f` | 0.009 |
 
-### by Sobol Test $V_i$
+### by Variance Test $V_i$
 
 | Rank | Parameter | Identifier | $V_i$ |
 |---:|---|---|---:|
@@ -109,7 +109,7 @@ Two lists per backend: the highest Sweep Test scores $S_i$, and the highest Sobo
 | 14.0 | osc-2 detune (fine) | `osc2.detune_f` | 0.195 |
 | 15.0 | filter resonance | `flt.resonance` | 0.186 |
 
-### by Sobol Test $V_i$
+### by Variance Test $V_i$
 
 | Rank | Parameter | Identifier | $V_i$ |
 |---:|---|---|---:|
@@ -151,7 +151,7 @@ Two lists per backend: the highest Sweep Test scores $S_i$, and the highest Sobo
 | 14.0 | chorus mix | `cho.mix` | 0.180 |
 | 15.0 | LFO-2 rate | `lfo2.rate` | 0.170 |
 
-### by Sobol Test $V_i$
+### by Variance Test $V_i$
 
 | Rank | Parameter | Identifier | $V_i$ |
 |---:|---|---|---:|
@@ -193,7 +193,7 @@ Two lists per backend: the highest Sweep Test scores $S_i$, and the highest Sobo
 | 14.0 | mod-LFO to filter (SF2) | `gen.mod_lfo_flt` | 0.141 |
 | 15.0 | fine tune (SF2) | `gen.fine_tune` | 0.140 |
 
-### by Sobol Test $V_i$
+### by Variance Test $V_i$
 
 | Rank | Parameter | Identifier | $V_i$ |
 |---:|---|---|---:|

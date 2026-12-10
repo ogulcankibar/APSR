@@ -8,7 +8,7 @@ styling and the readable parameter labels of param_display.py, and is written
 as PNG to ../figures/.
 
   A1  k_budget_convergence.png          supplementary Fig. S3, 170 mm wide
-      Sobol budget study: external validation rho(S, V_K) and internal
+      Variance Test budget study: external agreement rho(S, V_K) and internal
       stability rho(V_K, V_128) at K = 32/64/128 (visualises Table kconv).
 
   A2  sensitivity_concentration.png     main paper, 82 mm (one column)
@@ -134,7 +134,7 @@ def chart_k_convergence() -> None:
                        r"Spearman $\rho(S,\,V_K)$")
 
     # Right: distance from the full-budget ranking. Plotted as 1 - rho on a
-    # log axis because the three deterministic engines all sit above 0.99 and
+    # log axis because the four deterministic patches all sit above 0.99 and
     # would otherwise overlap into a single line; K = 128 is omitted since it
     # is the reference (distance exactly 0 by construction).
     for s in SYNTHS:

@@ -2,8 +2,8 @@
 """
 12_sobol_schematic.py
 ---------------------
-Draws the Sobol Test schematic (main paper, "Per-cell variance of the Sobol
-Test") at its final JAES print width of one column, 82 mm, so that every
+Draws the Variance Test schematic (main paper, "Per-cell variance of the
+Variance Test") at its final JAES print width of one column, 82 mm, so that every
 letter meets the journal's minimum size of 1.5 mm.
 
 Content: K stacked rows, one per conditioned Sobol

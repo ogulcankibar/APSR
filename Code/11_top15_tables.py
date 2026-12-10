@@ -5,8 +5,8 @@
 Top-15 parameters per backend under each test, as ready-to-use tables.
 
 For every backend it emits one table with the 15 highest-ranked parameters by
-the Sweep Test score on the left and the 15 highest by the Sobol Test output
-variance on the right — the same layout as the TorchSynth table in the main
+the Sweep Test score on the left and the 15 highest by the Variance Test
+score on the right — the same layout as the TorchSynth table in the main
 paper, so the five can be dropped into the supplementary unchanged.
 
 Pure post-processing: reads results_v2/parameter_reference.csv (written by
@@ -86,7 +86,7 @@ def main() -> None:
 
     md.append(f"# Top-{N} parameters per backend\n")
     md.append("Two lists per backend: the highest Sweep Test scores $S_i$, and "
-              "the highest Sobol Test output variances $V_i$ (log-STFT map, "
+              "the highest Variance Test scores $V_i$ (log-STFT map, "
               "$K = 128$). `Identifier` is the exact parameter name used by "
               "the backend wrapper and by every result CSV and audio folder; "
               "`Parameter` is its readable form. Ranks are average ranks, so "
@@ -109,7 +109,7 @@ def main() -> None:
         for a in by_s:
             md.append(f"| {float(a['S_rank']):.1f} | {a['parameter']} | "
                       f"`{a['identifier']}` | {float(a['S_i']):.3f} |")
-        md.append(f"\n### by Sobol Test $V_i$\n")
+        md.append(f"\n### by Variance Test $V_i$\n")
         md.append("| Rank | Parameter | Identifier | $V_i$ |")
         md.append("|---:|---|---|---:|")
         for b in by_v:
@@ -124,7 +124,7 @@ def main() -> None:
         tex.append(r"\begin{tabular}{@{}rlc@{\hskip 10pt}rlr@{}}")
         tex.append(r"\toprule")
         tex.append(r"\multicolumn{3}{c}{by Sweep Test $S_i$} & "
-                   r"\multicolumn{3}{c}{by Sobol Test $V_i$} \\")
+                   r"\multicolumn{3}{c}{by Variance Test $V_i$} \\")
         tex.append(r"\cmidrule(r){1-3} \cmidrule(l){4-6}")
         tex.append(r"Rank & Parameter & $S_i$ & Rank & Parameter & $V_i$ \\")
         tex.append(r"\midrule")
@@ -137,7 +137,7 @@ def main() -> None:
         tex.append(r"\bottomrule")
         tex.append(r"\end{tabular}")
         tex.append(f"\\caption{{{disp} — top-{N} parameters by the Sweep Test "
-                   f"score $S_i$ (left) and by the Sobol Test variance $V_i$ "
+                   f"score $S_i$ (left) and by the Variance Test score $V_i$ "
                    f"(right), named by their backend identifiers.}}")
         tex.append(f"\\label{{tab:top{N}_{KEY[disp]}}}")
         tex.append(r"\end{table}")

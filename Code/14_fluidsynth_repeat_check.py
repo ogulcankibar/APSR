@@ -2,15 +2,16 @@
 """
 14_fluidsynth_repeat_check.py
 -----------------------------
-FluidSynth repeatability check: are the renders of inert controls identical
-from process to process? At the anchor the modulation envelope is routed
-nowhere: mod env -> pitch (SF2 generator 7) and mod env -> filter cutoff
-(generator 11) both map p = 0.5 to 0 cents, so the modulation-envelope
-generators cannot change the sound at this operating point, and any
-deviation in their Sweep Test is render noise.
+FluidSynth repeatability check: are renders that should be identical really
+identical, within a process and from process to process? The check runs
+FluidSynth with its file audio driver started (unless --no-driver is given)
+and without the generator offsets, so the modulation-envelope generators it
+sweeps cannot change the sound, and any deviation in their sweep is render
+noise. In the reported runs the offsets are applied, and the hold and decay
+of that envelope do change the sound.
 
-What this script does: it repeats the Sweep Test of a few inert controls
-exactly as 01_perturbation_sensitivity.py does it (fresh worker process;
+What this script does: it repeats the Sweep Test of these controls with the
+procedure of 01_perturbation_sensitivity.py (fresh worker process;
 one discarded warm-up render; baseline pairs for the noise floor; a
 101-step sweep rendered one clip at a time; the in-sweep clip at p = 0.5
 as reference; the five deviations of metrics.deviations on loudness-
@@ -28,14 +29,14 @@ often an unchanged parameter vector renders differently. Abnormal clips are
 written as 32-bit float WAV files for listening.
 
 Reading the result:
-  * gen.mod_sustain identical in every step of every process (raw means 0)
-    -> the canonical S = 1.00 was a fault confined to that process;
+  * every render of a group identical (raw means 0) -> this configuration
+    renders without noise;
   * abnormal renders in some processes -> their rate, size and audio show
     what the fault looks like (silent, truncated, shifted, noisy);
-  * a deviation that recurs for gen.mod_sustain and not for its two
-    neighbours -> the control itself interacts with the engine.
-  The sweeps run in canonical parameter order but without the parameters
-  that preceded them in the canonical process (--params adds more).
+  * a deviation that recurs for one control and not for the others -> the
+    control itself changes the sound.
+  The sweeps run in the wrapper's parameter order, but without the
+  parameters that precede them in a full Sweep Test (--params adds more).
 
 Outputs (results_v2/fluidsynth/, every name carries the suffix _repeat<N>):
   repeat_check_renders_repeat<N>.csv   one row per render

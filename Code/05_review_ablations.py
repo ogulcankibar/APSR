@@ -5,16 +5,16 @@
 Robustness ablations (pure post-processing,
 ZERO re-rendering; reads only the existing result CSVs).
 
-Leave-one-out fingerprint ablation
-    For each of the five fingerprints m, rebuild the scores WITHOUT metric m:
+Leave-one-out descriptor ablation
+    For each of the five descriptors m, rebuild the scores WITHOUT metric m:
       S^(-m)     = mean of the other four nm_* columns (Sweep Test side)
       V_agg^(-m) = mean of the other four cross-parameter min-max normalised
-                   V_* columns (Sobol Test side)
+                   V_* columns (Variance Test side)
     and report, per backend and per left-out metric:
       rho(S, S^(-m))          — stability of the Sweep Test ranking
-      rho(V_agg, V_agg^(-m))  — stability of the Sobol Test aggregate ranking
-      rho(S^(-m), V_agg^(-m)) — does the VALIDATION survive the ablation?
-    High minima across m  ->  no single fingerprint dominates any ranking.
+      rho(V_agg, V_agg^(-m))  — stability of the Variance Test aggregate ranking
+      rho(S^(-m), V_agg^(-m)) — does the agreement survive the ablation?
+    High minima across m  ->  no single descriptor dominates any ranking.
 
 Normalisation robustness
     Rebuild S from the gate-filtered raw_* columns with two alternative
@@ -54,7 +54,7 @@ import runlog
 RESULTS_ROOT = ROOT / "results_v2"
 
 # (label, Sweep-side column stem, Sobol-side column stem) — the temporal-energy
-# fingerprint is called "rms" in the Sweep CSV and "rms_env" in the Sobol CSV.
+# descriptor is called "rms" in the Sweep CSV and "rms_env" in the Sobol CSV.
 PAIRS = [("log_stft", "log_stft", "log_stft"),
          ("log_mel",  "log_mel",  "log_mel"),
          ("mfcc",     "mfcc",     "mfcc"),

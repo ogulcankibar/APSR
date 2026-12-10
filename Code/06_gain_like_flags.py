@@ -19,7 +19,7 @@ Criterion (ii) is deliberately a FRACTION, not "all": clips rendered just
 above the -70 LUFS gate are boosted by tens of dB during normalisation,
 which amplifies the noise floor and makes the transition-zone clips differ
 from the body of the range even for a textbook gain control; render noise
-(FluidSynth) adds small differences on top.
+(Pyo) adds further differences on top.
 
 For every analysed parameter this script reads the K cached WAVs and reports
     n_silent   : number of silent clips (peak < --silence-peak, default 1e-3
@@ -38,9 +38,9 @@ and derives TWO flags:
           parameter of any backend — even FluidSynth's expression controller
           retains genuine level-coupled variation among its non-silent clips.
 Bonus audit output: parameters whose clips are ALL bit-identical
-(spread == 0, no silent clips) render the Sobol excitation inert —
-e.g. FluidSynth gen.mod_sustain (128/128 identical), the audio-level proof
-that its Sweep Test score is process render noise.
+(spread == 0, no silent clips) do not respond to the Variance Test at all,
+e.g. FluidSynth gen.mod_sustain (128/128 identical), which also scores zero
+in the Sweep Test.
 
 Outputs per synth:
     results_v2/<synth>/gain_like_flags.csv       (all parameters)

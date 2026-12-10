@@ -1,23 +1,18 @@
 """
 torchsynth_differentiable.py
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━
-A fully-differentiable re-implementation of TorchSynth's Voice synthesizer.
+A functional re-implementation of TorchSynth's Voice synthesizer in PyTorch.
 
-Background
-──────────
-TorchSynth v1.0.2 cannot propagate audio gradients back to pred_params because
-_set_params() assigns parameter values via `.data =`, which breaks PyTorch's
-autograd graph.  Discussion #457 on the TorchSynth GitHub confirms this is a
-fundamental design limitation — the synth was built for dataset generation, not
-for learning through audio loss.
+Purpose
+───────
+TorchSynth v1.0.2 keeps its parameters inside its modules.  This module takes
+them as one tensor instead, `params [B, 78]` with values in [0, 1], and passes
+each slice straight through the DSP chain, so a clip depends only on that
+tensor and on the fixed noise seed.  The TorchSynth wrapper
+(synths/torchsynth_synth.py) renders with it.
 
-Solution
-────────
-This module accepts `params [B, 78]` directly and pipes each parameter slice
-through the DSP chain as live tensors — no .data= assignment, no internal
-nn.Parameters, no side channels.  Gradients flow from:
-
-    audio_loss → audio output → every DSP op → pred_params → encoder / flow_matcher
+"Differentiable" in the names means that every step is an ordinary
+differentiable tensor operation.  The analysis does not use that property.
 
 Signal chain (matches TorchSynth Voice exactly):
     keyboard → 6× ADSR → 2× LFO → ModulationMixer (4→5) →
@@ -27,8 +22,7 @@ Parameter layout (78 values in [0,1], matching Voice.get_parameters() order)
 ──────────────────────────────────────────────────────────────────────────────
 get_parameters() sorts modules alphabetically, then iterates parameters within
 each module in insertion order.  This is DIFFERENT from self.parameters() which
-follows registration order.  The layout below matches the sorted order used by
-DDSPSynth._set_params():
+follows registration order.  The layout below is the sorted order:
 
   [0–4]   adsr_1           attack, decay, sustain, release, alpha
   [5–9]   adsr_2           attack, decay, sustain, release, alpha
@@ -49,7 +43,6 @@ DDSPSynth._set_params():
   [74–77] vco_2            tuning, mod_depth, initial_phase, shape
 
 DSP reference: torchsynth/torchsynth — module.py and synth.py (Voice class)
-Discussion:    https://github.com/torchsynth/torchsynth/discussions/457
 """
 
 from __future__ import annotations
@@ -78,7 +71,7 @@ class BaseSynth(nn.Module):
 
     param_dim: int = 0
 
-    # Whether audio gradients can flow back through this synth. Default
+    # Whether every step is a differentiable tensor operation. Default
     # False; TorchSynthDifferentiable sets it to True.
     is_differentiable: bool = False
 
@@ -195,20 +188,20 @@ _I = {
 
 
 # ─────────────────────────────────────────────────────────────────────────────
-# Pure-function DSP blocks — all differentiable
+# Pure-function DSP blocks
 # ─────────────────────────────────────────────────────────────────────────────
 
 def _from_0to1(x: Tensor, lo: float, hi: float,
                curve: float = 1.0, symmetric: bool = False) -> Tensor:
     """
-    Differentiable ModuleParameterRange.from_0to1().
+    Functional version of ModuleParameterRange.from_0to1().
     Converts x ∈ [0,1] to [lo, hi] with optional power curve.
 
     Non-symmetric (curve ≠ 1):   out = lo + (hi-lo) * x^(1/curve)
     Symmetric    (curve ≠ 1):    scales each half of [0,1] separately
 
-    Matches TorchSynth's from_0to1() exactly, using torch.exp2/log2
-    to avoid gradient issues with torch.pow on negative bases.
+    Matches TorchSynth's from_0to1() exactly; the power is computed as
+    exp2(log2(x) / curve) on values clamped to _EPS.
     """
     if not symmetric:
         if curve != 1.0:
@@ -231,7 +224,7 @@ def _decode(params: Tensor, idx: int) -> Tensor:
 
 
 def _midi_to_hz(midi: Tensor) -> Tensor:
-    """Differentiable MIDI → Hz: 440 * 2^((midi-69)/12)."""
+    """MIDI → Hz: 440 * 2^((midi-69)/12)."""
     return 440.0 * torch.pow(2.0, (midi - 69.0) / 12.0)
 
 
@@ -478,13 +471,10 @@ def _audio_mix(
 
 class TorchSynthDifferentiable(BaseSynth):
     """
-    Fully-differentiable re-implementation of TorchSynth's Voice synthesizer.
+    Functional re-implementation of TorchSynth's Voice synthesizer.
 
-    Unlike DDSPSynth (which wraps the original TorchSynth and uses .data=
-    assignment to break the autograd graph), this module performs the entire
-    synthesis computation as a sequence of differentiable tensor operations.
-    Audio gradients therefore flow back through the DSP chain to pred_params
-    and onward to the encoder and flow-matcher.
+    The whole synthesis is one sequence of tensor operations on the parameter
+    tensor; no parameter value is kept between calls.
 
     The DSP math is taken directly from torchsynth/module.py so that — for
     the same parameter values — the output is as close as possible to the
@@ -496,12 +486,12 @@ class TorchSynthDifferentiable(BaseSynth):
     • Control-rate signals run at sr/64 then are linearly upsampled to audio rate,
       matching TorchSynth's ControlRateUpsample behaviour.
     • Noise is pre-generated once in __init__ (seed=13, matching TorchSynth) and
-      stored as a non-learnable buffer.  It does not contribute gradients.
-    • forward() IS the differentiable path — forward_with_grad() is an alias.
+      stored as a buffer, so every render uses the same noise.
+    • forward_with_grad() is an alias of forward().
 
     Args:
-        config:               Full model config dict.
-                              Reads audio_processing.sample_rate (default 48000).
+        config:               Configuration dict; only
+                              audio_processing.sample_rate is read (default 48000).
         sample_rate:          Audio sample rate in Hz (overrides config if given).
         buffer_size_seconds:  Clip duration in seconds (default 3.0).
         noise_seed:           RNG seed for white noise (default 13).
@@ -539,9 +529,6 @@ class TorchSynthDifferentiable(BaseSynth):
     def forward(self, params: Tensor) -> Tensor:
         """
         Synthesize audio from a [B, 78] parameter tensor.
-
-        Gradients flow through every DSP operation back to params,
-        enabling audio loss to train the encoder and flow-matcher.
 
         Args:
             params: [B, 78] float tensor with values in [0, 1].
@@ -645,10 +632,6 @@ class TorchSynthDifferentiable(BaseSynth):
 
     def forward_with_grad(self, params: Tensor) -> Tensor:
         """
-        Alias for forward() — both paths are fully differentiable.
-
-        Called by Trainer when synth.is_differentiable=True.  Unlike DDSPSynth
-        where forward_with_grad() is a no-op (gradient chain already broken),
-        here it is truly equivalent because forward() itself maintains the graph.
+        Alias for forward().
         """
         return self.forward(params)
