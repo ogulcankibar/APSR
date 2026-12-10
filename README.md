@@ -10,7 +10,7 @@ The exported audio clips are archived on Zenodo:
 
 ## What this is
 
-A two-stage, measure-and-validate procedure that ranks the parameters of a
+A two-stage procedure that ranks the parameters of a
 software synthesizer by their influence on the audio output. Every
 synthesizer is treated as a black box from `[0,1]^N` to audio:
 
@@ -26,12 +26,12 @@ synthesizer is treated as a black box from `[0,1]^N` to audio:
    unscrambled one-dimensional Sobol sequence), scored as the summed per-cell
    variance of the descriptor maps. Script, file and folder names keep the
    older name `sobol`.
-5. **Validation.** The Spearman rank correlation between the two rankings,
-   per backend.
+5. **Agreement.** The Spearman rank correlation between the two rankings,
+   per backend, as a check of internal consistency.
 
-Five architecturally unrelated backends are analysed: TorchSynth, Pyo,
-Pedalboard, Csound and FluidSynth. A backend with N parameters costs
-N × (101 + 128) renders.
+Five synthesis frameworks are analysed, each through one patch (one
+SoundFont preset for FluidSynth): TorchSynth, Pyo, Pedalboard, Csound and
+FluidSynth. A patch with N parameters costs N × (101 + 128) renders.
 
 | Backend | N analysed | ρ(S, V) | ρ(S, V_agg) |
 |---|---:|---:|---:|
@@ -97,13 +97,16 @@ native crash.
 
 ## Audio data
 
-The clips exported by the Variance Test (16-bit WAV, about 10 GB,
-`Code/results_v2/<backend>/audio_cache_K128/`), the Sweep Test exports and
-the FluidSynth check clips are archived at
-<https://doi.org/10.5281/zenodo.24907096>.
-The archive uses the same `results_v2/` layout: extract it into `Code/` to
-run the scripts that read the audio (`06_gain_like_flags.py`,
-`13_window_reanalysis.py`, `04_sweep_spectrograms.py --from-cache`).
+The exported clips are archived at <https://doi.org/10.5281/zenodo.24907096>,
+one ZIP archive per backend (about 12.3 GB to download, 17.9 GB extracted):
+every clip of the Variance Test (16-bit WAV, `audio_cache_K128/`), the Sweep
+Test exports (`audio_cache_sweep/`) and, for FluidSynth, the second preset's
+clips and the repeat-check renders, each with the backend's result tables
+(the same CSV files as here). The archives of the FM and additive patches hold
+their result tables only. Each archive extracts to a folder named after its
+backend: extract them into `Code/results_v2/` to run the scripts that read the
+audio (`06_gain_like_flags.py`, `13_window_reanalysis.py`,
+`04_sweep_spectrograms.py --from-cache`).
 
 ## Citing
 

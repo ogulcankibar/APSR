@@ -2,7 +2,7 @@
 
 Supplementary material for **Automated Parameter Sensitivity Ranking in Audio Synthesis**.
 
-Every analysed parameter of every backend, ordered by its Sweep Test rank, with its physical range, its mapping from the normalised value p in `[0,1]`, its value at the anchor p = 0.5, both scores, both ranks and the rank gap between the two tests. Ranges and mappings are those the wrapper code implements (`Code/param_ranges.py`); the supplementary material prints them per patch (Tables S7–S11).
+Every analysed parameter of every backend, ordered by its Sweep Test rank, with its physical range, its mapping from the normalised value p in `[0,1]`, its value at the anchor p = 0.5, both scores, both ranks and the rank gap between the two tests. Ranges and mappings are those the wrapper code implements (`Code/param_ranges.py`); the supplementary material prints them per patch (Tables S9–S13).
 
 Variance Test results are the canonical `K128` run. `inert` marks a numerically zero variance (the exported clips are mutually identical); `mute` marks a parameter that renders silence somewhere in its range. Ranks are average ranks, so tied parameters share a fractional rank.
 
